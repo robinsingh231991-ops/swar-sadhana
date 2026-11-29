@@ -1,10 +1,10 @@
-import { Engine } from './audio.js?v=9';
-import { MicTracker } from './pitch.js?v=9';
-import { Voice, VOICES } from './voice.js?v=9';
+import { Engine } from './audio.js?v=10';
+import { MicTracker } from './pitch.js?v=10';
+import { Voice, VOICES } from './voice.js?v=10';
 import {
   parseToken, phraseHTML, tokenHTML, nearestSwara, swaraCents, saMidi, midiToFreq, WESTERN,
   FULL, SHORT, KOMAL, TIVRA, TAALS, westernName, swaraName, splitBol,
-} from './notation.js?v=9';
+} from './notation.js?v=10';
 
 // ---------------------------------------------------------------- state
 const DEFAULTS = {
@@ -178,7 +178,14 @@ function tokenFromSemiLocal(semi) {
 async function startMic(cb) {
   unlockAudio();
   try { await mic.start(engine.ctx, cb); return true; }
-  catch (e) { toast('Microphone is blocked. Allow it in Settings › Safari › Microphone.', 4500); return false; }
+  catch (e) {
+    const n = (e && e.name) || '';
+    let msg = 'The microphone could not start (' + (n || 'error') + ': ' + ((e && e.message) || '') + ').';
+    if (n === 'NotAllowedError') msg = 'Microphone permission was refused. In Safari tap “aA” › Website Settings › Microphone › Allow, then reload.';
+    if (n === 'NotReadableError') msg = 'Another app is using the microphone (a call, or screen recording with mic on). Stop it and try again.';
+    toast(msg, 7000);
+    return false;
+  }
 }
 
 // ---------------------------------------------------------------- harmonium
@@ -803,7 +810,7 @@ function viewSettings(v) {
   $('[data-diag]', v).onclick = async () => {
     const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
     out.textContent = '';
-    log('Version: swar-v9 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('Version: swar-v10 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
     log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
     try {
       unlockAudio();

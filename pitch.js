@@ -42,6 +42,8 @@ export class MicTracker {
 
   async start(ctx, onPitch) {
     if (this.running) { this.onPitch = onPitch; return; }
+    // iPhone: the "playback" audio session forbids the microphone; switch to play-and-record while listening
+    try { if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; } catch (e) {}
     this.stream = await navigator.mediaDevices.getUserMedia({
       audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
     });
@@ -78,7 +80,9 @@ export class MicTracker {
     cancelAnimationFrame(this.raf);
     try { this.src && this.src.disconnect(); } catch (e) {}
     if (this.stream) this.stream.getTracks().forEach((t) => t.stop());
+    const had = !!this.stream;
     this.stream = null;
+    if (had) { try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {} }
   }
 }
 
