@@ -1,10 +1,10 @@
-import { Engine } from './audio.js?v=12';
-import { MicTracker } from './pitch.js?v=12';
-import { Voice, VOICES } from './voice.js?v=12';
+import { Engine } from './audio.js?v=13';
+import { MicTracker } from './pitch.js?v=13';
+import { Voice, VOICES } from './voice.js?v=13';
 import {
   parseToken, phraseHTML, tokenHTML, nearestSwara, swaraCents, saMidi, midiToFreq, WESTERN,
   FULL, SHORT, KOMAL, TIVRA, TAALS, westernName, swaraName, splitBol,
-} from './notation.js?v=12';
+} from './notation.js?v=13';
 
 // ---------------------------------------------------------------- state
 const DEFAULTS = {
@@ -325,7 +325,7 @@ function follow({ tokens, graph, notationEl, statusEl, holdBar, holdMs = 450, on
 
 // ---------------------------------------------------------------- views
 const routes = {
-  learn: viewLearn, lesson: viewLesson, riyaz: viewRiyaz, raagas: viewRaagas, raaga: viewRaaga, settings: viewSettings,
+  learn: viewLearn, coach: viewCoach, lesson: viewLesson, riyaz: viewRiyaz, raagas: viewRaagas, raaga: viewRaaga, settings: viewSettings,
 };
 function route() {
   leave();
@@ -351,6 +351,8 @@ function viewLearn(v) {
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   v.innerHTML = `
     <h1>Learn to sing, one swar at a time</h1>
+    <a class="panel teacher" href="#/coach" style="display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit"><div class="avatar" aria-hidden="true">स</div>
+      <div><h3 style="margin:0">Learn Sa with Sanjay</h3><p class="muted small" style="margin:4px 0 0">Start here. Sanjay plays Sa, listens to you sing, and tells you what to fix. No typing, no guessing.</p></div></a>
     <p class="lede">Each level builds on the last. Finish most of a level and the next one opens. Put on headphones so the app hears only you.</p>
     ${!standalone && /iPhone|iPad/.test(navigator.userAgent) ? `<div class="panel install small">Install on your iPhone: tap <b>Share</b> in Safari, then <b>Add to Home Screen</b>. It will open full screen and work offline.</div>` : ''}
     <ol class="path">${levels.map((l, i) => {
@@ -706,6 +708,105 @@ function viewRaaga(v, id) {
   pr.innerHTML = exerciseBlock(ex);
   $('h3', pr).textContent = 'Practise the aroha and avaroha';
   wireExercise($('[data-ex]', pr), ex, { allowed: ns });
+}
+
+// ---------------------------------------------------------------- guided Sa coach
+const HI_NAME = { Sa: 'सा', Re: 'रे', Ga: 'ग', Ma: 'म', Pa: 'प', Dha: 'ध', Ni: 'नि' };
+const hiName = (semi) => { const n = swaraName(semi); const base = Object.keys(HI_NAME).find((k) => n.startsWith(k)); return base ? HI_NAME[base] : n; };
+function viewCoach(v) {
+  v.innerHTML = `<a class="crumb" href="#/learn">${ICON.back}Back to the course</a>
+    <h1>Learn Sa with Sanjay</h1>
+    <p class="lede">Sanjay plays Sa, you sing “saaa”, and he tells you how to fix it. Use wired earphones, or no earphones. Bluetooth earbuds make the mic poor.</p>
+    <div class="panel teacher"><div class="avatar" data-av aria-hidden="true">स</div>
+      <div style="flex:1"><p class="script" lang="hi" data-say style="min-height:3.2em">तैयार हों तो नीचे बटन दबाइए।</p>
+      <p class="muted small" data-en></p></div></div>
+    <div class="graph-wrap" data-graph></div>
+    <div class="hold-bar"><i data-hold></i></div>
+    <p class="status" data-status></p>
+    <div class="row"><button class="btn primary" data-go>${ICON.mic}<span>Start</span></button></div>`;
+  const graph = new PitchGraph($('[data-graph]', v), { lo: -7, hi: 14 });
+  graph.target = 0;
+  const sayEl = $('[data-say]', v), enEl = $('[data-en]', v), st = $('[data-status]', v), hb = $('[data-hold]', v), av = $('[data-av]', v), go = $('[data-go]', v);
+  let token = 0, running = false, startedTan = false;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const say = async (hi, en) => {
+    sayEl.textContent = hi; enEl.textContent = en || '';
+    try { await voice.speak(hi, { onStart: () => av.classList.add('speaking') }); } catch (e) { /* no key: text is still shown */ }
+    av.classList.remove('speaking');
+  };
+  const stop = () => { token++; running = false; voice.stop(); mic.stop(); engine.duck(false); if (startedTan && engine.tanpuraOn) engine.stopTanpura(); startedTan = false; go.querySelector('span').textContent = 'Start'; go.classList.remove('live'); };
+  onLeave(stop);
+
+  // Listen for one attempt. Ends when she has sung and then gone quiet, or after maxWait.
+  const listen = (my) => new Promise((resolve) => {
+    const cents = [], names = []; let voiced = 0, silent = 0, started = false, last = performance.now(), t0 = last;
+    let inTune = 0;
+    startMic((p) => {
+      if (my !== token) return;
+      const now = performance.now(), dt = now - last; last = now;
+      const n = graph.push(p);
+      if (n) {
+        started = true; silent = 0; voiced += dt;
+        const toSa = ((n.semi % 12) + 12) % 12 === 0;
+        names.push(n.semi);
+        if (toSa) { cents.push(n.cents); if (Math.abs(n.cents) < S.tolerance) { inTune += dt; st.className = 'status good'; st.textContent = 'Sa. Hold it steady…'; } else { inTune = Math.max(0, inTune - dt); st.className = 'status bad'; st.textContent = n.cents > 0 ? 'A little high' : 'A little low'; } }
+        else { st.className = 'status'; st.textContent = 'You are on ' + swaraName(n.semi) + '. Come to Sa.'; }
+      } else { silent += dt; inTune = Math.max(0, inTune - dt * 0.5); }
+      hb.style.width = Math.min(100, inTune / 40) + '%';
+      const end = (started && silent > 900) || (!started && now - t0 > 12000) || (voiced > 9000);
+      if (end) { mic.stop(); engine.duck(false); resolve({ voiced, cents, names, inTune, started }); }
+    }).then((ok) => { if (!ok) resolve({ failed: true }); });
+  });
+  const med = (a) => { const s = [...a].sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
+  const sd = (a) => { const m = a.reduce((x, y) => x + y, 0) / a.length; return Math.sqrt(a.reduce((x, y) => x + (y - m) ** 2, 0) / a.length); };
+
+  go.onclick = async () => {
+    if (running) return stop();
+    unlockAudio(); running = true; const my = ++token; go.querySelector('span').textContent = 'Stop'; go.classList.add('live');
+    if (!engine.tanpuraOn) { engine.startTanpura(); startedTan = true; }
+    await say('नमस्ते। आज हम सिर्फ़ एक सुर सीखेंगे: सा। यह सबसे ज़रूरी सुर है, बाक़ी सब इसी से बनते हैं।', 'Today we learn one note: Sa. Every other note is measured from it.');
+    let good = 0, tries = 0;
+    while (my === token && good < 3 && tries < 12) {
+      tries++; hb.style.width = '0%'; st.className = 'status'; st.textContent = 'Listen…';
+      await say(good === 0 && tries === 1 ? 'पहले सुनिए। यह सा है।' : 'सुनिए, यह सा है।', 'Listen. This is Sa.');
+      if (my !== token) return;
+      unlockAudio(); engine.playNote(0, 2.2); await wait(2600);
+      if (my !== token) return;
+      await say(good === 0 && tries === 1 ? 'अब आप गाइए। गहरी सांस लीजिए और “साऽऽऽ” चार सेकंड तक गाइए।' : 'अब आप गाइए: “साऽऽऽ”।', 'Now you sing “saaa” for about four seconds.');
+      if (my !== token) return;
+      st.textContent = 'Sing now…';
+      const r = await listen(my);
+      if (my !== token) return;
+      if (r.failed) { await say('माइक चालू नहीं हुआ। सेटिंग में माइक की अनुमति दीजिए।', 'The mic did not start. Allow the microphone in Safari settings.'); break; }
+      let hi, en;
+      if (!r.started) { hi = 'मुझे आवाज़ नहीं आई। फ़ोन को मुँह के पास रखिए और थोड़ा ज़ोर से गाइए।'; en = 'I did not hear you. Hold the phone closer and sing a bit louder.'; }
+      else if (r.voiced < 1500) { hi = 'बहुत छोटा था। साँस भरकर, चार सेकंड तक एक ही आवाज़ में खींचिए।'; en = 'Too short. Take a breath and hold one steady sound for four seconds.'; }
+      else {
+        const onSa = r.names.filter((s) => ((s % 12) + 12) % 12 === 0).length / r.names.length;
+        if (onSa < 0.5) {
+          const m = med(r.names); hi = `आप ${hiName(m)} पर थे। मैं सा बजाता हूँ, उसे सुनकर वही आवाज़ निकालिए।`; en = `You were on ${swaraName(m)}. Match the Sa you hear.`;
+        } else {
+          const m = med(r.cents), spread = sd(r.cents);
+          if (m > S.tolerance) { hi = 'थोड़ा ऊँचा गया। गले को ढीला करके हल्के से नीचे आइए।'; en = 'A little high. Relax your throat and come down slightly.'; }
+          else if (m < -S.tolerance) { hi = 'थोड़ा नीचे रह गया। आवाज़ को हल्का सा ऊपर उठाइए।'; en = 'A little low. Lift the voice slightly.'; }
+          else if (spread > 28) { hi = 'सुर सही है पर आवाज़ हिल रही है। पेट से धीरे-धीरे साँस छोड़ते हुए सीधा खींचिए।'; en = 'The pitch is right but it wobbles. Breathe out slowly from the belly and keep it straight.'; }
+          else if (r.inTune < 2500) { hi = 'अच्छा है। अब इसे और देर तक, कम से कम तीन सेकंड, एक जगह टिकाइए।'; en = 'Good. Now hold it longer, at least three seconds.'; }
+          else { good++; hi = good < 3 ? `बहुत बढ़िया! यह सही सा था। ${good} बार हो गया, ${3 - good} बार और।` : 'शाबाश! आपने तीन बार सही सा गाया।'; en = good < 3 ? `Correct Sa. ${good} of 3.` : 'Shabash! Three correct Sa.'; }
+        }
+      }
+      st.className = 'status ' + (good && hi.startsWith('बहुत') ? 'good' : '');
+      await say(hi, en);
+      await wait(400);
+    }
+    if (my === token && good >= 3) {
+      markDone('L1-1');
+      await say('अब आपका सा पक्का हो रहा है। कल इसे और लंबा खींचिएगा। अगला पाठ खोलिए।', 'Your Sa is getting solid. Open the next lesson.');
+      st.className = 'status good'; st.textContent = 'Sa lesson complete.';
+    } else if (my === token) {
+      await say('आज के लिए इतना काफ़ी है। थोड़ा पानी पीजिए और फिर कोशिश कीजिए।', 'That is enough for today. Have some water and try again.');
+    }
+    if (my === token) stop();
+  };
 }
 
 // ---------------------------------------------------------------- settings & Sa
