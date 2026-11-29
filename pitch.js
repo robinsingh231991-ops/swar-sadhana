@@ -42,11 +42,16 @@ export class MicTracker {
 
   async start(ctx, onPitch) {
     if (this.running) { this.onPitch = onPitch; return; }
-    // iPhone: the "playback" audio session forbids the microphone; switch to play-and-record while listening
-    try { if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; } catch (e) {}
+    // iPhone: the "playback" audio session forbids the microphone. "auto" lets Safari pick a recording
+    // mode without forcing voice-call processing (which fades out a steady sung note after a second).
+    try { if (navigator.audioSession) navigator.audioSession.type = 'auto'; } catch (e) {}
     this.stream = await navigator.mediaDevices.getUserMedia({
-      audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
+      audio: { echoCancellation: { ideal: false }, noiseSuppression: { ideal: false }, autoGainControl: { ideal: false }, channelCount: 1 },
     });
+    try {
+      const s = this.stream.getAudioTracks()[0].getSettings();
+      this.settings = `echo ${s.echoCancellation ? 'on' : 'off'}, noise ${s.noiseSuppression ? 'on' : 'off'}, gain ${s.autoGainControl ? 'on' : 'off'}`;
+    } catch (e) { this.settings = ''; }
     this.ctx = ctx;
     this.src = ctx.createMediaStreamSource(this.stream);
     this.an = ctx.createAnalyser();
@@ -56,19 +61,27 @@ export class MicTracker {
     this.onPitch = onPitch;
     this.running = true;
     this.hist = [];
+    this.lastGood = null; this.lastGoodT = 0; this.level = 0; this.clarity = 0;
     const loop = () => {
       if (!this.running) return;
       this.an.getFloatTimeDomainData(this.buf);
       const level = rms(this.buf);
+      this.level = level;
       let out = null;
-      if (level > 0.008) {
-        const r = yin(this.buf, ctx.sampleRate);
-        if (r && r.clarity > 0.75) {
+      const now = performance.now();
+      if (level > 0.0025) {
+        const r = yin(this.buf, ctx.sampleRate, { threshold: 0.18 });
+        this.clarity = r ? r.clarity : 0;
+        if (r && r.clarity > 0.6) {
           this.hist.push(r.freq); if (this.hist.length > 5) this.hist.shift();
           const sorted = [...this.hist].sort((a, b) => a - b);
           out = { freq: sorted[Math.floor(sorted.length / 2)], clarity: r.clarity, level };
+          this.lastGood = out; this.lastGoodT = now;
         }
-      } else this.hist = [];
+      } else { this.clarity = 0; }
+      // bridge very short dropouts so one unclear frame doesn't break a held note
+      if (!out && this.lastGood && now - this.lastGoodT < 250) out = this.lastGood;
+      if (!out && now - this.lastGoodT >= 250) this.hist = [];
       this.onPitch && this.onPitch(out);
       this.raf = requestAnimationFrame(loop);
     };

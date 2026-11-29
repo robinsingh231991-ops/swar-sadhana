@@ -1,7 +1,7 @@
 // Sanjay's voice: ElevenLabs text-to-speech with on-device caching, a device-voice fallback,
 // and the pitch-corrected "singer" built from Sanjay's syllables.
-import { analyseSyllable, psola } from './pitch.js?v=11';
-import { SUNG, SUNG_KEYS } from './notation.js?v=11';
+import { analyseSyllable, psola } from './pitch.js?v=12';
+import { SUNG, SUNG_KEYS } from './notation.js?v=12';
 
 export const VOICES = [
   { id: 'PboFIQ6kckfADmG3UQYF', name: 'Sanjay – Mature Hindi Storyteller' },

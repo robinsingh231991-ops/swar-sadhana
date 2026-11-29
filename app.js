@@ -1,10 +1,10 @@
-import { Engine } from './audio.js?v=11';
-import { MicTracker } from './pitch.js?v=11';
-import { Voice, VOICES } from './voice.js?v=11';
+import { Engine } from './audio.js?v=12';
+import { MicTracker } from './pitch.js?v=12';
+import { Voice, VOICES } from './voice.js?v=12';
 import {
   parseToken, phraseHTML, tokenHTML, nearestSwara, swaraCents, saMidi, midiToFreq, WESTERN,
   FULL, SHORT, KOMAL, TIVRA, TAALS, westernName, swaraName, splitBol,
-} from './notation.js?v=11';
+} from './notation.js?v=12';
 
 // ---------------------------------------------------------------- state
 const DEFAULTS = {
@@ -577,6 +577,7 @@ function viewRiyaz(v) {
     <div class="graph-wrap" data-graph></div>
     <div class="row" style="margin-top:10px"><button class="btn primary" data-mic>${ICON.mic}<span>Listen to me</span></button>
       <span class="muted small">Headphones give the cleanest reading.</span></div>
+    <p class="muted small" data-meter style="font-variant-numeric:tabular-nums;margin-top:6px"></p>
     <div data-harm></div>
     <div class="panel" data-taalp>
       <div class="row spread"><h3 style="margin:0">Tabla</h3>
@@ -591,7 +592,17 @@ function viewRiyaz(v) {
   const micBtn = $('[data-mic]', v); let on = false;
   micBtn.onclick = async () => {
     if (on) { mic.stop(); on = false; micBtn.classList.remove('live'); micBtn.querySelector('span').textContent = 'Listen to me'; return; }
-    if (await startMic((p) => graph.push(p))) { on = true; micBtn.classList.add('live'); micBtn.querySelector('span').textContent = 'Stop listening'; }
+    if (await startMic((p) => graph.push(p))) {
+      on = true; micBtn.classList.add('live'); micBtn.querySelector('span').textContent = 'Stop listening';
+      // live mic meter: shows what the phone is actually hearing
+      const meter = $('[data-meter]', v);
+      const iv = setInterval(() => {
+        if (!mic.running) { clearInterval(iv); meter.textContent = ''; return; }
+        const bars = Math.min(20, Math.round(Math.sqrt(mic.level) * 60));
+        meter.textContent = `Mic ${'▮'.repeat(bars)}${'▯'.repeat(20 - bars)}  clarity ${Math.round(mic.clarity * 100)}%  · ${mic.settings || ''}`;
+      }, 150);
+      onLeave(() => clearInterval(iv));
+    }
   };
   const tp = $('[data-taalp]', v);
   const renderTaal = () => { const t = TAALS.find((x) => x.id === S.riyazTaal); $('[data-grid]', tp).innerHTML = taalBlock(t).html; return t; };
@@ -821,7 +832,7 @@ function viewSettings(v) {
   $('[data-diag]', v).onclick = async () => {
     const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
     out.textContent = '';
-    log('Version: swar-v11 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('Version: swar-v12 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
     log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
     try {
       unlockAudio();
