@@ -79,7 +79,8 @@ export class Voice {
       if (!window.speechSynthesis) return resolve();
       const u = new SpeechSynthesisUtterance(text);
       const vs = speechSynthesis.getVoices();
-      u.voice = vs.find((v) => /en-IN/i.test(v.lang)) || vs.find((v) => /hi-IN/i.test(v.lang)) || null;
+      u.lang = 'hi-IN';
+      u.voice = vs.find((v) => /hi-IN/i.test(v.lang)) || vs.find((v) => /en-IN/i.test(v.lang)) || null;
       u.rate = 0.95; u.pitch = 0.9;
       u.onstart = () => onStart && onStart();
       u.onend = u.onerror = () => resolve();

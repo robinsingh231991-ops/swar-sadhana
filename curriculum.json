@@ -9,17 +9,18 @@
      "id": "L1-1",
      "title": "Welcome and what is sur",
      "type": "theory",
-     "script": "Namaste, and welcome. I am Sanjay, and I will be your teacher on this journey into Hindustani classical singing. You do not need any experience. Everything begins with one idea called sur. Sur means being perfectly in tune, so that your voice sits exactly on the note. Each note is called a swara, and the most important swara of all is Sa, our home note. Every other note is measured from Sa. In this first level we will find a Sa that suits your voice, learn to sit and breathe well, and hold Sa steadily. Go slowly. A few minutes of careful practice each day is worth more than one long session.",
+     "script": "नमस्ते, और आपका स्वागत है। मैं संजय हूँ, और हिंदुस्तानी शास्त्रीय गायन की इस यात्रा में मैं आपका गुरु रहूँगा। आपको किसी अनुभव की ज़रूरत नहीं है। सब कुछ एक ही विचार से शुरू होता है, जिसे सुर कहते हैं। सुर का अर्थ है पूरी तरह सुरीला होना, ताकि आपकी आवाज़ ठीक उसी स्वर पर बैठे। संगीत के हर एक सुर को स्वर कहा जाता है, और सबसे महत्वपूर्ण स्वर है सा, हमारा घर वाला स्वर। बाक़ी हर स्वर सा से ही नापा जाता है। इस पहले स्तर में हम आपकी आवाज़ के अनुकूल सा ढूँढेंगे, ठीक से बैठना और साँस लेना सीखेंगे, और सा को स्थिरता से पकड़ना सीखेंगे। धीरे चलिए। रोज़ कुछ मिनट का ध्यान से किया गया अभ्यास, एक लंबे सत्र से कहीं ज़्यादा कीमती है।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Know that sur means singing exactly on the note, and that every note is measured from Sa."
+     "passTarget": "Know that sur means singing exactly on the note, and that every note is measured from Sa.",
+     "script_en": "Namaste, and welcome. I am Sanjay, and I will be your teacher on this journey into Hindustani classical singing. You do not need any experience. Everything begins with one idea called sur. Sur means being perfectly in tune, so that your voice sits exactly on the note. Each note is called a swara, and the most important swara of all is Sa, our home note. Every other note is measured from Sa. In this first level we will find a Sa that suits your voice, learn to sit and breathe well, and hold Sa steadily. Go slowly. A few minutes of careful practice each day is worth more than one long session."
     },
     {
      "id": "L1-2",
      "title": "Meet the tanpura",
      "type": "listen",
-     "script": "Now press play on the tanpura. The tanpura is a long-necked string instrument that never plays a melody. It simply hums a drone, a continuous sound, built from Sa and another note called Pa. In Indian music the drone is your compass. Every time you sing, you will compare your voice with this sound. Close your eyes and just listen for one full minute. Notice how the sound seems to shimmer and breathe. Then hum softly with your mouth closed, matching the strongest note you hear. Do not worry about being right yet. Today we are simply training the ear to rest inside the drone.",
+     "script": "अब तानपुरा चालू कीजिए। तानपुरा लंबी गर्दन वाला एक तार वाद्य है, जो कभी कोई धुन नहीं बजाता। वह बस एक गूँज देता है, एक लगातार बहती ध्वनि, जो सा और प नाम के एक और स्वर से बनी होती है। भारतीय संगीत में यह गूँज आपका दिशासूचक है। जब भी आप गाएँगे, अपनी आवाज़ की तुलना इसी ध्वनि से करेंगे। आँखें बंद कीजिए और पूरा एक मिनट बस सुनिए। ध्यान दीजिए कि ध्वनि कैसे झिलमिलाती और साँस लेती सी लगती है। फिर मुँह बंद रखकर धीरे से गुनगुनाइए, और उस स्वर से मिलाइए जो सबसे प्रबल सुनाई देता है। अभी सही होने की चिंता मत कीजिए। आज हम बस कान को इस गूँज के भीतर विश्राम करना सिखा रहे हैं।",
      "exercise": {
       "kind": "hold-note",
       "notes": [
@@ -32,13 +33,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Hum along with the drone's Sa for 5 seconds, within 40 cents, without straining."
+     "passTarget": "Hum along with the drone's Sa for 5 seconds, within 40 cents, without straining.",
+     "script_en": "Now press play on the tanpura. The tanpura is a long-necked string instrument that never plays a melody. It simply hums a drone, a continuous sound, built from Sa and another note called Pa. In Indian music the drone is your compass. Every time you sing, you will compare your voice with this sound. Close your eyes and just listen for one full minute. Notice how the sound seems to shimmer and breathe. Then hum softly with your mouth closed, matching the strongest note you hear. Do not worry about being right yet. Today we are simply training the ear to rest inside the drone."
     },
     {
      "id": "L1-3",
      "title": "Choosing your Sa",
      "type": "sing",
-     "script": "Your Sa is personal. It should be a note you can sing comfortably, low enough to feel relaxed and high enough to sound clear. Say aa in your normal talking voice, then sustain it gently. The app will show the pitch you land on. For many men a comfortable Sa is around the Western note C or C sharp, and for many women it is around G, G sharp or A. These are only starting points. Choose a Sa in the settings, play it on the harmonium, and sing along. If your throat tightens, move Sa down a step. If your voice feels heavy and dull, move it up. Once you choose, keep the same Sa for weeks.",
+     "script": "आपका सा आपका अपना होता है। यह ऐसा स्वर होना चाहिए जिसे आप आराम से गा सकें, इतना नीचा कि आप सहज महसूस करें, और इतना ऊँचा कि आवाज़ साफ़ निकले। अपनी सामान्य बोलचाल की आवाज़ में आ कहिए, फिर उसे धीरे से लंबा खींचिए। ऐप दिखाएगा कि आपकी आवाज़ किस ऊँचाई पर टिकी। बहुत से पुरुषों के लिए आरामदायक सा पश्चिमी स्वर सी या सी शार्प के आसपास होता है, और बहुत सी महिलाओं के लिए जी, जी शार्प या ए के आसपास। ये केवल शुरुआती बिंदु हैं। सेटिंग्स में अपना सा चुनिए, उसे हारमोनियम पर बजाइए, और साथ में गाइए। अगर आपका गला कसने लगे, तो सा को एक सीढ़ी नीचे कर लीजिए। अगर आवाज़ भारी और बुझी बुझी लगे, तो उसे ऊपर कर लीजिए। एक बार चुन लें, तो कई हफ़्तों तक वही सा रखिए।",
      "exercise": {
       "kind": "hold-note",
       "notes": [
@@ -51,23 +53,25 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Settle on a Sa you can hold for 3 seconds with no strain."
+     "passTarget": "Settle on a Sa you can hold for 3 seconds with no strain.",
+     "script_en": "Your Sa is personal. It should be a note you can sing comfortably, low enough to feel relaxed and high enough to sound clear. Say aa in your normal talking voice, then sustain it gently. The app will show the pitch you land on. For many men a comfortable Sa is around the Western note C or C sharp, and for many women it is around G, G sharp or A. These are only starting points. Choose a Sa in the settings, play it on the harmonium, and sing along. If your throat tightens, move Sa down a step. If your voice feels heavy and dull, move it up. Once you choose, keep the same Sa for weeks."
     },
     {
      "id": "L1-4",
      "title": "Posture and breath",
      "type": "theory",
-     "script": "Good singing begins with the body. Sit cross-legged on a cushion, or upright on a chair with both feet flat. Keep your spine tall, your shoulders loose and your jaw relaxed. Now place a hand on your belly. Breathe in slowly through your nose and feel the belly expand, not the shoulders. Breathe out on a gentle hiss, as evenly as you can. Singers call steady breath the foundation of riyaz, which means regular, disciplined practice. Try breathing in for four counts and hissing out for ten. Repeat this five times. When the breath is calm and steady, the voice becomes calm and steady too.",
+     "script": "अच्छा गायन शरीर से शुरू होता है। किसी गद्दी पर पालथी मारकर बैठिए, या कुर्सी पर सीधे बैठिए और दोनों पैर ज़मीन पर सपाट रखिए। रीढ़ सीधी रखिए, कंधे ढीले और जबड़ा आरामदेह। अब एक हाथ पेट पर रखिए। नाक से धीरे धीरे साँस अंदर लीजिए और महसूस कीजिए कि पेट फूल रहा है, कंधे नहीं। फिर साँप जैसी हल्की फुफकार के साथ साँस बाहर छोड़िए, जितना हो सके उतना एकसार। गायक स्थिर साँस को रियाज़ की नींव कहते हैं, और रियाज़ का अर्थ है नियमित, अनुशासित अभ्यास। चार गिनती तक साँस अंदर लीजिए, और दस गिनती तक फुफकारते हुए बाहर छोड़िए। ऐसा पाँच बार दोहराइए। जब साँस शांत और स्थिर होती है, तो आवाज़ भी शांत और स्थिर हो जाती है।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Breathe in for 4 counts and hiss out evenly for 10 counts, five times in a row."
+     "passTarget": "Breathe in for 4 counts and hiss out evenly for 10 counts, five times in a row.",
+     "script_en": "Good singing begins with the body. Sit cross-legged on a cushion, or upright on a chair with both feet flat. Keep your spine tall, your shoulders loose and your jaw relaxed. Now place a hand on your belly. Breathe in slowly through your nose and feel the belly expand, not the shoulders. Breathe out on a gentle hiss, as evenly as you can. Singers call steady breath the foundation of riyaz, which means regular, disciplined practice. Try breathing in for four counts and hissing out for ten. Repeat this five times. When the breath is calm and steady, the voice becomes calm and steady too."
     },
     {
      "id": "L1-5",
      "title": "Holding Sa with aakar",
      "type": "sing",
-     "script": "Now let us sing Sa properly. We sing on the open vowel aa, and this is called aakar. Open your mouth as if yawning gently, rest your tongue behind your lower teeth, and let the sound float out. Listen to the harmonium play Sa, take a calm belly breath, and join in. Watch the pitch tracker. If it shows you are a little high or low, do not push. Simply relax and listen to the tanpura until you slide into place. The goal is a still, straight line of sound. Twenty cents is a tiny fraction of a note, so being that close is already wonderful.",
+     "script": "अब सा को ठीक से गाते हैं। हम खुली ध्वनि आ पर गाते हैं, और इसे आकार कहते हैं। मुँह ऐसे खोलिए जैसे हल्की सी जम्हाई ले रहे हों, जीभ को नीचे के दाँतों के पीछे टिका दीजिए, और ध्वनि को तैरते हुए बाहर आने दीजिए। हारमोनियम पर सा सुनिए, पेट से एक शांत साँस लीजिए, और साथ में गाइए। ट्रैकर पर नज़र रखिए। अगर वह दिखाए कि आप थोड़ा ऊपर या नीचे हैं, तो ज़ोर मत लगाइए। बस ढीले होइए और तानपुरा सुनते रहिए, जब तक आप अपने आप सही जगह पर न आ जाएँ। लक्ष्य है ध्वनि की एक शांत, सीधी रेखा। बीस सेंट एक स्वर का बहुत छोटा सा हिस्सा है, इसलिए इतना पास होना भी बहुत सुंदर बात है।",
      "exercise": {
       "kind": "hold-note",
       "notes": [
@@ -80,13 +84,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Hold Sa within 20 cents for 4 seconds."
+     "passTarget": "Hold Sa within 20 cents for 4 seconds.",
+     "script_en": "Now let us sing Sa properly. We sing on the open vowel aa, and this is called aakar. Open your mouth as if yawning gently, rest your tongue behind your lower teeth, and let the sound float out. Listen to the harmonium play Sa, take a calm belly breath, and join in. Watch the pitch tracker. If it shows you are a little high or low, do not push. Simply relax and listen to the tanpura until you slide into place. The goal is a still, straight line of sound. Twenty cents is a tiny fraction of a note, so being that close is already wonderful."
     },
     {
      "id": "L1-6",
      "title": "Finding Pa",
      "type": "sing",
-     "script": "After Sa, the most stable swara is Pa, the fifth note of the scale. You already heard Pa inside the tanpura. Sa and Pa are called achal swaras, meaning fixed notes, because they never change. Listen as the harmonium plays Sa, then Pa, then Sa again. Notice how Pa sounds bright and open, like a door swinging wide. Sing each note on aa, holding it long enough to settle. Move between them cleanly rather than sliding loosely. If Pa feels too high, check that your Sa is comfortable. Most beginners find Pa within a week, so be patient with yourself.",
+     "script": "सा के बाद सबसे स्थिर स्वर प है, सप्तक का पाँचवाँ स्वर। आप तानपुरे में प पहले ही सुन चुके हैं। सा और प को अचल स्वर कहते हैं, यानी स्थिर स्वर, क्योंकि ये कभी नहीं बदलते। सुनिए, हारमोनियम सा बजाता है, फिर प, फिर दोबारा सा। ध्यान दीजिए कि प कितना उजला और खुला लगता है, जैसे कोई दरवाज़ा पूरा खुल गया हो। हर स्वर को आ पर गाइए, और उसे इतनी देर पकड़िए कि वह जम जाए। दोनों के बीच साफ़ साफ़ जाइए, ढीले ढंग से फिसलते हुए नहीं। अगर प बहुत ऊँचा लगे, तो जाँच लीजिए कि आपका सा आरामदायक है या नहीं। ज़्यादातर शुरुआती विद्यार्थी एक हफ़्ते के भीतर प तक पहुँच जाते हैं, इसलिए अपने साथ धीरज रखिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -103,13 +108,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Land on Pa and back on Sa, each within 25 cents."
+     "passTarget": "Land on Pa and back on Sa, each within 25 cents.",
+     "script_en": "After Sa, the most stable swara is Pa, the fifth note of the scale. You already heard Pa inside the tanpura. Sa and Pa are called achal swaras, meaning fixed notes, because they never change. Listen as the harmonium plays Sa, then Pa, then Sa again. Notice how Pa sounds bright and open, like a door swinging wide. Sing each note on aa, holding it long enough to settle. Move between them cleanly rather than sliding loosely. If Pa feels too high, check that your Sa is comfortable. Most beginners find Pa within a week, so be patient with yourself."
     },
     {
      "id": "L1-7",
      "title": "Lower Pa",
      "type": "sing",
-     "script": "Now we go downward. Below your Sa there is another Pa, deeper and softer. This is called mandra Pa. Mandra means the lower register. The Pa above Sa and this lower Pa are the same note, an octave apart, and the tanpura usually plays the lower one. Listen to the harmonium: Sa, lower Pa, Sa. Let your voice relax as it descends. Do not press your chin down or force a growl. Lower notes need less effort, not more. If lower Pa is hard to reach, sing it quietly; the depth will come with time.",
+     "script": "अब हम नीचे की ओर चलते हैं। आपके सा के नीचे एक और प है, ज़्यादा गहरा और मुलायम। इसे मंद्र प कहते हैं। मंद्र का अर्थ है निचला सप्तक। सा के ऊपर वाला प और यह निचला प एक ही स्वर हैं, बस एक सप्तक के अंतर पर, और तानपुरा आमतौर पर निचला प ही बजाता है। हारमोनियम सुनिए, सा, मंद्र प, सा। उतरते समय अपनी आवाज़ को ढीला छोड़िए। ठोड़ी नीचे मत दबाइए और ज़बरदस्ती घरघराहट मत निकालिए। नीचे के स्वरों को कम मेहनत चाहिए, ज़्यादा नहीं। अगर मंद्र प तक पहुँचना कठिन हो, तो उसे धीरे से गाइए, गहराई समय के साथ आ जाएगी।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -126,13 +132,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing lower Pa within 30 cents and return to Sa cleanly."
+     "passTarget": "Sing lower Pa within 30 cents and return to Sa cleanly.",
+     "script_en": "Now we go downward. Below your Sa there is another Pa, deeper and softer. This is called mandra Pa. Mandra means the lower register. The Pa above Sa and this lower Pa are the same note, an octave apart, and the tanpura usually plays the lower one. Listen to the harmonium: Sa, lower Pa, Sa. Let your voice relax as it descends. Do not press your chin down or force a growl. Lower notes need less effort, not more. If lower Pa is hard to reach, sing it quietly; the depth will come with time."
     },
     {
      "id": "L1-8",
      "title": "Your first riyaz: the long Sa",
      "type": "sing",
-     "script": "Every great singer returns to one simple practice: holding Sa for a long time with the tanpura. Today, take a full belly breath and sing Sa on aa for eight seconds. Keep the volume soft and even from beginning to end. Do not let the note wobble or sag at the end of the breath. If you run out of air, that is fine; stop, breathe and begin again. Do this five times each day before anything else. Over weeks you will notice your voice becoming steadier and your ear sharper. This long Sa is the seed from which every raaga will grow.",
+     "script": "हर महान गायक एक सरल अभ्यास पर बार बार लौटता है, तानपुरे के साथ सा को देर तक पकड़ना। आज पेट भर पूरी साँस लीजिए और आ पर आठ सेकंड तक सा गाइए। आवाज़ शुरू से अंत तक धीमी और एकसार रखिए। साँस के अंत में स्वर को काँपने या ढीला पड़ने मत दीजिए। अगर हवा ख़त्म हो जाए, तो कोई बात नहीं, रुकिए, साँस लीजिए और फिर से शुरू कीजिए। हर दिन, बाक़ी सब से पहले, ऐसा पाँच बार कीजिए। कुछ हफ़्तों में आप पाएँगे कि आपकी आवाज़ ज़्यादा स्थिर हो रही है और कान ज़्यादा पैने। सा का यह लंबा अभ्यास ही वह बीज है, जिससे हर राग उगेगा।",
      "exercise": {
       "kind": "hold-note",
       "notes": [
@@ -145,7 +152,8 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Hold Sa within 20 cents for 8 seconds, three times."
+     "passTarget": "Hold Sa within 20 cents for 8 seconds, three times.",
+     "script_en": "Every great singer returns to one simple practice: holding Sa for a long time with the tanpura. Today, take a full belly breath and sing Sa on aa for eight seconds. Keep the volume soft and even from beginning to end. Do not let the note wobble or sag at the end of the breath. If you run out of air, that is fine; stop, breathe and begin again. Do this five times each day before anything else. Over weeks you will notice your voice becoming steadier and your ear sharper. This long Sa is the seed from which every raaga will grow."
     }
    ]
   },
@@ -158,17 +166,18 @@
      "id": "L2-1",
      "title": "Meet the seven swaras",
      "type": "theory",
-     "script": "Indian music uses seven main swaras: Sa, Re, Ga, Ma, Pa, Dha and Ni. Sung together in order they are called the sargam, much like do re mi. When each note is in its natural position it is called shuddha, which means pure. You already know Sa and Pa, the fixed notes. The other five can be raised or lowered, but for now we use only their shuddha forms. After Ni comes Sa again, higher, and the pattern repeats. Say the names aloud with me slowly: Sa, Re, Ga, Ma, Pa, Dha, Ni, Sa. Knowing these names by heart will make every lesson easier.",
+     "script": "भारतीय संगीत में सात मुख्य स्वर हैं, सा, रे, ग, म, प, ध और नि। इन्हें क्रम से एक साथ गाया जाए, तो इसे सरगम कहते हैं, कुछ कुछ डो रे मी की तरह। जब हर स्वर अपनी स्वाभाविक जगह पर होता है, तो उसे शुद्ध कहते हैं, यानी खरा, बिना बदला हुआ। सा और प आप पहले से जानते हैं, ये अचल स्वर हैं। बाक़ी पाँच स्वर ऊपर या नीचे किए जा सकते हैं, पर अभी हम केवल उनके शुद्ध रूप ही लेंगे। नि के बाद फिर से सा आता है, ऊँचा, और यह क्रम दोहराया जाता है। मेरे साथ धीरे धीरे नाम ज़ोर से बोलिए, सा, रे, ग, म, प, ध, नि, सा। इन नामों को कंठस्थ कर लेने से हर पाठ आसान हो जाएगा।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Say the seven swara names in order, up and down, from memory."
+     "passTarget": "Say the seven swara names in order, up and down, from memory.",
+     "script_en": "Indian music uses seven main swaras: Sa, Re, Ga, Ma, Pa, Dha and Ni. Sung together in order they are called the sargam, much like do re mi. When each note is in its natural position it is called shuddha, which means pure. You already know Sa and Pa, the fixed notes. The other five can be raised or lowered, but for now we use only their shuddha forms. After Ni comes Sa again, higher, and the pattern repeats. Say the names aloud with me slowly: Sa, Re, Ga, Ma, Pa, Dha, Ni, Sa. Knowing these names by heart will make every lesson easier."
     },
     {
      "id": "L2-2",
      "title": "Hearing the sargam",
      "type": "listen",
-     "script": "Listen as the harmonium plays all seven shuddha swaras climbing from Sa to the high Sa. Follow along by saying each name softly as it sounds. Notice the different distances. Most steps feel larger, and two steps feel small: from Ga to Ma, and from Ni up to high Sa. These half steps give our scale its shape. Play the sequence a few times. Then close your eyes and try naming each note before the screen shows it. This kind of listening is the secret behind good singing, because the voice can only sing what the ear clearly hears.",
+     "script": "सुनिए, हारमोनियम सातों शुद्ध स्वर बजाता है, सा से तार सा तक चढ़ते हुए। हर स्वर बजने पर उसका नाम धीरे से बोलते जाइए। दूरियों के अंतर पर ध्यान दीजिए। ज़्यादातर कदम बड़े लगते हैं, और दो कदम छोटे, ग से म, और नि से ऊपर तार सा। ये आधे कदम हमारे सप्तक को उसका रूप देते हैं। इस क्रम को कुछ बार बजाइए। फिर आँखें बंद कीजिए और स्क्रीन पर दिखने से पहले हर स्वर का नाम पहचानने की कोशिश कीजिए। इस तरह का सुनना ही अच्छे गायन का रहस्य है, क्योंकि आवाज़ वही गा सकती है जो कान साफ़ साफ़ सुनता है।",
      "exercise": {
       "kind": "listen-identify",
       "notes": [
@@ -188,13 +197,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Name all eight notes correctly as they play, in order."
+     "passTarget": "Name all eight notes correctly as they play, in order.",
+     "script_en": "Listen as the harmonium plays all seven shuddha swaras climbing from Sa to the high Sa. Follow along by saying each name softly as it sounds. Notice the different distances. Most steps feel larger, and two steps feel small: from Ga to Ma, and from Ni up to high Sa. These half steps give our scale its shape. Play the sequence a few times. Then close your eyes and try naming each note before the screen shows it. This kind of listening is the secret behind good singing, because the voice can only sing what the ear clearly hears."
     },
     {
      "id": "L2-3",
      "title": "Sa, Re, Ga",
      "type": "sing",
-     "script": "Let us sing the first three swaras. Listen to the harmonium play Sa, Re, Ga, then back down Ga, Re, Sa. Sing them on aa, and also try singing the names themselves. Singing the names is called sargam singing, and it helps your brain connect each sound with its name. Keep each note separate and clear, like stepping stones across a stream. Watch the tracker on Re, because beginners often sing it a little low. If you notice that, lift your attention slightly, not your volume. Repeat until the three notes feel familiar and friendly.",
+     "script": "आइए पहले तीन स्वर गाएँ। हारमोनियम को सा, रे, ग बजाते सुनिए, फिर वापस नीचे ग, रे, सा। इन्हें आ पर गाइए, और स्वरों के नाम लेकर भी गाने की कोशिश कीजिए। नाम लेकर गाने को सरगम गाना कहते हैं, और इससे आपका दिमाग हर ध्वनि को उसके नाम से जोड़ पाता है। हर स्वर अलग और साफ़ रखिए, जैसे नदी पार करते समय पत्थरों पर एक एक कदम रखते हैं। रे पर ट्रैकर को ध्यान से देखिए, क्योंकि शुरुआती विद्यार्थी अक्सर इसे थोड़ा नीचा गाते हैं। अगर ऐसा दिखे, तो अपना ध्यान थोड़ा ऊपर उठाइए, आवाज़ का ज़ोर नहीं। तब तक दोहराइए, जब तक ये तीनों स्वर जाने पहचाने और अपने से न लगें।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -213,13 +223,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing Sa, Re, Ga and back with each note within 25 cents."
+     "passTarget": "Sing Sa, Re, Ga and back with each note within 25 cents.",
+     "script_en": "Let us sing the first three swaras. Listen to the harmonium play Sa, Re, Ga, then back down Ga, Re, Sa. Sing them on aa, and also try singing the names themselves. Singing the names is called sargam singing, and it helps your brain connect each sound with its name. Keep each note separate and clear, like stepping stones across a stream. Watch the tracker on Re, because beginners often sing it a little low. If you notice that, lift your attention slightly, not your volume. Repeat until the three notes feel familiar and friendly."
     },
     {
      "id": "L2-4",
      "title": "Adding Ma and Pa",
      "type": "sing",
-     "script": "Now add Ma and Pa. Shuddha Ma is just a half step above Ga, so it sits very close, and many beginners sing it too high. Listen carefully. Then comes Pa, your old friend, which feels like solid ground. The harmonium will play Sa, Re, Ga, Ma, Pa and back down to Sa. Sing at a gentle volume and take a good breath before you start, so you can sing the whole line on one breath if possible. If not, breathe quickly at Pa. Keep your shoulders loose and let the belly do the work.",
+     "script": "अब म और प जोड़ते हैं। शुद्ध म, ग से बस आधा कदम ऊपर है, इसलिए यह बहुत पास बैठता है, और बहुत से शुरुआती विद्यार्थी इसे ज़्यादा ऊँचा गा देते हैं। ध्यान से सुनिए। फिर आता है प, आपका पुराना मित्र, जो ठोस ज़मीन जैसा लगता है। हारमोनियम सा, रे, ग, म, प बजाएगा और फिर वापस सा तक आएगा। धीमी आवाज़ में गाइए, और शुरू करने से पहले अच्छी साँस लीजिए, ताकि हो सके तो पूरी पंक्ति एक ही साँस में गा सकें। अगर न हो सके, तो प पर जल्दी से साँस ले लीजिए। कंधे ढीले रखिए और काम पेट को करने दीजिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -242,13 +253,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing Sa to Pa and back with each note within 25 cents."
+     "passTarget": "Sing Sa to Pa and back with each note within 25 cents.",
+     "script_en": "Now add Ma and Pa. Shuddha Ma is just a half step above Ga, so it sits very close, and many beginners sing it too high. Listen carefully. Then comes Pa, your old friend, which feels like solid ground. The harmonium will play Sa, Re, Ga, Ma, Pa and back down to Sa. Sing at a gentle volume and take a good breath before you start, so you can sing the whole line on one breath if possible. If not, breathe quickly at Pa. Keep your shoulders loose and let the belly do the work."
     },
     {
      "id": "L2-5",
      "title": "Dha, Ni and high Sa",
      "type": "sing",
-     "script": "Today you sing the complete scale. After Pa come Dha and Ni, and then the high Sa. Climbing up is called aroha, and coming down is called avaroha. Listen to the harmonium play the full aroha and avaroha, then sing it on aa or with the names. Ni is a leading note: it wants to rise to high Sa, so let it feel slightly expectant. Do not shout as you go up. Keep the same relaxed tone and let the sound grow lighter. This all-shuddha scale is called Bilawal, and it is the base of all our early exercises.",
+     "script": "आज आप पूरा सप्तक गाएँगे। प के बाद आते हैं ध और नि, और फिर तार सा। ऊपर चढ़ने को आरोह कहते हैं, और नीचे उतरने को अवरोह। हारमोनियम पर पूरा आरोह और अवरोह सुनिए, फिर उसे आ पर या स्वरों के नाम के साथ गाइए। नि एक अग्रणी स्वर है, वह तार सा की ओर उठना चाहता है, इसलिए उसमें थोड़ी प्रतीक्षा का भाव आने दीजिए। ऊपर जाते समय चिल्लाइए मत। वही सहज, आरामदेह आवाज़ रखिए, और ध्वनि को हल्का होने दीजिए। सभी शुद्ध स्वरों वाले इस सप्तक को बिलावल कहते हैं, और यही हमारे सभी शुरुआती अभ्यासों का आधार है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -277,13 +289,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full Bilawal aroha and avaroha with each note within 25 cents."
+     "passTarget": "Sing the full Bilawal aroha and avaroha with each note within 25 cents.",
+     "script_en": "Today you sing the complete scale. After Pa come Dha and Ni, and then the high Sa. Climbing up is called aroha, and coming down is called avaroha. Listen to the harmonium play the full aroha and avaroha, then sing it on aa or with the names. Ni is a leading note: it wants to rise to high Sa, so let it feel slightly expectant. Do not shout as you go up. Keep the same relaxed tone and let the sound grow lighter. This all-shuddha scale is called Bilawal, and it is the base of all our early exercises."
     },
     {
      "id": "L2-6",
      "title": "Holding each swara",
      "type": "sing",
-     "script": "A swara is not just a passing pitch; it is a place where your voice can live. Today, practise holding each swara for five seconds in turn, from Sa up to Ni, using the harmonium to check each one. Your test note is Ga, which needs care because it is easy to drift sharp or flat. Listen to Ga on the harmonium, breathe, then sing and hold it. Watch the cents display and aim for a calm, straight line. If the line wobbles, sing more softly and focus on the drone. Steady swaras are what make a voice sound sweet and trustworthy.",
+     "script": "स्वर केवल गुज़रती हुई कोई ऊँचाई नहीं है, यह एक ऐसी जगह है जहाँ आपकी आवाज़ रह सकती है। आज हर स्वर को बारी बारी से पाँच सेकंड तक पकड़ने का अभ्यास कीजिए, सा से नि तक, और हर एक को हारमोनियम से जाँचते रहिए। आज आपकी परीक्षा का स्वर ग है, जिस पर सावधानी चाहिए, क्योंकि यह आसानी से ज़रा ऊपर या ज़रा नीचे खिसक जाता है। हारमोनियम पर ग सुनिए, साँस लीजिए, फिर गाइए और उसे पकड़े रहिए। सेंट वाले माप पर नज़र रखिए और एक शांत, सीधी रेखा का लक्ष्य रखिए। अगर रेखा काँपे, तो और धीमे गाइए और तानपुरे की गूँज पर ध्यान दीजिए। स्थिर स्वर ही आवाज़ को मीठा और भरोसेमंद बनाते हैं।",
      "exercise": {
       "kind": "hold-note",
       "notes": [
@@ -296,13 +309,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Hold Ga within 20 cents for 5 seconds."
+     "passTarget": "Hold Ga within 20 cents for 5 seconds.",
+     "script_en": "A swara is not just a passing pitch; it is a place where your voice can live. Today, practise holding each swara for five seconds in turn, from Sa up to Ni, using the harmonium to check each one. Your test note is Ga, which needs care because it is easy to drift sharp or flat. Listen to Ga on the harmonium, breathe, then sing and hold it. Watch the cents display and aim for a calm, straight line. If the line wobbles, sing more softly and focus on the drone. Steady swaras are what make a voice sound sweet and trustworthy."
     },
     {
      "id": "L2-7",
      "title": "The three saptaks",
      "type": "theory",
-     "script": "A saptak is a set of seven swaras, like an octave. Hindustani music uses three. The middle one, where we have been singing, is the madhya saptak. Below it is the mandra saptak, the low register, and above it is the taar saptak, the high register. The same note names repeat in each. So there is a lower Ni just below your Sa, and a high Sa above your Ni. Listen as the harmonium descends from Sa into the mandra saptak, down to lower Pa, and returns. Sing it softly, keeping the low notes relaxed and warm.",
+     "script": "सप्तक सात स्वरों का एक समूह है, जिसे अंग्रेज़ी में ऑक्टेव कहते हैं। हिंदुस्तानी संगीत में तीन सप्तक होते हैं। बीच वाला, जिसमें हम अब तक गा रहे थे, मध्य सप्तक है। उसके नीचे मंद्र सप्तक है, यानी निचला क्षेत्र, और उसके ऊपर तार सप्तक है, यानी ऊँचा क्षेत्र। हर सप्तक में स्वरों के वही नाम दोहराए जाते हैं। इसलिए आपके सा के ठीक नीचे एक मंद्र नि है, और आपके नि के ऊपर एक तार सा। सुनिए, हारमोनियम सा से उतरकर मंद्र सप्तक में जाता है, नीचे मंद्र प तक, और फिर लौट आता है। इसे धीरे से गाइए, नीचे के स्वरों को ढीला और गरमाहट भरा रखते हुए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -323,13 +337,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing lower Ni, Dha and Pa each within 30 cents and return to Sa."
+     "passTarget": "Sing lower Ni, Dha and Pa each within 30 cents and return to Sa.",
+     "script_en": "A saptak is a set of seven swaras, like an octave. Hindustani music uses three. The middle one, where we have been singing, is the madhya saptak. Below it is the mandra saptak, the low register, and above it is the taar saptak, the high register. The same note names repeat in each. So there is a lower Ni just below your Sa, and a high Sa above your Ni. Listen as the harmonium descends from Sa into the mandra saptak, down to lower Pa, and returns. Sing it softly, keeping the low notes relaxed and warm."
     },
     {
      "id": "L2-8",
      "title": "Reaching taar Sa",
      "type": "sing",
-     "script": "Now let us climb into the taar saptak. High notes are reached with openness, not force. Imagine the sound travelling up and forward while your throat stays loose. The harmonium will play Pa, Dha, Ni, high Sa, then touch high Re and return down to Pa. If high Re is out of reach today, sing only up to high Sa; your range will grow with gentle daily practice. Never strain to reach a note. A pleasant tone on a lower note is far better than a forced cry on a high one.",
+     "script": "अब तार सप्तक में चढ़ते हैं। ऊँचे स्वरों तक खुलेपन से पहुँचा जाता है, ज़ोर लगाकर नहीं। कल्पना कीजिए कि ध्वनि ऊपर और आगे की ओर जा रही है, जबकि आपका गला ढीला बना रहता है। हारमोनियम प, ध, नि, तार सा बजाएगा, फिर तार रे को छूकर वापस प तक उतरेगा। अगर आज तार रे पहुँच से बाहर हो, तो केवल तार सा तक गाइए, रोज़ के हल्के अभ्यास से आपकी पहुँच बढ़ती जाएगी। किसी स्वर तक पहुँचने के लिए कभी ज़ोर मत लगाइए। नीचे के स्वर पर मधुर आवाज़, ऊँचे स्वर पर ज़बरदस्ती की चीख से कहीं बेहतर है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -354,13 +369,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Reach high Sa within 25 cents with a relaxed tone."
+     "passTarget": "Reach high Sa within 25 cents with a relaxed tone.",
+     "script_en": "Now let us climb into the taar saptak. High notes are reached with openness, not force. Imagine the sound travelling up and forward while your throat stays loose. The harmonium will play Pa, Dha, Ni, high Sa, then touch high Re and return down to Pa. If high Re is out of reach today, sing only up to high Sa; your range will grow with gentle daily practice. Never strain to reach a note. A pleasant tone on a lower note is far better than a forced cry on a high one."
     },
     {
      "id": "L2-9",
      "title": "Across three saptaks",
      "type": "sing",
-     "script": "Let us join all three registers in one smooth line. Starting on lower Pa, you will climb through the mandra saptak, across the madhya saptak, up to high Sa, and then come all the way back to lower Pa. This is a wide journey, so take a full breath and breathe again wherever you need to. Keep the tone even. Your voice may feel different in different areas, fuller below and lighter above. That is normal. Our aim is to make the joins smooth, so the listener hears one continuous voice from bottom to top.",
+     "script": "आइए तीनों सप्तकों को एक सहज पंक्ति में जोड़ें। मंद्र प से शुरू करके आप मंद्र सप्तक से ऊपर चढ़ेंगे, मध्य सप्तक को पार करेंगे, तार सा तक जाएँगे, और फिर पूरे रास्ते वापस मंद्र प तक आएँगे। यह एक लंबी यात्रा है, इसलिए पूरी साँस लीजिए, और जहाँ ज़रूरत हो वहाँ फिर से साँस ले लीजिए। आवाज़ एकसार रखिए। अलग अलग हिस्सों में आपकी आवाज़ अलग लग सकती है, नीचे भरी भरी और ऊपर हल्की। यह स्वाभाविक है। हमारा लक्ष्य है जोड़ों को सहज बनाना, ताकि सुनने वाले को नीचे से ऊपर तक एक ही लगातार आवाज़ सुनाई दे।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -395,7 +411,8 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the whole range with every note within 30 cents."
+     "passTarget": "Sing the whole range with every note within 30 cents.",
+     "script_en": "Let us join all three registers in one smooth line. Starting on lower Pa, you will climb through the mandra saptak, across the madhya saptak, up to high Sa, and then come all the way back to lower Pa. This is a wide journey, so take a full breath and breathe again wherever you need to. Keep the tone even. Your voice may feel different in different areas, fuller below and lighter above. That is normal. Our aim is to make the joins smooth, so the listener hears one continuous voice from bottom to top."
     }
    ]
   },
@@ -408,7 +425,7 @@
      "id": "L3-1",
      "title": "Alankar 1: groups of three",
      "type": "alankar",
-     "script": "Welcome to alankars. An alankar, also called a palta, is a fixed pattern of notes that moves step by step up and down the scale. Alankars train your voice to move accurately and your mind to think in patterns. Our first one uses groups of three: Sa Re Ga, Re Ga Ma, Ga Ma Pa, and so on up to high Sa, then the same shape coming down. Practise slowly at first, singing the note names. When it becomes easy, sing it on aa. Accuracy always comes before speed. A slow, correct alankar is worth more than a fast, messy one.",
+     "script": "अलंकारों की दुनिया में आपका स्वागत है। अलंकार, जिसे पलटा भी कहते हैं, स्वरों का एक तय क्रम है, जो सप्तक में कदम दर कदम ऊपर और नीचे चलता है। अलंकार आपकी आवाज़ को सटीक चलना सिखाते हैं, और आपके मन को क्रम में सोचना। हमारा पहला अलंकार तीन तीन स्वरों के समूहों से बना है, सा रे ग, रे ग म, ग म प, और इसी तरह ऊपर तार सा तक, फिर उसी रूप में नीचे उतरना। शुरू में धीरे अभ्यास कीजिए, स्वरों के नाम गाते हुए। जब यह आसान हो जाए, तो इसे आ पर गाइए। सटीकता हमेशा गति से पहले आती है। धीमा और सही अलंकार, तेज़ और बिखरे हुए अलंकार से कहीं ज़्यादा कीमती है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -457,13 +474,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "Welcome to alankars. An alankar, also called a palta, is a fixed pattern of notes that moves step by step up and down the scale. Alankars train your voice to move accurately and your mind to think in patterns. Our first one uses groups of three: Sa Re Ga, Re Ga Ma, Ga Ma Pa, and so on up to high Sa, then the same shape coming down. Practise slowly at first, singing the note names. When it becomes easy, sing it on aa. Accuracy always comes before speed. A slow, correct alankar is worth more than a fast, messy one."
     },
     {
      "id": "L3-2",
      "title": "Alankar 2: groups of four",
      "type": "alankar",
-     "script": "The second alankar uses groups of four notes: Sa Re Ga Ma, Re Ga Ma Pa, Ga Ma Pa Dha, climbing until you reach high Sa. Coming down, it mirrors itself: high Sa Ni Dha Pa, Ni Dha Pa Ma, and so on, back to Sa. Give a tiny natural accent to the first note of each group; this helps you keep your place. Breathe between groups if you need to, but keep the rhythm even, like walking at a steady pace. Notice how Ma, Ni and high Sa feel inside each group, and keep them in tune.",
+     "script": "दूसरा अलंकार चार चार स्वरों के समूहों का है, सा रे ग म, रे ग म प, ग म प ध, और ऐसे ही चढ़ते हुए तार सा तक। उतरते समय यह अपना ही प्रतिबिंब बन जाता है, तार सा नि ध प, नि ध प म, और इसी तरह वापस सा तक। हर समूह के पहले स्वर पर हल्का सा स्वाभाविक ज़ोर दीजिए, इससे आपको अपनी जगह याद रहती है। ज़रूरत हो तो समूहों के बीच साँस लीजिए, पर लय एकसार रखिए, जैसे स्थिर चाल से चल रहे हों। ध्यान दीजिए कि हर समूह के भीतर म, नि और तार सा कैसे लगते हैं, और उन्हें सुर में रखिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -516,13 +534,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "The second alankar uses groups of four notes: Sa Re Ga Ma, Re Ga Ma Pa, Ga Ma Pa Dha, climbing until you reach high Sa. Coming down, it mirrors itself: high Sa Ni Dha Pa, Ni Dha Pa Ma, and so on, back to Sa. Give a tiny natural accent to the first note of each group; this helps you keep your place. Breathe between groups if you need to, but keep the rhythm even, like walking at a steady pace. Notice how Ma, Ni and high Sa feel inside each group, and keep them in tune."
     },
     {
      "id": "L3-3",
      "title": "Alankar 3: doubled notes",
      "type": "alankar",
-     "script": "In this alankar every note is sung twice: Sa Sa, Re Re, Ga Ga, all the way to high Sa, then down the same way. Repeating a note might seem easy, but it reveals whether your pitch is steady. The second note must be exactly the same as the first, without drifting. Try a gentle pulse on each repetition rather than stopping the sound completely. This pulsing skill will later help you sing fast passages cleanly. Keep watching the tracker. If the second note of a pair moves away, slow down and listen more carefully.",
+     "script": "इस अलंकार में हर स्वर दो बार गाया जाता है, सा सा, रे रे, ग ग, और ऐसे ही तार सा तक, फिर उसी तरह नीचे। किसी स्वर को दोहराना आसान लग सकता है, पर इससे पता चलता है कि आपका सुर स्थिर है या नहीं। दूसरा स्वर बिल्कुल पहले जैसा होना चाहिए, बिना खिसके। हर दोहराव पर ध्वनि को पूरी तरह रोकने के बजाय, एक हल्की सी धड़कन देने की कोशिश कीजिए। धड़कन देने का यह कौशल आगे चलकर तेज़ अंशों को साफ़ गाने में मदद करेगा। ट्रैकर पर नज़र रखते रहिए। अगर किसी जोड़ी का दूसरा स्वर खिसक जाए, तो गति धीमी कीजिए और ज़्यादा ध्यान से सुनिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -565,13 +584,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "In this alankar every note is sung twice: Sa Sa, Re Re, Ga Ga, all the way to high Sa, then down the same way. Repeating a note might seem easy, but it reveals whether your pitch is steady. The second note must be exactly the same as the first, without drifting. Try a gentle pulse on each repetition rather than stopping the sound completely. This pulsing skill will later help you sing fast passages cleanly. Keep watching the tracker. If the second note of a pair moves away, slow down and listen more carefully."
     },
     {
      "id": "L3-4",
      "title": "Alankar 4: skipping notes",
      "type": "alankar",
-     "script": "Now we leap. This alankar jumps over a note each time: Sa Ga, Re Ma, Ga Pa, Ma Dha, Pa Ni, Dha high Sa, and then the mirror image on the way down. Jumps are harder than steps because there is no note in between to guide you. Hear the second note in your mind before you sing it. If you miss, sing the skipped note quietly in between to find your way, then try the leap again. These leaps build a strong inner map of the scale.",
+     "script": "अब हम छलाँग लगाते हैं। यह अलंकार हर बार एक स्वर लाँघ जाता है, सा ग, रे म, ग प, म ध, प नि, ध तार सा, और फिर उतरते समय इसका प्रतिबिंब। छलाँगें कदमों से कठिन होती हैं, क्योंकि बीच में कोई स्वर रास्ता दिखाने के लिए नहीं होता। दूसरा स्वर गाने से पहले उसे मन में सुनिए। अगर चूक जाएँ, तो बीच का छूटा हुआ स्वर धीरे से गाकर रास्ता ढूँढिए, फिर छलाँग दोबारा लगाइए। ये छलाँगें आपके भीतर सप्तक का एक मज़बूत नक्शा बनाती हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -608,13 +628,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "Now we leap. This alankar jumps over a note each time: Sa Ga, Re Ma, Ga Pa, Ma Dha, Pa Ni, Dha high Sa, and then the mirror image on the way down. Jumps are harder than steps because there is no note in between to guide you. Hear the second note in your mind before you sing it. If you miss, sing the skipped note quietly in between to find your way, then try the leap again. These leaps build a strong inner map of the scale."
     },
     {
      "id": "L3-5",
      "title": "Alankar 5: step and return",
      "type": "alankar",
-     "script": "This pattern steps up and comes back: Sa Re Sa, Re Ga Re, Ga Ma Ga, and so on, climbing to high Sa, then descending in mirror form. It teaches your voice to leave a note and return to exactly the same place, which is the heart of good intonation. Pay special attention to the returning note. It should match the first one perfectly. This shape also prepares you for the small turns and ornaments you will hear in raagas later. Sing smoothly, letting each note flow into the next without a bump.",
+     "script": "यह क्रम एक कदम ऊपर जाता है और लौट आता है, सा रे सा, रे ग रे, ग म ग, और इसी तरह तार सा तक चढ़ते हुए, फिर प्रतिबिंब रूप में उतरते हुए। यह आपकी आवाज़ को किसी स्वर से हटकर ठीक उसी जगह लौटना सिखाता है, और यही अच्छे सुर का मूल है। लौटने वाले स्वर पर ख़ास ध्यान दीजिए। वह पहले स्वर से बिल्कुल मेल खाना चाहिए। यह रूप आपको उन छोटे मोड़ों और सजावटों के लिए भी तैयार करता है, जो आप आगे रागों में सुनेंगे। सहजता से गाइए, हर स्वर को बिना झटके के अगले स्वर में बहने दीजिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -671,13 +692,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "This pattern steps up and comes back: Sa Re Sa, Re Ga Re, Ga Ma Ga, and so on, climbing to high Sa, then descending in mirror form. It teaches your voice to leave a note and return to exactly the same place, which is the heart of good intonation. Pay special attention to the returning note. It should match the first one perfectly. This shape also prepares you for the small turns and ornaments you will hear in raagas later. Sing smoothly, letting each note flow into the next without a bump."
     },
     {
      "id": "L3-6",
      "title": "Alankar 6: the little wave",
      "type": "alankar",
-     "script": "Now a longer shape: Sa Re Ga Re Sa, then Re Ga Ma Ga Re, then Ga Ma Pa Ma Ga, continuing upward until the top of the group reaches high Sa. Then the mirror comes down. Each group is like a little wave rising and falling. Keep the wave smooth, and count five notes per group so you never lose track. This alankar is long, so plan your breathing. Breathe quickly between groups, never in the middle of one. It builds stamina and control at the same time.",
+     "script": "अब एक लंबा रूप, सा रे ग रे सा, फिर रे ग म ग रे, फिर ग म प म ग, और ऐसे ही ऊपर, जब तक समूह का सबसे ऊँचा स्वर तार सा न हो जाए। फिर प्रतिबिंब नीचे आता है। हर समूह एक छोटी लहर जैसा है, उठता और गिरता हुआ। लहर को सहज रखिए, और हर समूह में पाँच स्वर गिनिए, ताकि आप कभी भटकें नहीं। यह अलंकार लंबा है, इसलिए अपनी साँस की योजना बनाइए। समूहों के बीच जल्दी से साँस लीजिए, किसी समूह के बीच में कभी नहीं। इससे दम और नियंत्रण, दोनों एक साथ बढ़ते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -752,13 +774,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "Now a longer shape: Sa Re Ga Re Sa, then Re Ga Ma Ga Re, then Ga Ma Pa Ma Ga, continuing upward until the top of the group reaches high Sa. Then the mirror comes down. Each group is like a little wave rising and falling. Keep the wave smooth, and count five notes per group so you never lose track. This alankar is long, so plan your breathing. Breathe quickly between groups, never in the middle of one. It builds stamina and control at the same time."
     },
     {
      "id": "L3-7",
      "title": "Alankar 7: the turn",
      "type": "alankar",
-     "script": "This alankar contains a little turn: Sa Ga Re Sa, Re Ma Ga Re, Ga Pa Ma Ga, and so on up to high Sa, then the mirror coming down. You leap up, step back, and return home. Turns like this appear in countless raaga phrases, so learning them now will make your later singing graceful. Go slowly. The leap must land cleanly, and the step back must be small and precise. Once you can sing it with the names, try it on aa, keeping every note clear and separate.",
+     "script": "इस अलंकार में एक छोटा सा मोड़ है, सा ग रे सा, रे म ग रे, ग प म ग, और इसी तरह तार सा तक, फिर उतरते समय इसका प्रतिबिंब। आप ऊपर छलाँग लगाते हैं, एक कदम पीछे आते हैं, और घर लौट आते हैं। ऐसे मोड़ अनगिनत राग वाक्यांशों में आते हैं, इसलिए इन्हें अभी सीख लेने से आगे आपका गायन सुंदर और सुघड़ बनेगा। धीरे चलिए। छलाँग साफ़ जगह पर उतरनी चाहिए, और पीछे का कदम छोटा और सटीक होना चाहिए। जब आप इसे नाम लेकर गा सकें, तो इसे आ पर गाइए, हर स्वर को साफ़ और अलग रखते हुए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -821,13 +844,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "This alankar contains a little turn: Sa Ga Re Sa, Re Ma Ga Re, Ga Pa Ma Ga, and so on up to high Sa, then the mirror coming down. You leap up, step back, and return home. Turns like this appear in countless raaga phrases, so learning them now will make your later singing graceful. Go slowly. The leap must land cleanly, and the step back must be small and precise. Once you can sing it with the names, try it on aa, keeping every note clear and separate."
     },
     {
      "id": "L3-8",
      "title": "Alankar 8: five-note runs",
      "type": "alankar",
-     "script": "Our eighth alankar uses runs of five: Sa Re Ga Ma Pa, Re Ga Ma Pa Dha, Ga Ma Pa Dha Ni, Ma Pa Dha Ni high Sa. Then down: high Sa Ni Dha Pa Ma, and onward to Sa. These longer runs are the ancestors of the fast passages called taans, which you will learn in the final level. For now, keep them slow and even. Every note in the run deserves the same attention, especially the middle ones that beginners tend to rush or blur.",
+     "script": "हमारा आठवाँ अलंकार पाँच पाँच स्वरों की दौड़ से बना है, सा रे ग म प, रे ग म प ध, ग म प ध नि, म प ध नि तार सा। फिर नीचे, तार सा नि ध प म, और ऐसे ही आगे सा तक। ये लंबी दौड़ें उन तेज़ अंशों की पूर्वज हैं, जिन्हें तान कहते हैं, और जिन्हें आप अंतिम स्तर में सीखेंगे। अभी इन्हें धीमा और एकसार रखिए। दौड़ के हर स्वर को बराबर ध्यान मिलना चाहिए, ख़ासकर बीच वाले स्वरों को, जिन्हें शुरुआती विद्यार्थी अक्सर जल्दबाज़ी में या धुंधला गा देते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -880,13 +904,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents."
+     "passTarget": "Sing the full pattern up and down with at least 90 percent of notes within 30 cents.",
+     "script_en": "Our eighth alankar uses runs of five: Sa Re Ga Ma Pa, Re Ga Ma Pa Dha, Ga Ma Pa Dha Ni, Ma Pa Dha Ni high Sa. Then down: high Sa Ni Dha Pa Ma, and onward to Sa. These longer runs are the ancestors of the fast passages called taans, which you will learn in the final level. For now, keep them slow and even. Every note in the run deserves the same attention, especially the middle ones that beginners tend to rush or blur."
     },
     {
      "id": "L3-9",
      "title": "Faster: from barabar to dugun",
      "type": "alankar",
-     "script": "You have learned eight alankars at a slow, comfortable pace. Now we build speed. In Indian music, singing one note per beat is called barabar, meaning equal, and singing two notes per beat is called dugun, meaning double. First sing the four-note alankar slowly, as before. Then match the harmonium, which plays it at double speed. Keep the notes as clear as before; speed must never blur your sur. If you stumble, go back to the slower pace for a while. Practise every alankar slow, then faster, each day, and your voice will become agile.",
+     "script": "आपने आठ अलंकार धीमी, आरामदायक गति में सीख लिए हैं। अब हम गति बढ़ाते हैं। भारतीय संगीत में एक मात्रा पर एक स्वर गाने को बराबर कहते हैं, यानी समान, और एक मात्रा पर दो स्वर गाने को दुगुन कहते हैं, यानी दुगना। पहले चार स्वरों वाला अलंकार पहले की तरह धीरे गाइए। फिर हारमोनियम के साथ मिलाइए, जो उसे दुगनी गति से बजाता है। स्वर पहले जितने ही साफ़ रखिए, गति कभी आपके सुर को धुंधला न करे। अगर लड़खड़ाएँ, तो कुछ देर के लिए धीमी गति पर लौट जाइए। हर दिन हर अलंकार पहले धीरे, फिर तेज़ गाइए, और आपकी आवाज़ फुर्तीली हो जाएगी।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -939,7 +964,8 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing the four-note alankar at double speed with at least 85 percent of notes within 30 cents."
+     "passTarget": "Sing the four-note alankar at double speed with at least 85 percent of notes within 30 cents.",
+     "script_en": "You have learned eight alankars at a slow, comfortable pace. Now we build speed. In Indian music, singing one note per beat is called barabar, meaning equal, and singing two notes per beat is called dugun, meaning double. First sing the four-note alankar slowly, as before. Then match the harmonium, which plays it at double speed. Keep the notes as clear as before; speed must never blur your sur. If you stumble, go back to the slower pace for a while. Practise every alankar slow, then faster, each day, and your voice will become agile."
     }
    ]
   },
@@ -952,17 +978,18 @@
      "id": "L4-1",
      "title": "Komal and tivra swaras",
      "type": "theory",
-     "script": "Until now every note has been shuddha, natural. But five swaras can change their position, and these altered notes are called vikrit swaras. Re, Ga, Dha and Ni can be lowered by a half step; then they are called komal, which means soft. Ma is different: it can be raised by a half step, and then it is called tivra, meaning sharp or intense. Sa and Pa never change. So in total we have twelve notes in each saptak: seven shuddha, four komal and one tivra. These colourful notes give each raaga its unique mood.",
+     "script": "अब तक हर स्वर शुद्ध था, यानी अपनी स्वाभाविक जगह पर। लेकिन पाँच स्वर अपनी जगह बदल सकते हैं, और इन बदले हुए स्वरों को विकृत स्वर कहते हैं। रे, ग, ध और नि को आधा स्वर नीचे किया जा सकता है, तब उन्हें कोमल कहते हैं, जिसका अर्थ है नरम। म अलग है। उसे आधा स्वर ऊपर किया जा सकता है, और तब उसे तीव्र कहते हैं, यानी तेज़ या तीखा। सा और प कभी नहीं बदलते। इस तरह हर सप्तक में कुल बारह स्वर होते हैं, सात शुद्ध, चार कोमल और एक तीव्र। ये रंग भरे स्वर हर राग को उसका अनोखा भाव देते हैं।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Explain which swaras can be komal, which can be tivra, and which never change."
+     "passTarget": "Explain which swaras can be komal, which can be tivra, and which never change.",
+     "script_en": "Until now every note has been shuddha, natural. But five swaras can change their position, and these altered notes are called vikrit swaras. Re, Ga, Dha and Ni can be lowered by a half step; then they are called komal, which means soft. Ma is different: it can be raised by a half step, and then it is called tivra, meaning sharp or intense. Sa and Pa never change. So in total we have twelve notes in each saptak: seven shuddha, four komal and one tivra. These colourful notes give each raaga its unique mood."
     },
     {
      "id": "L4-2",
      "title": "Hearing komal Re and komal Ga",
      "type": "listen",
-     "script": "Listen closely. The harmonium will play Sa and shuddha Re, then Sa and komal Re. After that, Sa and shuddha Ga, then Sa and komal Ga. Komal notes often feel darker, more tender or serious, while shuddha notes feel brighter. Play the sequence several times, then try to name each pair before the screen shows it. Do not worry if they sound similar at first; your ear is learning a new skill. Within a few days, the difference will become as clear as the difference between two colours.",
+     "script": "ध्यान से सुनिए। हारमोनियम पहले सा और शुद्ध रे बजाएगा, फिर सा और कोमल रे। उसके बाद सा और शुद्ध ग, फिर सा और कोमल ग। कोमल स्वर अक्सर ज़्यादा गहरे, नाज़ुक या गंभीर लगते हैं, जबकि शुद्ध स्वर ज़्यादा उजले लगते हैं। इस क्रम को कई बार बजाइए, फिर स्क्रीन पर नाम दिखने से पहले हर जोड़ी को पहचानने की कोशिश कीजिए। अगर शुरू में ये एक जैसे लगें, तो चिंता मत कीजिए। आपका कान एक नया हुनर सीख रहा है। कुछ ही दिनों में यह फ़र्क़ उतना ही साफ़ हो जाएगा, जितना दो रंगों का फ़र्क़।",
      "exercise": {
       "kind": "listen-identify",
       "notes": [
@@ -985,13 +1012,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Tell komal from shuddha Re and Ga correctly four times in a row."
+     "passTarget": "Tell komal from shuddha Re and Ga correctly four times in a row.",
+     "script_en": "Listen closely. The harmonium will play Sa and shuddha Re, then Sa and komal Re. After that, Sa and shuddha Ga, then Sa and komal Ga. Komal notes often feel darker, more tender or serious, while shuddha notes feel brighter. Play the sequence several times, then try to name each pair before the screen shows it. Do not worry if they sound similar at first; your ear is learning a new skill. Within a few days, the difference will become as clear as the difference between two colours."
     },
     {
      "id": "L4-3",
      "title": "Singing komal Re and komal Ga",
      "type": "sing",
-     "script": "Now sing them. Komal Re sits very close to Sa, only a half step above. Komal Ga sits between shuddha Re and shuddha Ga. The harmonium plays Sa, komal Re, Sa, and then Sa, Re, komal Ga, Re, Sa. Sing slowly and let the pitch tracker guide you. Many singers let komal Re drift upward toward shuddha Re, so keep it low and gentle. Komal Ga should feel soft but not sad or droopy. These two notes will soon appear in beautiful raagas like Bhairav, Kafi and Todi.",
+     "script": "अब इन्हें गाइए। कोमल रे सा के बहुत पास है, सिर्फ़ आधा स्वर ऊपर। कोमल ग शुद्ध रे और शुद्ध ग के बीच में है। हारमोनियम बजाता है सा, कोमल रे, सा, और फिर सा, रे, कोमल ग, रे, सा। धीरे धीरे गाइए, और पिच ट्रैकर को आपको राह दिखाने दीजिए। बहुत से गायक कोमल रे को ऊपर शुद्ध रे की ओर खिसकने देते हैं, इसलिए इसे नीचा और हल्का रखिए। कोमल ग नरम लगना चाहिए, पर उदास या ढीला नहीं। ये दोनों स्वर जल्द ही भैरव, काफ़ी और तोड़ी जैसे सुंदर रागों में आएँगे।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1012,13 +1040,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing komal Re and komal Ga each within 25 cents."
+     "passTarget": "Sing komal Re and komal Ga each within 25 cents.",
+     "script_en": "Now sing them. Komal Re sits very close to Sa, only a half step above. Komal Ga sits between shuddha Re and shuddha Ga. The harmonium plays Sa, komal Re, Sa, and then Sa, Re, komal Ga, Re, Sa. Sing slowly and let the pitch tracker guide you. Many singers let komal Re drift upward toward shuddha Re, so keep it low and gentle. Komal Ga should feel soft but not sad or droopy. These two notes will soon appear in beautiful raagas like Bhairav, Kafi and Todi."
     },
     {
      "id": "L4-4",
      "title": "Singing tivra Ma",
      "type": "sing",
-     "script": "Tivra Ma is one half step above shuddha Ma, sitting just below Pa. It has a bright, yearning quality, and it is the soul of the evening raaga Yaman. Listen as the harmonium plays Ga, shuddha Ma, Ga, then Ga, tivra Ma, Pa, tivra Ma, Ga. Feel how tivra Ma leans toward Pa. Be careful not to let it rise all the way to Pa. Keep it light and precise. Watch the tracker show tivra Ma as a separate swara from shuddha Ma.",
+     "script": "तीव्र म शुद्ध म से आधा स्वर ऊपर है, प के ठीक नीचे। इसमें एक उजली, तड़प भरी बात है, और यही शाम के राग यमन की आत्मा है। सुनिए, हारमोनियम बजाता है ग, शुद्ध म, ग, फिर ग, तीव्र म, प, तीव्र म, ग। महसूस कीजिए कि तीव्र म कैसे प की ओर झुकता है। ध्यान रखिए कि यह चढ़ते चढ़ते पूरा प न बन जाए। इसे हल्का और सटीक रखिए। देखिए, ट्रैकर तीव्र म को शुद्ध म से अलग स्वर के रूप में दिखाता है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1039,13 +1068,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing tivra Ma within 25 cents, clearly separate from shuddha Ma."
+     "passTarget": "Sing tivra Ma within 25 cents, clearly separate from shuddha Ma.",
+     "script_en": "Tivra Ma is one half step above shuddha Ma, sitting just below Pa. It has a bright, yearning quality, and it is the soul of the evening raaga Yaman. Listen as the harmonium plays Ga, shuddha Ma, Ga, then Ga, tivra Ma, Pa, tivra Ma, Ga. Feel how tivra Ma leans toward Pa. Be careful not to let it rise all the way to Pa. Keep it light and precise. Watch the tracker show tivra Ma as a separate swara from shuddha Ma."
     },
     {
      "id": "L4-5",
      "title": "Komal Dha and komal Ni",
      "type": "sing",
-     "script": "Now the upper half. Komal Dha sits just above Pa and has a deep, often serious colour. Komal Ni sits just below shuddha Ni and has a warm, folk-like feeling. Listen to the harmonium: Pa, komal Dha, Pa, then Pa, shuddha Dha, komal Ni, shuddha Dha, Pa. Sing slowly, noticing how komal Dha pulls down toward Pa. You will meet komal Ni very soon in the much-loved raaga Kafi, and komal Dha in the morning raaga Bhairav.",
+     "script": "अब ऊपर का आधा हिस्सा। कोमल ध प के ठीक ऊपर है, और इसका रंग गहरा, अक्सर गंभीर होता है। कोमल नि शुद्ध नि के ठीक नीचे है, और इसमें एक गर्माहट भरा, लोक संगीत जैसा भाव है। हारमोनियम सुनिए, प, कोमल ध, प, फिर प, शुद्ध ध, कोमल नि, शुद्ध ध, प। धीरे धीरे गाइए, और ध्यान दीजिए कि कोमल ध कैसे नीचे प की ओर खिंचता है। कोमल नि से आपकी मुलाक़ात बहुत जल्द सबके प्यारे राग काफ़ी में होगी, और कोमल ध से सुबह के राग भैरव में।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1066,13 +1096,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing komal Dha and komal Ni each within 25 cents."
+     "passTarget": "Sing komal Dha and komal Ni each within 25 cents.",
+     "script_en": "Now the upper half. Komal Dha sits just above Pa and has a deep, often serious colour. Komal Ni sits just below shuddha Ni and has a warm, folk-like feeling. Listen to the harmonium: Pa, komal Dha, Pa, then Pa, shuddha Dha, komal Ni, shuddha Dha, Pa. Sing slowly, noticing how komal Dha pulls down toward Pa. You will meet komal Ni very soon in the much-loved raaga Kafi, and komal Dha in the morning raaga Bhairav."
     },
     {
      "id": "L4-6",
      "title": "All twelve swaras",
      "type": "sing",
-     "script": "Let us put all twelve notes together. Starting from Sa, the harmonium climbs every half step: Sa, komal Re, Re, komal Ga, Ga, Ma, tivra Ma, Pa, komal Dha, Dha, komal Ni, Ni and high Sa, then comes down again. This is a real test of the ear, because the steps are very small. Sing slowly with the names, saying komal or tivra in your mind as you sing each altered note. If one note keeps going wrong, practise it alone with the harmonium before trying the whole line again.",
+     "script": "आइए, बारहों स्वर एक साथ लगाएँ। सा से शुरू करके हारमोनियम हर आधे स्वर पर चढ़ता है, सा, कोमल रे, रे, कोमल ग, ग, म, तीव्र म, प, कोमल ध, ध, कोमल नि, नि और तार सा, और फिर वापस नीचे उतरता है। यह कान की असली परीक्षा है, क्योंकि कदम बहुत छोटे हैं। नाम लेते हुए धीरे धीरे गाइए, और हर बदले हुए स्वर को गाते समय मन में कोमल या तीव्र कहिए। अगर कोई एक स्वर बार बार गलत हो रहा है, तो पूरी पंक्ति दोबारा गाने से पहले उसे अकेले हारमोनियम के साथ रियाज़ कीजिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1111,23 +1142,25 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing all twelve swaras up and down with at least 85 percent within 30 cents."
+     "passTarget": "Sing all twelve swaras up and down with at least 85 percent within 30 cents.",
+     "script_en": "Let us put all twelve notes together. Starting from Sa, the harmonium climbs every half step: Sa, komal Re, Re, komal Ga, Ga, Ma, tivra Ma, Pa, komal Dha, Dha, komal Ni, Ni and high Sa, then comes down again. This is a real test of the ear, because the steps are very small. Sing slowly with the names, saying komal or tivra in your mind as you sing each altered note. If one note keeps going wrong, practise it alone with the harmonium before trying the whole line again."
     },
     {
      "id": "L4-7",
      "title": "The ten thaats",
      "type": "theory",
-     "script": "A thaat is a parent scale of seven notes, always climbing in order. In the twentieth century the musicologist Pandit Vishnu Narayan Bhatkhande grouped raagas under ten thaats. Bilawal has all shuddha notes. Kalyan has tivra Ma. Khamaj has komal Ni. Kafi has komal Ga and Ni. Asavari has komal Ga, Dha and Ni. Bhairavi has all four komal notes. Bhairav has komal Re and Dha. Marwa has komal Re and tivra Ma. Purvi has komal Re, komal Dha and tivra Ma. Todi has komal Re, Ga and Dha with tivra Ma. A thaat is not a raaga, but it is a helpful family name.",
+     "script": "थाट सात स्वरों का एक जनक ढाँचा है, जो हमेशा क्रम से चढ़ता है। बीसवीं सदी में संगीतशास्त्री पंडित विष्णु नारायण भातखंडे ने रागों को दस थाटों में बाँटा। बिलावल में सभी स्वर शुद्ध हैं। कल्याण में तीव्र म है। खमाज में कोमल नि है। काफ़ी में कोमल ग और नि हैं। आसावरी में कोमल ग, ध और नि हैं। भैरवी में चारों कोमल स्वर हैं। भैरव में कोमल रे और ध हैं। मारवा में कोमल रे और तीव्र म हैं। पूर्वी में कोमल रे, कोमल ध और तीव्र म हैं। तोड़ी में कोमल रे, ग और ध के साथ तीव्र म है। थाट राग नहीं है, पर यह एक काम का पारिवारिक नाम है।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Name the ten thaats and the altered notes in each."
+     "passTarget": "Name the ten thaats and the altered notes in each.",
+     "script_en": "A thaat is a parent scale of seven notes, always climbing in order. In the twentieth century the musicologist Pandit Vishnu Narayan Bhatkhande grouped raagas under ten thaats. Bilawal has all shuddha notes. Kalyan has tivra Ma. Khamaj has komal Ni. Kafi has komal Ga and Ni. Asavari has komal Ga, Dha and Ni. Bhairavi has all four komal notes. Bhairav has komal Re and Dha. Marwa has komal Re and tivra Ma. Purvi has komal Re, komal Dha and tivra Ma. Todi has komal Re, Ga and Dha with tivra Ma. A thaat is not a raaga, but it is a helpful family name."
     },
     {
      "id": "L4-8",
      "title": "Singing thaats one to five",
      "type": "sing",
-     "script": "Let us sing the first five thaats, each climbing from Sa to high Sa. The harmonium plays Bilawal, then Kalyan, Khamaj, Kafi and Asavari, with a short pause between them. Listen for which note changes each time. In Kalyan, Ma becomes tivra. In Khamaj, Ni becomes komal. In Kafi, Ga and Ni are komal. In Asavari, Dha joins them. Sing each thaat slowly and notice how the mood shifts, from bright and open to softer and more serious.",
+     "script": "आइए, पहले पाँच थाट गाएँ, हर एक सा से तार सा तक चढ़ते हुए। हारमोनियम बिलावल बजाएगा, फिर कल्याण, खमाज, काफ़ी और आसावरी, बीच में छोटे छोटे विराम के साथ। हर बार सुनिए कि कौन सा स्वर बदलता है। कल्याण में म तीव्र हो जाता है। खमाज में नि कोमल हो जाता है। काफ़ी में ग और नि कोमल हैं। आसावरी में ध भी उनके साथ जुड़ जाता है। हर थाट धीरे धीरे गाइए, और ध्यान दीजिए कि भाव कैसे बदलता है, उजले और खुले से लेकर नरम और ज़्यादा गंभीर तक।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1183,13 +1216,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing all five thaats with the correct altered notes, at least 85 percent within 30 cents."
+     "passTarget": "Sing all five thaats with the correct altered notes, at least 85 percent within 30 cents.",
+     "script_en": "Let us sing the first five thaats, each climbing from Sa to high Sa. The harmonium plays Bilawal, then Kalyan, Khamaj, Kafi and Asavari, with a short pause between them. Listen for which note changes each time. In Kalyan, Ma becomes tivra. In Khamaj, Ni becomes komal. In Kafi, Ga and Ni are komal. In Asavari, Dha joins them. Sing each thaat slowly and notice how the mood shifts, from bright and open to softer and more serious."
     },
     {
      "id": "L4-9",
      "title": "Singing thaats six to ten",
      "type": "sing",
-     "script": "Now the remaining five thaats: Bhairavi, Bhairav, Marwa, Purvi and Todi. These contain more komal notes and tivra Ma, so they need extra care. Bhairavi uses komal Re, Ga, Dha and Ni. Bhairav uses komal Re and komal Dha with shuddha Ga and Ni, giving a solemn morning feeling. Marwa has komal Re and tivra Ma. Purvi adds komal Dha to that. Todi has komal Re, Ga and Dha with tivra Ma. Sing slowly, and celebrate: you now know all twelve notes and every thaat.",
+     "script": "अब बाकी पाँच थाट, भैरवी, भैरव, मारवा, पूर्वी और तोड़ी। इनमें ज़्यादा कोमल स्वर और तीव्र म हैं, इसलिए इन पर ख़ास ध्यान चाहिए। भैरवी में कोमल रे, ग, ध और नि लगते हैं। भैरव में शुद्ध ग और नि के साथ कोमल रे और कोमल ध लगते हैं, जिससे सुबह का एक गंभीर भाव आता है। मारवा में कोमल रे और तीव्र म हैं। पूर्वी उसमें कोमल ध जोड़ देता है। तोड़ी में कोमल रे, ग और ध के साथ तीव्र म है। धीरे धीरे गाइए, और ख़ुशी मनाइए। अब आप बारहों स्वर और हर थाट जानते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1245,7 +1279,8 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing all five thaats with the correct altered notes, at least 85 percent within 30 cents."
+     "passTarget": "Sing all five thaats with the correct altered notes, at least 85 percent within 30 cents.",
+     "script_en": "Now the remaining five thaats: Bhairavi, Bhairav, Marwa, Purvi and Todi. These contain more komal notes and tivra Ma, so they need extra care. Bhairavi uses komal Re, Ga, Dha and Ni. Bhairav uses komal Re and komal Dha with shuddha Ga and Ni, giving a solemn morning feeling. Marwa has komal Re and tivra Ma. Purvi adds komal Dha to that. Todi has komal Re, Ga and Dha with tivra Ma. Sing slowly, and celebrate: you now know all twelve notes and every thaat."
     }
    ]
   },
@@ -1258,7 +1293,7 @@
      "id": "L5-1",
      "title": "Laya and matra",
      "type": "taal",
-     "script": "Melody is half of music; rhythm is the other half. In Hindustani music, tempo is called laya. Slow tempo is vilambit, medium is madhya, and fast is drut. Each beat is called a matra. A fixed cycle of matras is called a taal, and one full cycle is called an avartan. The first beat of the cycle, the strongest one, is called sam, and singers and drummers love to land on it together. Today, simply clap along with the harmonium, which plays Sa on every beat. Count aloud from one to eight and feel the steady pulse.",
+     "script": "संगीत का आधा हिस्सा धुन है, और बाकी आधा हिस्सा ताल। हिंदुस्तानी संगीत में गति को लय कहते हैं। धीमी लय विलंबित कहलाती है, बीच की लय मध्य, और तेज़ लय द्रुत। हर एक गिनती को मात्रा कहते हैं। मात्राओं के एक तय चक्र को ताल कहते हैं, और एक पूरे चक्र को आवर्तन। चक्र की पहली मात्रा, जो सबसे ज़ोरदार होती है, सम कहलाती है, और गायक और तबला वादक उस पर एक साथ पहुँचना बहुत पसंद करते हैं। आज बस हारमोनियम के साथ ताली बजाइए, जो हर मात्रा पर सा बजाता है। एक से आठ तक ज़ोर से गिनिए, और उस स्थिर धड़कन को महसूस कीजिए।",
      "exercise": {
       "kind": "taal-count",
       "notes": [
@@ -1278,13 +1313,14 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Clap 8 steady matras in time with the harmonium for four cycles."
+     "passTarget": "Clap 8 steady matras in time with the harmonium for four cycles.",
+     "script_en": "Melody is half of music; rhythm is the other half. In Hindustani music, tempo is called laya. Slow tempo is vilambit, medium is madhya, and fast is drut. Each beat is called a matra. A fixed cycle of matras is called a taal, and one full cycle is called an avartan. The first beat of the cycle, the strongest one, is called sam, and singers and drummers love to land on it together. Today, simply clap along with the harmonium, which plays Sa on every beat. Count aloud from one to eight and feel the steady pulse."
     },
     {
      "id": "L5-2",
      "title": "Theka, tali and khali: Dadra",
      "type": "taal",
-     "script": "A theka is the basic pattern of drum syllables, called bols, that defines a taal. Each taal is divided into sections called vibhag. The start of a vibhag is shown with either a clap, called tali, or a gentle wave of the hand, called khali, which means empty. Our first taal is Dadra, six matras in two vibhags of three. Its theka is Dha Dhi Na, Dha Ti Na. Clap on beat one, the sam, and wave on beat four, the khali. Recite the bols as you clap. Dadra has a gentle swing and is used in light songs and bhajans.",
+     "script": "ठेका तबले के अक्षरों का वह मूल क्रम है, जिससे कोई ताल पहचाना जाता है। इन अक्षरों को बोल कहते हैं। हर ताल विभागों में बँटा होता है। विभाग की शुरुआत या तो ताली से दिखाई जाती है, या हाथ को हल्के से लहराकर, जिसे खाली कहते हैं, यानी रिक्त। हमारा पहला ताल दादरा है, छह मात्राएँ, तीन तीन के दो विभागों में। इसका ठेका है धा धी ना, धा ति ना। पहली मात्रा यानी सम पर ताली दीजिए, और चौथी मात्रा यानी खाली पर हाथ लहराइए। ताली देते हुए बोल बोलिए। दादरा में एक कोमल झूला सा है, और यह हल्के गीतों और भजनों में इस्तेमाल होता है।",
      "exercise": {
       "kind": "taal-count",
       "notes": [
@@ -1318,13 +1354,14 @@
       ],
       "clap": "X 0: clap on matra 1 (sam), wave on 4 (khali)"
      },
-     "passTarget": "Recite Dadra's bols with correct clap and wave for four cycles without stopping."
+     "passTarget": "Recite Dadra's bols with correct clap and wave for four cycles without stopping.",
+     "script_en": "A theka is the basic pattern of drum syllables, called bols, that defines a taal. Each taal is divided into sections called vibhag. The start of a vibhag is shown with either a clap, called tali, or a gentle wave of the hand, called khali, which means empty. Our first taal is Dadra, six matras in two vibhags of three. Its theka is Dha Dhi Na, Dha Ti Na. Clap on beat one, the sam, and wave on beat four, the khali. Recite the bols as you clap. Dadra has a gentle swing and is used in light songs and bhajans."
     },
     {
      "id": "L5-3",
      "title": "Keherwa: eight beats",
      "type": "taal",
-     "script": "Keherwa is an eight-matra taal with two vibhags of four. Its theka is Dha Ge Na Ti, Na Ka Dhi Na. Clap on beat one, the sam, and wave on beat five, the khali. Keherwa is everywhere in film songs, ghazals and folk music, so it may already feel familiar. Recite the bols slowly while clapping, then let the harmonium play Sa on each beat and keep counting. Notice how the khali half feels lighter, like breathing out.",
+     "script": "कहरवा आठ मात्राओं का ताल है, चार चार के दो विभागों में। इसका ठेका है धा गे ना ति, ना क धी ना। पहली मात्रा यानी सम पर ताली दीजिए, और पाँचवीं मात्रा यानी खाली पर हाथ लहराइए। कहरवा फ़िल्मी गीतों, ग़ज़लों और लोक संगीत में हर जगह है, इसलिए यह शायद आपको पहले से जाना पहचाना लगे। ताली देते हुए धीरे धीरे बोल बोलिए, फिर हारमोनियम को हर मात्रा पर सा बजाने दीजिए, और गिनती जारी रखिए। ध्यान दीजिए कि खाली वाला आधा हिस्सा कितना हल्का लगता है, जैसे साँस बाहर छोड़ना।",
      "exercise": {
       "kind": "taal-count",
       "notes": [
@@ -1362,13 +1399,14 @@
       ],
       "clap": "X 0: clap on matra 1 (sam), wave on 5 (khali)"
      },
-     "passTarget": "Recite Keherwa's bols with correct clap and wave for four cycles."
+     "passTarget": "Recite Keherwa's bols with correct clap and wave for four cycles.",
+     "script_en": "Keherwa is an eight-matra taal with two vibhags of four. Its theka is Dha Ge Na Ti, Na Ka Dhi Na. Clap on beat one, the sam, and wave on beat five, the khali. Keherwa is everywhere in film songs, ghazals and folk music, so it may already feel familiar. Recite the bols slowly while clapping, then let the harmonium play Sa on each beat and keep counting. Notice how the khali half feels lighter, like breathing out."
     },
     {
      "id": "L5-4",
      "title": "Teentaal: sixteen beats",
      "type": "taal",
-     "script": "Teentaal is the most important taal in Hindustani music. It has sixteen matras in four vibhags of four. Its theka is Dha Dhin Dhin Dha, Dha Dhin Dhin Dha, Dha Tin Tin Ta, Ta Dhin Dhin Dha. Clap on beat one, the sam, marked with a cross. Clap again on beat five. Wave on beat nine, the khali, and clap on beat thirteen. Notice that the khali section uses the lighter bols Tin and Ta. Recite and clap the full cycle many times; most of the compositions you learn will be in Teentaal.",
+     "script": "तीनताल हिंदुस्तानी संगीत का सबसे महत्वपूर्ण ताल है। इसमें सोलह मात्राएँ हैं, चार चार के चार विभागों में। इसका ठेका है धा धिं धिं धा, धा धिं धिं धा, धा तिं तिं ता, ता धिं धिं धा। पहली मात्रा यानी सम पर ताली दीजिए, जिसे क्रॉस के निशान से दिखाया जाता है। पाँचवीं मात्रा पर फिर ताली दीजिए। नौवीं मात्रा यानी खाली पर हाथ लहराइए, और तेरहवीं मात्रा पर ताली दीजिए। ध्यान दीजिए कि खाली वाले विभाग में हल्के बोल तिं और ता आते हैं। पूरा आवर्तन कई बार बोलिए और ताली दीजिए। आप जो बंदिशें सीखेंगे, उनमें से ज़्यादातर तीनताल में ही होंगी।",
      "exercise": {
       "kind": "taal-count",
       "notes": [
@@ -1424,13 +1462,14 @@
       ],
       "clap": "X 2 0 3: clap on matra 1 (sam, X), clap on 5 (2), wave on 9 (khali, 0), clap on 13 (3)"
      },
-     "passTarget": "Recite Teentaal's 16 bols with correct claps and wave for four cycles."
+     "passTarget": "Recite Teentaal's 16 bols with correct claps and wave for four cycles.",
+     "script_en": "Teentaal is the most important taal in Hindustani music. It has sixteen matras in four vibhags of four. Its theka is Dha Dhin Dhin Dha, Dha Dhin Dhin Dha, Dha Tin Tin Ta, Ta Dhin Dhin Dha. Clap on beat one, the sam, marked with a cross. Clap again on beat five. Wave on beat nine, the khali, and clap on beat thirteen. Notice that the khali section uses the lighter bols Tin and Ta. Recite and clap the full cycle many times; most of the compositions you learn will be in Teentaal."
     },
     {
      "id": "L5-5",
      "title": "Rupak: seven beats",
      "type": "taal",
-     "script": "Rupak is a seven-matra taal with vibhags of three, two and two. Its theka is Tin Tin Na, Dhi Na, Dhi Na. Rupak is unusual because its first beat, the sam, is also khali, so we begin with a wave rather than a clap. Then clap on beat four and beat six. Rupak has a lilting, uneven feel, three plus two plus two, that is lovely for medium tempo compositions. Recite slowly at first. Odd-numbered taals take a little more concentration, so be patient.",
+     "script": "रूपक सात मात्राओं का ताल है, जिसके विभाग तीन, दो और दो मात्राओं के हैं। इसका ठेका है तिं तिं ना, धी ना, धी ना। रूपक अनोखा है, क्योंकि इसकी पहली मात्रा, यानी सम, खाली भी है। इसलिए हम ताली की जगह हाथ लहराकर शुरू करते हैं। फिर चौथी और छठी मात्रा पर ताली दीजिए। रूपक की चाल लहराती हुई और असमान है, तीन और दो और दो, जो मध्य लय की बंदिशों के लिए बहुत सुंदर है। शुरू में धीरे धीरे बोलिए। विषम मात्राओं वाले तालों में थोड़ी ज़्यादा एकाग्रता चाहिए, इसलिए धीरज रखिए।",
      "exercise": {
       "kind": "taal-count",
       "notes": [
@@ -1467,13 +1506,14 @@
       ],
       "clap": "0 1 2: matra 1 is both sam and khali, so wave on 1, then clap on 4 and 6"
      },
-     "passTarget": "Recite Rupak's bols with wave on 1 and claps on 4 and 6 for four cycles."
+     "passTarget": "Recite Rupak's bols with wave on 1 and claps on 4 and 6 for four cycles.",
+     "script_en": "Rupak is a seven-matra taal with vibhags of three, two and two. Its theka is Tin Tin Na, Dhi Na, Dhi Na. Rupak is unusual because its first beat, the sam, is also khali, so we begin with a wave rather than a clap. Then clap on beat four and beat six. Rupak has a lilting, uneven feel, three plus two plus two, that is lovely for medium tempo compositions. Recite slowly at first. Odd-numbered taals take a little more concentration, so be patient."
     },
     {
      "id": "L5-6",
      "title": "Jhaptaal: ten beats",
      "type": "taal",
-     "script": "Jhaptaal has ten matras in four vibhags of two, three, two and three. Its theka is Dhi Na, Dhi Dhi Na, Ti Na, Dhi Dhi Na. Clap on beat one, the sam, clap on beat three, wave on beat six for khali, and clap on beat eight. The pattern of short and long sections gives Jhaptaal a dignified, rolling movement. Many beautiful classical compositions are set in it. Recite the bols and clap until you can do several cycles without stopping to think.",
+     "script": "झपताल में दस मात्राएँ हैं, दो, तीन, दो और तीन मात्राओं के चार विभागों में। इसका ठेका है धी ना, धी धी ना, ति ना, धी धी ना। पहली मात्रा यानी सम पर ताली दीजिए, तीसरी मात्रा पर ताली, छठी मात्रा पर खाली के लिए हाथ लहराइए, और आठवीं मात्रा पर ताली दीजिए। छोटे और लंबे विभागों का यह क्रम झपताल को एक गरिमा भरी, बहती हुई चाल देता है। बहुत सी सुंदर शास्त्रीय बंदिशें इसी ताल में बनी हैं। बोल बोलते हुए ताली देते रहिए, जब तक आप बिना रुके और बिना सोचे कई आवर्तन न कर सकें।",
      "exercise": {
       "kind": "taal-count",
       "notes": [
@@ -1517,13 +1557,14 @@
       ],
       "clap": "X 2 0 3: clap on matra 1 (sam), clap on 3, wave on 6 (khali), clap on 8"
      },
-     "passTarget": "Recite Jhaptaal's bols with correct claps and wave for four cycles."
+     "passTarget": "Recite Jhaptaal's bols with correct claps and wave for four cycles.",
+     "script_en": "Jhaptaal has ten matras in four vibhags of two, three, two and three. Its theka is Dhi Na, Dhi Dhi Na, Ti Na, Dhi Dhi Na. Clap on beat one, the sam, clap on beat three, wave on beat six for khali, and clap on beat eight. The pattern of short and long sections gives Jhaptaal a dignified, rolling movement. Many beautiful classical compositions are set in it. Recite the bols and clap until you can do several cycles without stopping to think."
     },
     {
      "id": "L5-7",
      "title": "Ektaal: twelve beats",
      "type": "taal",
-     "script": "Ektaal has twelve matras divided into six vibhags of two beats each. Its theka is Dhin Dhin, Dhage Tirakita, Tu Na, Kat Ta, Dhage Tirakita, Dhi Na. The hand pattern is clap on beat one for sam, wave on beat three, clap on beat five, wave on beat seven, then clap on beats nine and eleven. Ektaal is often played very slowly for the grand opening of a khayal, the main form of classical vocal music, and also very fast for lively compositions.",
+     "script": "एकताल में बारह मात्राएँ हैं, जो दो दो मात्राओं के छह विभागों में बँटी हैं। इसका ठेका है धिं धिं, धागे तिरकिट, तू ना, कत ता, धागे तिरकिट, धी ना। हाथ का क्रम यह है, पहली मात्रा पर सम की ताली, तीसरी पर हाथ लहराइए, पाँचवीं पर ताली, सातवीं पर हाथ लहराइए, फिर नौवीं और ग्यारहवीं मात्रा पर ताली। एकताल अक्सर ख़याल की भव्य शुरुआत के लिए बहुत धीमी लय में बजाया जाता है। ख़याल शास्त्रीय गायन की मुख्य विधा है। और यही ताल जोशीली बंदिशों के लिए बहुत तेज़ लय में भी बजाया जाता है।",
      "exercise": {
       "kind": "taal-count",
       "notes": [
@@ -1573,13 +1614,14 @@
       ],
       "clap": "X 0 2 0 3 4: clap on matra 1 (sam), wave on 3, clap on 5, wave on 7, clap on 9 and 11"
      },
-     "passTarget": "Recite Ektaal's bols with correct claps and waves for four cycles."
+     "passTarget": "Recite Ektaal's bols with correct claps and waves for four cycles.",
+     "script_en": "Ektaal has twelve matras divided into six vibhags of two beats each. Its theka is Dhin Dhin, Dhage Tirakita, Tu Na, Kat Ta, Dhage Tirakita, Dhi Na. The hand pattern is clap on beat one for sam, wave on beat three, clap on beat five, wave on beat seven, then clap on beats nine and eleven. Ektaal is often played very slowly for the grand opening of a khayal, the main form of classical vocal music, and also very fast for lively compositions."
     },
     {
      "id": "L5-8",
      "title": "Singing an alankar in Teentaal",
      "type": "alankar",
-     "script": "Now we combine melody and rhythm. The doubled-note alankar fits Teentaal perfectly: Sa Sa, Re Re, Ga Ga, Ma Ma, Pa Pa, Dha Dha, Ni Ni, high Sa high Sa makes exactly sixteen notes, one full avartan. The descent fills a second avartan. Sing one note per matra while the app keeps the theka. Make sure your first Sa lands exactly on sam, and that the descent begins on sam too. Keeping your place in the taal while singing is a major milestone.",
+     "script": "अब हम धुन और ताल को मिलाते हैं। दोहरे स्वरों वाला अलंकार तीनताल में बिल्कुल ठीक बैठता है। सा सा, रे रे, ग ग, म म, प प, ध ध, नि नि, तार सा तार सा, इससे ठीक सोलह स्वर बनते हैं, यानी एक पूरा आवर्तन। अवरोह दूसरा आवर्तन भरता है। हर मात्रा पर एक स्वर गाइए, जबकि ऐप ठेका चलाता रहे। ध्यान रखिए कि आपका पहला सा ठीक सम पर आए, और अवरोह भी सम पर ही शुरू हो। गाते हुए ताल में अपनी जगह बनाए रखना एक बड़ी उपलब्धि है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1651,13 +1693,14 @@
       ],
       "clap": "X 2 0 3: clap on matra 1 (sam, X), clap on 5 (2), wave on 9 (khali, 0), clap on 13 (3)"
      },
-     "passTarget": "Start both avartans on sam and keep 90 percent of notes within 30 cents."
+     "passTarget": "Start both avartans on sam and keep 90 percent of notes within 30 cents.",
+     "script_en": "Now we combine melody and rhythm. The doubled-note alankar fits Teentaal perfectly: Sa Sa, Re Re, Ga Ga, Ma Ma, Pa Pa, Dha Dha, Ni Ni, high Sa high Sa makes exactly sixteen notes, one full avartan. The descent fills a second avartan. Sing one note per matra while the app keeps the theka. Make sure your first Sa lands exactly on sam, and that the descent begins on sam too. Keeping your place in the taal while singing is a major milestone."
     },
     {
      "id": "L5-9",
      "title": "Dugun in Teentaal",
      "type": "alankar",
-     "script": "Let us sing at double speed inside the taal. Remember, dugun means two notes in each matra. Using the four-note alankar, you will sing Sa Re on beat one, Ga Ma on beat two, and so on. The theka stays at the same speed, but your notes move twice as fast. Start the first group on sam. If you lose the beat, stop, listen to the theka for one cycle, and come back in on sam. This is exactly how real performers build excitement.",
+     "script": "आइए, ताल के अंदर दुगुनी गति से गाएँ। याद रखिए, दुगुन का अर्थ है हर मात्रा में दो स्वर। चार स्वरों वाले अलंकार में आप पहली मात्रा पर सा रे गाएँगे, दूसरी मात्रा पर ग म, और इसी तरह आगे। ठेका उसी गति पर रहता है, पर आपके स्वर दुगुनी तेज़ी से चलते हैं। पहला समूह सम से शुरू कीजिए। अगर ताल छूट जाए, तो रुकिए, एक आवर्तन तक ठेका सुनिए, और फिर सम पर वापस आइए। असली कलाकार ठीक इसी तरह जोश बढ़ाते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1738,7 +1781,8 @@
       ],
       "clap": "X 2 0 3: clap on matra 1 (sam, X), clap on 5 (2), wave on 9 (khali, 0), clap on 13 (3)"
      },
-     "passTarget": "Sing the four-note alankar in dugun, starting on sam, with 85 percent of notes within 30 cents."
+     "passTarget": "Sing the four-note alankar in dugun, starting on sam, with 85 percent of notes within 30 cents.",
+     "script_en": "Let us sing at double speed inside the taal. Remember, dugun means two notes in each matra. Using the four-note alankar, you will sing Sa Re on beat one, Ga Ma on beat two, and so on. The theka stays at the same speed, but your notes move twice as fast. Start the first group on sam. If you lose the beat, stop, listen to the theka for one cycle, and come back in on sam. This is exactly how real performers build excitement."
     }
    ]
   },
@@ -1751,27 +1795,29 @@
      "id": "L6-1",
      "title": "What makes a raaga",
      "type": "theory",
-     "script": "A raaga is much more than a scale. It is a melodic personality with its own rules and mood. First, it has an aroha, the way it climbs, and an avaroha, the way it descends; these may use different notes or skip some. Notes that a raaga never uses are called varjit, meaning forbidden. Second, it has a pakad, a short signature phrase that reveals its identity, like a face you recognise instantly. Third, certain notes are emphasised more than others. A raaga needs at least five notes. When you learn a raaga, you learn how its notes like to move, not just which notes it uses.",
+     "script": "राग स्वरों के एक क्रम से कहीं ज़्यादा है। यह एक सुरीला व्यक्तित्व है, जिसके अपने नियम और अपना भाव होता है। पहली बात, इसका एक आरोह होता है, यानी चढ़ने का ढंग, और एक अवरोह, यानी उतरने का ढंग। इनमें अलग स्वर हो सकते हैं, या कुछ स्वर छोड़े जा सकते हैं। जिन स्वरों को कोई राग कभी नहीं लगाता, उन्हें वर्जित कहते हैं, यानी मना किए हुए। दूसरी बात, इसकी एक पकड़ होती है, स्वरों का एक छोटा सा समूह जो इसकी पहचान खोल देता है, जैसे कोई चेहरा जिसे आप तुरंत पहचान लेते हैं। तीसरी बात, कुछ स्वरों पर दूसरों से ज़्यादा ज़ोर दिया जाता है। किसी राग में कम से कम पाँच स्वर होने चाहिए। जब आप कोई राग सीखते हैं, तो आप यह सीखते हैं कि उसके स्वर कैसे चलना पसंद करते हैं, सिर्फ़ यह नहीं कि उसमें कौन से स्वर लगते हैं।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Explain aroha, avaroha, varjit and pakad in your own words."
+     "passTarget": "Explain aroha, avaroha, varjit and pakad in your own words.",
+     "script_en": "A raaga is much more than a scale. It is a melodic personality with its own rules and mood. First, it has an aroha, the way it climbs, and an avaroha, the way it descends; these may use different notes or skip some. Notes that a raaga never uses are called varjit, meaning forbidden. Second, it has a pakad, a short signature phrase that reveals its identity, like a face you recognise instantly. Third, certain notes are emphasised more than others. A raaga needs at least five notes. When you learn a raaga, you learn how its notes like to move, not just which notes it uses."
     },
     {
      "id": "L6-2",
      "title": "Vadi, samvadi and time",
      "type": "theory",
-     "script": "Every raaga has a most important note, the vadi, which you return to and dwell on most often. The second most important note is the samvadi, usually four or five notes away from the vadi. Together they act like the king and minister of the raaga. Tradition also links each raaga to a time of day, divided into eight periods called prahar, each about three hours long. Morning raagas often use komal Re, while evening raagas often use tivra Ma. You may practise any raaga at any hour, but singing it at its proper time deepens the feeling.",
+     "script": "हर राग का एक सबसे महत्वपूर्ण स्वर होता है, वादी, जिस पर आप बार बार लौटते हैं और सबसे ज़्यादा ठहरते हैं। दूसरा सबसे महत्वपूर्ण स्वर संवादी है, जो आमतौर पर वादी से चार या पाँच स्वर दूर होता है। मिलकर ये राग के राजा और मंत्री जैसे हैं। परंपरा हर राग को दिन के किसी समय से भी जोड़ती है। दिन को आठ हिस्सों में बाँटा गया है, जिन्हें प्रहर कहते हैं, और हर प्रहर लगभग तीन घंटे का होता है। सुबह के राग अक्सर कोमल रे लेते हैं, जबकि शाम के राग अक्सर तीव्र म। आप कोई भी राग किसी भी समय रियाज़ कर सकते हैं, पर उसे उसके सही समय पर गाने से भाव और गहरा हो जाता है।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Explain vadi, samvadi and prahar, and name the time of one raaga."
+     "passTarget": "Explain vadi, samvadi and prahar, and name the time of one raaga.",
+     "script_en": "Every raaga has a most important note, the vadi, which you return to and dwell on most often. The second most important note is the samvadi, usually four or five notes away from the vadi. Together they act like the king and minister of the raaga. Tradition also links each raaga to a time of day, divided into eight periods called prahar, each about three hours long. Morning raagas often use komal Re, while evening raagas often use tivra Ma. You may practise any raaga at any hour, but singing it at its proper time deepens the feeling."
     },
     {
      "id": "L6-3",
      "title": "Raag Yaman",
      "type": "raaga",
-     "script": "Our first raaga is Yaman, from Kalyan thaat, sung in the early evening. It uses all shuddha notes except Ma, which is always tivra. The aroha usually begins from lower Ni: Ni, Re, Ga, tivra Ma, Pa, Dha, Ni, high Sa. The avaroha is high Sa, Ni, Dha, Pa, tivra Ma, Ga, Re, Sa. The vadi is Ga and the samvadi is Ni. A beloved Yaman phrase is lower Ni, Re, Ga, then Re, Sa. Yaman feels peaceful and devotional, like lamps being lit at dusk. Sing slowly and let tivra Ma shine gently.",
+     "script": "हमारा पहला राग यमन है, कल्याण थाट का, जो शाम की शुरुआत में गाया जाता है। इसमें म को छोड़कर सभी स्वर शुद्ध हैं, और म हमेशा तीव्र होता है। आरोह आमतौर पर मंद्र नि से शुरू होता है, मंद्र नि, रे, ग, तीव्र म, प, ध, नि, तार सा। अवरोह है तार सा, नि, ध, प, तीव्र म, ग, रे, सा। वादी ग है और संवादी नि। यमन का एक प्यारा स्वर समूह है मंद्र नि, रे, ग, फिर रे, सा। यमन शांत और भक्ति भरा लगता है, जैसे साँझ के समय दीये जल रहे हों। धीरे धीरे गाइए, और तीव्र म को हल्के से चमकने दीजिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1800,13 +1846,14 @@
      },
      "raagaId": "yaman",
      "taal": null,
-     "passTarget": "Sing Yaman's aroha and avaroha with tivra Ma, every note within 25 cents."
+     "passTarget": "Sing Yaman's aroha and avaroha with tivra Ma, every note within 25 cents.",
+     "script_en": "Our first raaga is Yaman, from Kalyan thaat, sung in the early evening. It uses all shuddha notes except Ma, which is always tivra. The aroha usually begins from lower Ni: Ni, Re, Ga, tivra Ma, Pa, Dha, Ni, high Sa. The avaroha is high Sa, Ni, Dha, Pa, tivra Ma, Ga, Re, Sa. The vadi is Ga and the samvadi is Ni. A beloved Yaman phrase is lower Ni, Re, Ga, then Re, Sa. Yaman feels peaceful and devotional, like lamps being lit at dusk. Sing slowly and let tivra Ma shine gently."
     },
     {
      "id": "L6-4",
      "title": "Raag Bhupali",
      "type": "raaga",
-     "script": "Bhupali is a pentatonic raaga, which means it uses only five notes: Sa, Re, Ga, Pa and Dha. Ma and Ni are varjit. It belongs to Kalyan thaat and is sung in the first part of the night. The aroha is Sa, Re, Ga, Pa, Dha, high Sa, and the avaroha is high Sa, Dha, Pa, Ga, Re, Sa. The vadi is Ga and the samvadi is Dha. A typical phrase is Ga, Re, Sa, lower Dha, Sa, Re, Ga. Bhupali feels open, calm and joyful, and because it is so clear, it is a perfect raaga for beginners.",
+     "script": "भूपाली पाँच स्वरों का राग है, यानी इसमें सिर्फ़ पाँच स्वर लगते हैं, सा, रे, ग, प और ध। म और नि वर्जित हैं। यह कल्याण थाट का राग है, और रात के पहले हिस्से में गाया जाता है। आरोह है सा, रे, ग, प, ध, तार सा, और अवरोह है तार सा, ध, प, ग, रे, सा। वादी ग है और संवादी ध। इसका एक ख़ास स्वर समूह है ग, रे, सा, मंद्र ध, सा, रे, ग। भूपाली खुला, शांत और आनंद भरा लगता है। और क्योंकि यह इतना साफ़ है, इसलिए शुरुआत करने वालों के लिए यह एक आदर्श राग है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1831,13 +1878,14 @@
      },
      "raagaId": "bhupali",
      "taal": null,
-     "passTarget": "Sing Bhupali's aroha and avaroha with no Ma or Ni, every note within 25 cents."
+     "passTarget": "Sing Bhupali's aroha and avaroha with no Ma or Ni, every note within 25 cents.",
+     "script_en": "Bhupali is a pentatonic raaga, which means it uses only five notes: Sa, Re, Ga, Pa and Dha. Ma and Ni are varjit. It belongs to Kalyan thaat and is sung in the first part of the night. The aroha is Sa, Re, Ga, Pa, Dha, high Sa, and the avaroha is high Sa, Dha, Pa, Ga, Re, Sa. The vadi is Ga and the samvadi is Dha. A typical phrase is Ga, Re, Sa, lower Dha, Sa, Re, Ga. Bhupali feels open, calm and joyful, and because it is so clear, it is a perfect raaga for beginners."
     },
     {
      "id": "L6-5",
      "title": "Raag Durga",
      "type": "raaga",
-     "script": "Durga is another five-note raaga, but with a different set: Sa, Re, Ma, Pa and Dha. Ga and Ni are varjit. It belongs to Bilawal thaat and is sung at night. The aroha is Sa, Re, Ma, Pa, Dha, high Sa, and the avaroha is high Sa, Dha, Pa, Ma, Re, Sa. Ma is usually named the vadi and Sa the samvadi, though some teachers emphasise Dha. Listen to Durga and then to Bhupali; both have five notes, yet they feel completely different. Durga is bright and playful, with Ma and Dha giving it a sweet lilt.",
+     "script": "दुर्गा भी पाँच स्वरों वाला राग है, पर इसके स्वर अलग हैं, सा, रे, म, प और ध। ग और नि वर्जित हैं। यह बिलावल थाट का राग है, और रात में गाया जाता है। आरोह है सा, रे, म, प, ध, तार सा, और अवरोह है तार सा, ध, प, म, रे, सा। आमतौर पर म को वादी और सा को संवादी माना जाता है, हालाँकि कुछ गुरु ध पर ज़ोर देते हैं। दुर्गा सुनिए, और फिर भूपाली। दोनों में पाँच स्वर हैं, फिर भी दोनों का भाव बिल्कुल अलग है। राग दुर्गा उजला और चंचल है, और म और ध इसे एक मीठी लचक देते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1862,13 +1910,14 @@
      },
      "raagaId": "durga",
      "taal": null,
-     "passTarget": "Sing Durga's aroha and avaroha with no Ga or Ni, every note within 25 cents."
+     "passTarget": "Sing Durga's aroha and avaroha with no Ga or Ni, every note within 25 cents.",
+     "script_en": "Durga is another five-note raaga, but with a different set: Sa, Re, Ma, Pa and Dha. Ga and Ni are varjit. It belongs to Bilawal thaat and is sung at night. The aroha is Sa, Re, Ma, Pa, Dha, high Sa, and the avaroha is high Sa, Dha, Pa, Ma, Re, Sa. Ma is usually named the vadi and Sa the samvadi, though some teachers emphasise Dha. Listen to Durga and then to Bhupali; both have five notes, yet they feel completely different. Durga is bright and playful, with Ma and Dha giving it a sweet lilt."
     },
     {
      "id": "L6-6",
      "title": "Raag Kafi",
      "type": "raaga",
-     "script": "Kafi uses komal Ga and komal Ni, with all other notes shuddha. It is the main raaga of Kafi thaat. The aroha is Sa, Re, komal Ga, Ma, Pa, Dha, komal Ni, high Sa, and the avaroha comes straight back down with the same notes. The vadi is Pa and the samvadi is Sa. Kafi is traditionally sung late at night, and it is also the home of many joyful Holi songs. Its feeling is warm, romantic and earthy. A favourite phrase is Sa Sa, Re Re, komal Ga komal Ga, Ma Ma, Pa.",
+     "script": "काफ़ी में कोमल ग और कोमल नि लगते हैं, बाकी सब स्वर शुद्ध हैं। यह काफ़ी थाट का मुख्य राग है। आरोह है सा, रे, कोमल ग, म, प, ध, कोमल नि, तार सा, और अवरोह उन्हीं स्वरों से सीधा नीचे लौट आता है। वादी प है और संवादी सा। परंपरा से काफ़ी देर रात में गाया जाता है, और यह होली के बहुत से आनंद भरे गीतों का घर भी है। इसका भाव गर्माहट भरा, प्रेम से भरा और मिट्टी से जुड़ा है। एक प्रिय स्वर समूह है सा सा, रे रे, कोमल ग कोमल ग, म म, प।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1897,13 +1946,14 @@
      },
      "raagaId": "kafi",
      "taal": null,
-     "passTarget": "Sing Kafi's aroha and avaroha with komal Ga and komal Ni, every note within 25 cents."
+     "passTarget": "Sing Kafi's aroha and avaroha with komal Ga and komal Ni, every note within 25 cents.",
+     "script_en": "Kafi uses komal Ga and komal Ni, with all other notes shuddha. It is the main raaga of Kafi thaat. The aroha is Sa, Re, komal Ga, Ma, Pa, Dha, komal Ni, high Sa, and the avaroha comes straight back down with the same notes. The vadi is Pa and the samvadi is Sa. Kafi is traditionally sung late at night, and it is also the home of many joyful Holi songs. Its feeling is warm, romantic and earthy. A favourite phrase is Sa Sa, Re Re, komal Ga komal Ga, Ma Ma, Pa."
     },
     {
      "id": "L6-7",
      "title": "Raag Alhaiya Bilawal",
      "type": "raaga",
-     "script": "Alhaiya Bilawal is the most popular form of Bilawal, a bright morning raaga. It mostly uses shuddha notes, but komal Ni appears briefly in the descent. In the aroha, Ma is usually skipped: Sa, Re, Ga, Pa, Dha, Ni, high Sa. In the avaroha we sing high Sa, Ni, Dha, then komal Ni, Dha, Pa, then Ma, Ga, Ma, Re, Sa. The vadi is Dha and the samvadi is Ga. The little turn through komal Ni gives this raaga its charm. It sounds fresh, like the clear light of morning.",
+     "script": "अलहैया बिलावल, बिलावल का सबसे लोकप्रिय रूप है, सुबह का एक उजला राग। इसमें ज़्यादातर शुद्ध स्वर लगते हैं, पर अवरोह में कोमल नि थोड़ी देर के लिए आता है। आरोह में आमतौर पर म छोड़ दिया जाता है, सा, रे, ग, प, ध, नि, तार सा। अवरोह में हम गाते हैं तार सा, नि, ध, फिर कोमल नि, ध, प, फिर म, ग, म, रे, सा। वादी ध है और संवादी ग। कोमल नि से होकर जाने वाला यह छोटा सा मोड़ ही इस राग की ख़ूबसूरती है। यह सुबह की साफ़ रोशनी जैसा ताज़ा लगता है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1934,13 +1984,14 @@
      },
      "raagaId": "alhaiya-bilawal",
      "taal": null,
-     "passTarget": "Sing Alhaiya Bilawal's aroha and avaroha, including the komal Ni turn, within 25 cents."
+     "passTarget": "Sing Alhaiya Bilawal's aroha and avaroha, including the komal Ni turn, within 25 cents.",
+     "script_en": "Alhaiya Bilawal is the most popular form of Bilawal, a bright morning raaga. It mostly uses shuddha notes, but komal Ni appears briefly in the descent. In the aroha, Ma is usually skipped: Sa, Re, Ga, Pa, Dha, Ni, high Sa. In the avaroha we sing high Sa, Ni, Dha, then komal Ni, Dha, Pa, then Ma, Ga, Ma, Re, Sa. The vadi is Dha and the samvadi is Ga. The little turn through komal Ni gives this raaga its charm. It sounds fresh, like the clear light of morning."
     },
     {
      "id": "L6-8",
      "title": "Pakad practice: Yaman and Bhupali",
      "type": "sing",
-     "script": "A pakad is how listeners recognise a raaga within seconds. Today you will practise two. First Yaman: lower Ni, Re, Ga, Re, Sa, then Pa, tivra Ma, Ga, Re, then lower Ni, Re, Sa. Second Bhupali: Ga, Re, Sa, lower Dha, Sa, Re, Ga, then Pa, Ga, Dha, Pa, Ga, Re, Sa. Sing each phrase slowly, holding the last note of every phrase a little longer. Notice how the same note, Ga, feels different in each raaga because of the notes around it.",
+     "script": "पकड़ से ही सुनने वाले कुछ ही क्षणों में राग पहचान लेते हैं। आज आप दो पकड़ों का रियाज़ करेंगे। पहले यमन। मंद्र नि, रे, ग, रे, सा, फिर प, तीव्र म, ग, रे, फिर मंद्र नि, रे, सा। दूसरा भूपाली। ग, रे, सा, मंद्र ध, सा, रे, ग, फिर प, ग, ध, प, ग, रे, सा। हर स्वर समूह धीरे धीरे गाइए, और हर समूह का आख़िरी स्वर थोड़ा ज़्यादा देर तक रोकिए। ध्यान दीजिए कि वही स्वर ग, दोनों रागों में अलग लगता है, क्योंकि उसके आसपास के स्वर अलग हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -1983,7 +2034,8 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Sing both pakads with every note within 25 cents and a steady final Sa."
+     "passTarget": "Sing both pakads with every note within 25 cents and a steady final Sa.",
+     "script_en": "A pakad is how listeners recognise a raaga within seconds. Today you will practise two. First Yaman: lower Ni, Re, Ga, Re, Sa, then Pa, tivra Ma, Ga, Re, then lower Ni, Re, Sa. Second Bhupali: Ga, Re, Sa, lower Dha, Sa, Re, Ga, then Pa, Ga, Dha, Pa, Ga, Re, Sa. Sing each phrase slowly, holding the last note of every phrase a little longer. Notice how the same note, Ga, feels different in each raaga because of the notes around it."
     }
    ]
   },
@@ -1996,7 +2048,7 @@
      "id": "L7-1",
      "title": "Raag Bhairav",
      "type": "raaga",
-     "script": "Bhairav is a majestic dawn raaga and the head of Bhairav thaat. It uses komal Re and komal Dha, with shuddha Ga, Ma and Ni. The aroha is Sa, komal Re, Ga, Ma, Pa, komal Dha, Ni, high Sa, and the avaroha descends with the same notes. The vadi is komal Dha and the samvadi is komal Re. In Bhairav, komal Re and komal Dha are often sung with a slow, gentle sway around the note called andolan, so the tracker may move slightly. Bhairav feels serious and devotional, like a temple at sunrise.",
+     "script": "राग भैरव भोर का एक भव्य राग है, और भैरव थाट का प्रमुख राग है। इसमें कोमल रे और कोमल ध लगते हैं, और ग, म, नि शुद्ध रहते हैं। आरोह है सा, कोमल रे, ग, म, प, कोमल ध, नि, तार सा। अवरोह इन्हीं स्वरों से नीचे उतरता है। वादी स्वर कोमल ध है और संवादी कोमल रे। भैरव में कोमल रे और कोमल ध को अक्सर स्वर के आसपास धीमे, हल्के झूले के साथ गाया जाता है, जिसे आंदोलन कहते हैं। इसलिए ट्रैकर थोड़ा हिल सकता है। भैरव गंभीर और भक्तिमय लगता है, जैसे सूर्योदय के समय कोई मंदिर।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2025,13 +2077,14 @@
      },
      "raagaId": "bhairav",
      "taal": null,
-     "passTarget": "Sing Bhairav's aroha and avaroha with komal Re and komal Dha, every note within 25 cents."
+     "passTarget": "Sing Bhairav's aroha and avaroha with komal Re and komal Dha, every note within 25 cents.",
+     "script_en": "Bhairav is a majestic dawn raaga and the head of Bhairav thaat. It uses komal Re and komal Dha, with shuddha Ga, Ma and Ni. The aroha is Sa, komal Re, Ga, Ma, Pa, komal Dha, Ni, high Sa, and the avaroha descends with the same notes. The vadi is komal Dha and the samvadi is komal Re. In Bhairav, komal Re and komal Dha are often sung with a slow, gentle sway around the note called andolan, so the tracker may move slightly. Bhairav feels serious and devotional, like a temple at sunrise."
     },
     {
      "id": "L7-2",
      "title": "Raag Khamaj",
      "type": "raaga",
-     "script": "Khamaj is a romantic raaga of the late evening and the head of Khamaj thaat. In the aroha, Re is skipped: Sa, Ga, Ma, Pa, Dha, Ni, high Sa, using shuddha Ni. In the avaroha, Ni becomes komal: high Sa, komal Ni, Dha, Pa, Ma, Ga, Re, Sa. So Khamaj uses both forms of Ni, shuddha going up and komal coming down. The vadi is Ga and the samvadi is Ni. Khamaj is the home of many thumris, light classical songs full of playful charm.",
+     "script": "राग खमाज देर शाम का एक रूमानी राग है, और खमाज थाट का प्रमुख राग है। आरोह में रे छोड़ा जाता है। आरोह है सा, ग, म, प, ध, नि, तार सा, और इसमें शुद्ध नि लगता है। अवरोह में नि कोमल हो जाता है। अवरोह है तार सा, कोमल नि, ध, प, म, ग, रे, सा। यानी खमाज में नि के दोनों रूप लगते हैं, चढ़ते समय शुद्ध और उतरते समय कोमल। वादी स्वर ग है और संवादी नि। खमाज बहुत सी ठुमरियों का घर है, जो चंचल मिठास से भरे उपशास्त्रीय गीत होते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2059,13 +2112,14 @@
      },
      "raagaId": "khamaj",
      "taal": null,
-     "passTarget": "Sing Khamaj with shuddha Ni going up and komal Ni coming down, within 25 cents."
+     "passTarget": "Sing Khamaj with shuddha Ni going up and komal Ni coming down, within 25 cents.",
+     "script_en": "Khamaj is a romantic raaga of the late evening and the head of Khamaj thaat. In the aroha, Re is skipped: Sa, Ga, Ma, Pa, Dha, Ni, high Sa, using shuddha Ni. In the avaroha, Ni becomes komal: high Sa, komal Ni, Dha, Pa, Ma, Ga, Re, Sa. So Khamaj uses both forms of Ni, shuddha going up and komal coming down. The vadi is Ga and the samvadi is Ni. Khamaj is the home of many thumris, light classical songs full of playful charm."
     },
     {
      "id": "L7-3",
      "title": "Raag Desh",
      "type": "raaga",
-     "script": "Desh is a beloved monsoon raaga of the night, from Khamaj thaat. The aroha skips Ga and Dha: Sa, Re, Ma, Pa, Ni, high Sa, with shuddha Ni. The avaroha uses komal Ni and brings back Dha and Ga in a winding way: high Sa, komal Ni, Dha, Pa, Dha, Ma, Ga, Re, Ga, lower Ni, Sa. The vadi is Re and the samvadi is Pa. The bright climb Re, Ma, Pa, Ni, high Sa is its signature. Desh feels hopeful and full of longing, like waiting for the first rain.",
+     "script": "राग देश रात में गाया जाने वाला, वर्षा ऋतु का एक प्यारा राग है, जो खमाज थाट से आता है। आरोह में ग और ध छोड़े जाते हैं। आरोह है सा, रे, म, प, नि, तार सा, और इसमें शुद्ध नि लगता है। अवरोह में कोमल नि लगता है, और ध और ग घुमावदार ढंग से लौट आते हैं। अवरोह है तार सा, कोमल नि, ध, प, ध, म, ग, रे, ग, मंद्र नि, सा। वादी स्वर रे है और संवादी प। रे, म, प, नि, तार सा की यह उजली चढ़ाई इसकी पहचान है। देश में आशा भी है और तड़प भी, जैसे पहली बारिश का इंतज़ार।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2095,13 +2149,14 @@
      },
      "raagaId": "desh",
      "taal": null,
-     "passTarget": "Sing Desh's aroha and its winding avaroha, every note within 25 cents."
+     "passTarget": "Sing Desh's aroha and its winding avaroha, every note within 25 cents.",
+     "script_en": "Desh is a beloved monsoon raaga of the night, from Khamaj thaat. The aroha skips Ga and Dha: Sa, Re, Ma, Pa, Ni, high Sa, with shuddha Ni. The avaroha uses komal Ni and brings back Dha and Ga in a winding way: high Sa, komal Ni, Dha, Pa, Dha, Ma, Ga, Re, Ga, lower Ni, Sa. The vadi is Re and the samvadi is Pa. The bright climb Re, Ma, Pa, Ni, high Sa is its signature. Desh feels hopeful and full of longing, like waiting for the first rain."
     },
     {
      "id": "L7-4",
      "title": "Raag Bhimpalasi",
      "type": "raaga",
-     "script": "Bhimpalasi is an afternoon raaga from Kafi thaat, full of tender yearning. Its aroha skips Re and Dha and starts from lower komal Ni: lower komal Ni, Sa, komal Ga, Ma, Pa, komal Ni, high Sa. The avaroha uses all seven notes: high Sa, komal Ni, Dha, Pa, Ma, komal Ga, Re, Sa. The vadi is Ma and the samvadi is Sa. Linger on Ma and let komal Ga lean gently into it. A favourite phrase is lower komal Ni, Sa, Ma, then Ma, komal Ga, Pa, Ma, komal Ga, Re, Sa.",
+     "script": "राग भीमपलासी काफ़ी थाट का दोपहर का राग है, नाज़ुक तड़प से भरा हुआ। इसके आरोह में रे और ध छोड़े जाते हैं, और यह मंद्र कोमल नि से शुरू होता है। आरोह है मंद्र कोमल नि, सा, कोमल ग, म, प, कोमल नि, तार सा। अवरोह में सातों स्वर लगते हैं। अवरोह है तार सा, कोमल नि, ध, प, म, कोमल ग, रे, सा। वादी स्वर म है और संवादी सा। म पर ठहरिए, और कोमल ग को धीरे से म की ओर झुकने दीजिए। एक प्रिय वाक्य है मंद्र कोमल नि, सा, म, फिर म, कोमल ग, प, म, कोमल ग, रे, सा।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2129,13 +2184,14 @@
      },
      "raagaId": "bhimpalasi",
      "taal": null,
-     "passTarget": "Sing Bhimpalasi's aroha from lower komal Ni and its full avaroha, within 25 cents."
+     "passTarget": "Sing Bhimpalasi's aroha from lower komal Ni and its full avaroha, within 25 cents.",
+     "script_en": "Bhimpalasi is an afternoon raaga from Kafi thaat, full of tender yearning. Its aroha skips Re and Dha and starts from lower komal Ni: lower komal Ni, Sa, komal Ga, Ma, Pa, komal Ni, high Sa. The avaroha uses all seven notes: high Sa, komal Ni, Dha, Pa, Ma, komal Ga, Re, Sa. The vadi is Ma and the samvadi is Sa. Linger on Ma and let komal Ga lean gently into it. A favourite phrase is lower komal Ni, Sa, Ma, then Ma, komal Ga, Pa, Ma, komal Ga, Re, Sa."
     },
     {
      "id": "L7-5",
      "title": "Raag Bageshree",
      "type": "raaga",
-     "script": "Bageshree is a gentle midnight raaga from Kafi thaat, often described as the longing of someone waiting for a loved one. It uses komal Ga and komal Ni. In the aroha, Re and Pa are skipped: Sa, komal Ga, Ma, Dha, komal Ni, high Sa. The avaroha is high Sa, komal Ni, Dha, Ma, Pa, Dha, Ma, komal Ga, Re, Sa, where Pa is touched only lightly. The vadi is Ma and the samvadi is Sa. The phrase Ma, Dha, komal Ni, Dha, Ma is especially characteristic. Sing softly and with feeling.",
+     "script": "राग बागेश्री आधी रात का एक मधुर राग है, जो काफ़ी थाट से आता है। इसे अक्सर किसी प्रियजन की राह देखते मन की तड़प कहा जाता है। इसमें कोमल ग और कोमल नि लगते हैं। आरोह में रे और प छोड़े जाते हैं। आरोह है सा, कोमल ग, म, ध, कोमल नि, तार सा। अवरोह है तार सा, कोमल नि, ध, म, प, ध, म, कोमल ग, रे, सा, और इसमें प को बस हल्का सा छुआ जाता है। वादी स्वर म है और संवादी सा। म, ध, कोमल नि, ध, म, यह वाक्य इसकी ख़ास पहचान है। धीमे स्वर में, भाव के साथ गाइए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2164,13 +2220,14 @@
      },
      "raagaId": "bageshree",
      "taal": null,
-     "passTarget": "Sing Bageshree's aroha without Re and Pa and its avaroha, within 25 cents."
+     "passTarget": "Sing Bageshree's aroha without Re and Pa and its avaroha, within 25 cents.",
+     "script_en": "Bageshree is a gentle midnight raaga from Kafi thaat, often described as the longing of someone waiting for a loved one. It uses komal Ga and komal Ni. In the aroha, Re and Pa are skipped: Sa, komal Ga, Ma, Dha, komal Ni, high Sa. The avaroha is high Sa, komal Ni, Dha, Ma, Pa, Dha, Ma, komal Ga, Re, Sa, where Pa is touched only lightly. The vadi is Ma and the samvadi is Sa. The phrase Ma, Dha, komal Ni, Dha, Ma is especially characteristic. Sing softly and with feeling."
     },
     {
      "id": "L7-6",
      "title": "Raag Malkauns",
      "type": "raaga",
-     "script": "Malkauns is one of the oldest and deepest raagas, sung after midnight. It is pentatonic, from Bhairavi thaat, using Sa, komal Ga, Ma, komal Dha and komal Ni. Re and Pa are completely varjit. The aroha is Sa, komal Ga, Ma, komal Dha, komal Ni, high Sa, and the avaroha is the same in reverse. The vadi is Ma and the samvadi is Sa. Malkauns is meditative and grave, and it sounds especially powerful in the lower register. Move slowly between the notes and let the silence between phrases speak.",
+     "script": "राग मालकौंस सबसे पुराने और सबसे गहरे रागों में से एक है, जो आधी रात के बाद गाया जाता है। यह भैरवी थाट का, पाँच स्वरों वाला राग है। इसमें सा, कोमल ग, म, कोमल ध और कोमल नि लगते हैं। रे और प पूरी तरह वर्जित हैं। आरोह है सा, कोमल ग, म, कोमल ध, कोमल नि, तार सा, और अवरोह इसी का उल्टा है। वादी स्वर म है और संवादी सा। मालकौंस ध्यानमग्न और गंभीर है, और मंद्र सप्तक में यह ख़ास तौर पर प्रभावशाली लगता है। स्वरों के बीच धीरे धीरे चलिए, और वाक्यों के बीच की चुप्पी को बोलने दीजिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2195,13 +2252,14 @@
      },
      "raagaId": "malkauns",
      "taal": null,
-     "passTarget": "Sing Malkauns's five notes up and down with no Re or Pa, within 25 cents."
+     "passTarget": "Sing Malkauns's five notes up and down with no Re or Pa, within 25 cents.",
+     "script_en": "Malkauns is one of the oldest and deepest raagas, sung after midnight. It is pentatonic, from Bhairavi thaat, using Sa, komal Ga, Ma, komal Dha and komal Ni. Re and Pa are completely varjit. The aroha is Sa, komal Ga, Ma, komal Dha, komal Ni, high Sa, and the avaroha is the same in reverse. The vadi is Ma and the samvadi is Sa. Malkauns is meditative and grave, and it sounds especially powerful in the lower register. Move slowly between the notes and let the silence between phrases speak."
     },
     {
      "id": "L7-7",
      "title": "Raag Asavari",
      "type": "raaga",
-     "script": "Asavari is a late-morning raaga and the head of Asavari thaat, with a serious, slightly sorrowful feeling. Its aroha skips Ga and Ni: Sa, Re, Ma, Pa, komal Dha, high Sa. The avaroha uses all seven notes, with komal Ga, Dha and Ni: high Sa, komal Ni, komal Dha, Pa, Ma, komal Ga, Re, Sa. The vadi is komal Dha and the samvadi is komal Ga. The descending pull from komal Dha to Pa, and from Ma to komal Ga, gives Asavari its pleading quality. Sing with steady breath and a calm, unhurried mind.",
+     "script": "राग आसावरी देर सुबह का राग है, और आसावरी थाट का प्रमुख राग है। इसका भाव गंभीर और थोड़ा उदास है। इसके आरोह में ग और नि छोड़े जाते हैं। आरोह है सा, रे, म, प, कोमल ध, तार सा। अवरोह में सातों स्वर लगते हैं, जिनमें ग, ध और नि कोमल हैं। अवरोह है तार सा, कोमल नि, कोमल ध, प, म, कोमल ग, रे, सा। वादी स्वर कोमल ध है और संवादी कोमल ग। कोमल ध से प की ओर, और म से कोमल ग की ओर उतरता खिंचाव आसावरी को उसका विनती भरा रंग देता है। स्थिर साँस और शांत, धीरज भरे मन से गाइए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2228,13 +2286,14 @@
      },
      "raagaId": "asavari",
      "taal": null,
-     "passTarget": "Sing Asavari's aroha and avaroha with komal Ga, Dha and Ni, within 25 cents."
+     "passTarget": "Sing Asavari's aroha and avaroha with komal Ga, Dha and Ni, within 25 cents.",
+     "script_en": "Asavari is a late-morning raaga and the head of Asavari thaat, with a serious, slightly sorrowful feeling. Its aroha skips Ga and Ni: Sa, Re, Ma, Pa, komal Dha, high Sa. The avaroha uses all seven notes, with komal Ga, Dha and Ni: high Sa, komal Ni, komal Dha, Pa, Ma, komal Ga, Re, Sa. The vadi is komal Dha and the samvadi is komal Ga. The descending pull from komal Dha to Pa, and from Ma to komal Ga, gives Asavari its pleading quality. Sing with steady breath and a calm, unhurried mind."
     },
     {
      "id": "L7-8",
      "title": "Raag Bihag",
      "type": "raaga",
-     "script": "Bihag is a lyrical night raaga from Bilawal thaat. Shuddha Ma is its main Ma, while tivra Ma appears briefly in phrases like Pa, tivra Ma, Pa, Ga, Ma, Ga. The aroha skips Re and Dha: lower Ni, Sa, Ga, Ma, Pa, Ni, high Sa. The avaroha is high Sa, Ni, Dha, Pa, tivra Ma, Pa, Ga, Ma, Ga, Re, Sa. The vadi is Ga and the samvadi is Ni. Bihag feels romantic and graceful. The touch of tivra Ma must be light, a passing colour rather than a resting place.",
+     "script": "राग बिहाग बिलावल थाट का रात का एक सुरीला, गीतात्मक राग है। इसका मुख्य म शुद्ध म है, जबकि तीव्र म कुछ वाक्यों में थोड़ी देर के लिए आता है, जैसे प, तीव्र म, प, ग, म, ग। आरोह में रे और ध छोड़े जाते हैं। आरोह है मंद्र नि, सा, ग, म, प, नि, तार सा। अवरोह है तार सा, नि, ध, प, तीव्र म, प, ग, म, ग, रे, सा। वादी स्वर ग है और संवादी नि। बिहाग रूमानी और सुंदर लगता है। तीव्र म का स्पर्श हल्का होना चाहिए। वह ठहरने की जगह नहीं, बस गुज़रता हुआ एक रंग है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2265,7 +2324,8 @@
      },
      "raagaId": "bihag",
      "taal": null,
-     "passTarget": "Sing Bihag with shuddha Ma as home and a light touch of tivra Ma, within 25 cents."
+     "passTarget": "Sing Bihag with shuddha Ma as home and a light touch of tivra Ma, within 25 cents.",
+     "script_en": "Bihag is a lyrical night raaga from Bilawal thaat. Shuddha Ma is its main Ma, while tivra Ma appears briefly in phrases like Pa, tivra Ma, Pa, Ga, Ma, Ga. The aroha skips Re and Dha: lower Ni, Sa, Ga, Ma, Pa, Ni, high Sa. The avaroha is high Sa, Ni, Dha, Pa, tivra Ma, Pa, Ga, Ma, Ga, Re, Sa. The vadi is Ga and the samvadi is Ni. Bihag feels romantic and graceful. The touch of tivra Ma must be light, a passing colour rather than a resting place."
     }
    ]
   },
@@ -2278,7 +2338,7 @@
      "id": "L8-1",
      "title": "Raag Todi",
      "type": "raaga",
-     "script": "Miyan ki Todi, usually just called Todi, is a profound late-morning raaga and the head of Todi thaat. It uses komal Re, komal Ga, tivra Ma and komal Dha, with shuddha Ni. In the aroha, Pa is usually skipped: Sa, komal Re, komal Ga, tivra Ma, komal Dha, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, komal Ga, komal Re, Sa. The vadi is komal Dha and the samvadi is komal Ga. Traditional singers place komal Re and komal Ga very slightly low, so a few cents flat on the tracker is fine here.",
+     "script": "राग मियाँ की तोड़ी, जिसे आमतौर पर बस तोड़ी कहते हैं, देर सुबह का एक गहरा राग है, और तोड़ी थाट का प्रमुख राग है। इसमें कोमल रे, कोमल ग, तीव्र म और कोमल ध लगते हैं, और नि शुद्ध रहता है। आरोह में अक्सर प छोड़ा जाता है। आरोह है सा, कोमल रे, कोमल ग, तीव्र म, कोमल ध, नि, तार सा। अवरोह है तार सा, नि, कोमल ध, प, तीव्र म, कोमल ग, कोमल रे, सा। वादी स्वर कोमल ध है और संवादी कोमल ग। पारंपरिक गायक कोमल रे और कोमल ग को ज़रा सा नीचे लगाते हैं, इसलिए यहाँ ट्रैकर पर कुछ सेंट नीचे दिखना ठीक है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2306,13 +2366,14 @@
      },
      "raagaId": "todi",
      "taal": null,
-     "passTarget": "Sing Todi's aroha without Pa and its full avaroha, within 30 cents."
+     "passTarget": "Sing Todi's aroha without Pa and its full avaroha, within 30 cents.",
+     "script_en": "Miyan ki Todi, usually just called Todi, is a profound late-morning raaga and the head of Todi thaat. It uses komal Re, komal Ga, tivra Ma and komal Dha, with shuddha Ni. In the aroha, Pa is usually skipped: Sa, komal Re, komal Ga, tivra Ma, komal Dha, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, komal Ga, komal Re, Sa. The vadi is komal Dha and the samvadi is komal Ga. Traditional singers place komal Re and komal Ga very slightly low, so a few cents flat on the tracker is fine here."
     },
     {
      "id": "L8-2",
      "title": "Raag Marwa",
      "type": "raaga",
-     "script": "Marwa is a sunset raaga and the head of Marwa thaat, full of restless intensity. It uses komal Re and tivra Ma, with shuddha Ga, Dha and Ni. Pa is completely varjit, and even Sa is rarely rested on, which gives Marwa its unsettled feeling. The aroha is Sa, komal Re, Ga, tivra Ma, Dha, Ni, high Sa, and the avaroha is high Sa, Ni, Dha, tivra Ma, Ga, komal Re, Sa. The vadi is komal Re and the samvadi is Dha. A characteristic phrase is lower Dha, komal Re, lower Ni, lower Dha. Sing it with focused, yearning energy.",
+     "script": "राग मारवा सूर्यास्त का राग है, और मारवा थाट का प्रमुख राग है। यह गहरी बेचैनी और उत्कट भाव से भरा है। इसमें कोमल रे और तीव्र म लगते हैं, और ग, ध, नि शुद्ध रहते हैं। प पूरी तरह वर्जित है, और सा पर भी बहुत कम ठहरा जाता है। इसी से मारवा में एक अस्थिर भाव आता है। आरोह है सा, कोमल रे, ग, तीव्र म, ध, नि, तार सा। अवरोह है तार सा, नि, ध, तीव्र म, ग, कोमल रे, सा। वादी स्वर कोमल रे है और संवादी ध। एक ख़ास वाक्य है मंद्र ध, कोमल रे, मंद्र नि, मंद्र ध। इसे एकाग्र, तड़प भरी ऊर्जा के साथ गाइए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2339,13 +2400,14 @@
      },
      "raagaId": "marwa",
      "taal": null,
-     "passTarget": "Sing Marwa with no Pa, komal Re and tivra Ma within 25 cents."
+     "passTarget": "Sing Marwa with no Pa, komal Re and tivra Ma within 25 cents.",
+     "script_en": "Marwa is a sunset raaga and the head of Marwa thaat, full of restless intensity. It uses komal Re and tivra Ma, with shuddha Ga, Dha and Ni. Pa is completely varjit, and even Sa is rarely rested on, which gives Marwa its unsettled feeling. The aroha is Sa, komal Re, Ga, tivra Ma, Dha, Ni, high Sa, and the avaroha is high Sa, Ni, Dha, tivra Ma, Ga, komal Re, Sa. The vadi is komal Re and the samvadi is Dha. A characteristic phrase is lower Dha, komal Re, lower Ni, lower Dha. Sing it with focused, yearning energy."
     },
     {
      "id": "L8-3",
      "title": "Raag Purvi",
      "type": "raaga",
-     "script": "Purvi is an evening raaga sung around sunset and the head of Purvi thaat. It uses komal Re, komal Dha and tivra Ma, and it also uses shuddha Ma in a special descending phrase. The aroha is Sa, komal Re, Ga, tivra Ma, Pa, komal Dha, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, Ga, shuddha Ma, Ga, komal Re, Sa. The vadi is Ga and the samvadi is Ni. That brief touch of shuddha Ma between two Gas is the secret of Purvi's grave and prayerful mood.",
+     "script": "राग पूर्वी शाम का राग है, जो सूर्यास्त के आसपास गाया जाता है, और पूर्वी थाट का प्रमुख राग है। इसमें कोमल रे, कोमल ध और तीव्र म लगते हैं, और एक ख़ास उतरते वाक्य में शुद्ध म भी लगता है। आरोह है सा, कोमल रे, ग, तीव्र म, प, कोमल ध, नि, तार सा। अवरोह है तार सा, नि, कोमल ध, प, तीव्र म, ग, शुद्ध म, ग, कोमल रे, सा। वादी स्वर ग है और संवादी नि। दो ग के बीच शुद्ध म का यह छोटा सा स्पर्श ही पूर्वी के गंभीर, प्रार्थना भरे भाव का रहस्य है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2376,13 +2438,14 @@
      },
      "raagaId": "purvi",
      "taal": null,
-     "passTarget": "Sing Purvi with both Mas in the avaroha, every note within 25 cents."
+     "passTarget": "Sing Purvi with both Mas in the avaroha, every note within 25 cents.",
+     "script_en": "Purvi is an evening raaga sung around sunset and the head of Purvi thaat. It uses komal Re, komal Dha and tivra Ma, and it also uses shuddha Ma in a special descending phrase. The aroha is Sa, komal Re, Ga, tivra Ma, Pa, komal Dha, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, Ga, shuddha Ma, Ga, komal Re, Sa. The vadi is Ga and the samvadi is Ni. That brief touch of shuddha Ma between two Gas is the secret of Purvi's grave and prayerful mood."
     },
     {
      "id": "L8-4",
      "title": "Raag Shree",
      "type": "raaga",
-     "script": "Shree is one of the most serious and ancient raagas, sung at sunset, from Purvi thaat. It uses komal Re, komal Dha and tivra Ma. The aroha leaps boldly, skipping Ga and Dha: Sa, komal Re, tivra Ma, Pa, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, Ga, komal Re, Sa. The vadi is komal Re and the samvadi is Pa. The great leap from komal Re up to Pa, and the slow glide back down, is the heart of Shree. Sing it with dignity and patience; Shree should never be rushed.",
+     "script": "राग श्री सबसे गंभीर और प्राचीन रागों में से एक है। यह सूर्यास्त के समय गाया जाता है और पूर्वी थाट से आता है। इसमें कोमल रे, कोमल ध और तीव्र म लगते हैं। आरोह साहस से छलाँग लगाता है, और ग और ध को छोड़ देता है। आरोह है सा, कोमल रे, तीव्र म, प, नि, तार सा। अवरोह है तार सा, नि, कोमल ध, प, तीव्र म, ग, कोमल रे, सा। वादी स्वर कोमल रे है और संवादी प। कोमल रे से प तक की बड़ी छलाँग, और फिर धीरे धीरे फिसलते हुए नीचे लौटना, यही श्री का हृदय है। इसे गरिमा और धीरज से गाइए। श्री को कभी जल्दी में नहीं गाना चाहिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2409,13 +2472,14 @@
      },
      "raagaId": "shree",
      "taal": null,
-     "passTarget": "Sing Shree's leaping aroha and its avaroha, every note within 25 cents."
+     "passTarget": "Sing Shree's leaping aroha and its avaroha, every note within 25 cents.",
+     "script_en": "Shree is one of the most serious and ancient raagas, sung at sunset, from Purvi thaat. It uses komal Re, komal Dha and tivra Ma. The aroha leaps boldly, skipping Ga and Dha: Sa, komal Re, tivra Ma, Pa, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, Ga, komal Re, Sa. The vadi is komal Re and the samvadi is Pa. The great leap from komal Re up to Pa, and the slow glide back down, is the heart of Shree. Sing it with dignity and patience; Shree should never be rushed."
     },
     {
      "id": "L8-5",
      "title": "Raag Darbari Kanada",
      "type": "raaga",
-     "script": "Darbari Kanada, the raaga of the royal court, is linked by tradition to the great musician Tansen. It belongs to Asavari thaat and is sung around midnight. It uses komal Ga, komal Dha and komal Ni. The aroha is Sa, Re, komal Ga, Ma, Pa, komal Dha, komal Ni, high Sa. The avaroha winds: high Sa, komal Dha, komal Ni, Pa, Ma, Pa, komal Ga, Ma, Re, Sa. The vadi is Re and the samvadi is Pa. Komal Ga and komal Dha are sung with a slow, heavy andolan. Darbari lives in the lower register and feels grand and profound.",
+     "script": "राग दरबारी कान्हड़ा, यानी शाही दरबार का राग, परंपरा के अनुसार महान संगीतकार तानसेन से जुड़ा है। यह आसावरी थाट का राग है और आधी रात के आसपास गाया जाता है। इसमें कोमल ग, कोमल ध और कोमल नि लगते हैं। आरोह है सा, रे, कोमल ग, म, प, कोमल ध, कोमल नि, तार सा। अवरोह घुमावदार है। तार सा, कोमल ध, कोमल नि, प, म, प, कोमल ग, म, रे, सा। वादी स्वर रे है और संवादी प। कोमल ग और कोमल ध को धीमे, भारी आंदोलन के साथ गाया जाता है। दरबारी मंद्र सप्तक में बसता है, और भव्य और गहरा लगता है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2446,13 +2510,14 @@
      },
      "raagaId": "darbari-kanada",
      "taal": null,
-     "passTarget": "Sing Darbari's aroha and winding avaroha, every note within 30 cents."
+     "passTarget": "Sing Darbari's aroha and winding avaroha, every note within 30 cents.",
+     "script_en": "Darbari Kanada, the raaga of the royal court, is linked by tradition to the great musician Tansen. It belongs to Asavari thaat and is sung around midnight. It uses komal Ga, komal Dha and komal Ni. The aroha is Sa, Re, komal Ga, Ma, Pa, komal Dha, komal Ni, high Sa. The avaroha winds: high Sa, komal Dha, komal Ni, Pa, Ma, Pa, komal Ga, Ma, Re, Sa. The vadi is Re and the samvadi is Pa. Komal Ga and komal Dha are sung with a slow, heavy andolan. Darbari lives in the lower register and feels grand and profound."
     },
     {
      "id": "L8-6",
      "title": "Raag Puriya Dhanashree",
      "type": "raaga",
-     "script": "Puriya Dhanashree is a sunset raaga from Purvi thaat, glowing and emotional. It uses komal Re, komal Dha and tivra Ma. The aroha begins from lower Ni: lower Ni, komal Re, Ga, tivra Ma, Pa, komal Dha, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, Ga, tivra Ma, komal Re, Ga, komal Re, Sa. The vadi is Pa and the samvadi is komal Re. Pa is a strong resting note here, which separates it from its cousin Purvi. Phrases like tivra Ma, komal Dha, Pa feel especially sweet.",
+     "script": "राग पूरिया धनाश्री पूर्वी थाट का सूर्यास्त का राग है, दीप्त और भावुक। इसमें कोमल रे, कोमल ध और तीव्र म लगते हैं। आरोह मंद्र नि से शुरू होता है। आरोह है मंद्र नि, कोमल रे, ग, तीव्र म, प, कोमल ध, नि, तार सा। अवरोह है तार सा, नि, कोमल ध, प, तीव्र म, ग, तीव्र म, कोमल रे, ग, कोमल रे, सा। वादी स्वर प है और संवादी कोमल रे। यहाँ प एक मज़बूत ठहराव का स्वर है, और यही इसे इसके निकट संबंधी राग पूर्वी से अलग करता है। तीव्र म, कोमल ध, प जैसे वाक्य ख़ास तौर पर मीठे लगते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2484,13 +2549,14 @@
      },
      "raagaId": "puriya-dhanashree",
      "taal": null,
-     "passTarget": "Sing Puriya Dhanashree's aroha and avaroha, resting firmly on Pa, within 25 cents."
+     "passTarget": "Sing Puriya Dhanashree's aroha and avaroha, resting firmly on Pa, within 25 cents.",
+     "script_en": "Puriya Dhanashree is a sunset raaga from Purvi thaat, glowing and emotional. It uses komal Re, komal Dha and tivra Ma. The aroha begins from lower Ni: lower Ni, komal Re, Ga, tivra Ma, Pa, komal Dha, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, Ga, tivra Ma, komal Re, Ga, komal Re, Sa. The vadi is Pa and the samvadi is komal Re. Pa is a strong resting note here, which separates it from its cousin Purvi. Phrases like tivra Ma, komal Dha, Pa feel especially sweet."
     },
     {
      "id": "L8-7",
      "title": "Raag Lalit",
      "type": "raaga",
-     "script": "Lalit is a delicate dawn raaga, sung just before sunrise. It is famous for using both forms of Ma side by side: shuddha Ma followed by tivra Ma. It uses komal Re and komal Dha, and Pa is varjit. The aroha is lower Ni, komal Re, Ga, Ma, tivra Ma, Ma, Ga, then tivra Ma, komal Dha, Ni, high Sa. The avaroha is high Sa, upper komal Re, Ni, komal Dha, then tivra Ma, komal Dha, tivra Ma, Ma, and tivra Ma, Ma, Ga, komal Re, Sa. The vadi is Ma and the samvadi is Sa. Sing the two Mas carefully; the tracker will help you keep them distinct. Lalit feels like the soft light of dawn.",
+     "script": "राग ललित भोर का एक नाज़ुक राग है, जो सूर्योदय से ठीक पहले गाया जाता है। यह म के दोनों रूपों को साथ साथ लगाने के लिए प्रसिद्ध है, पहले शुद्ध म और उसके बाद तीव्र म। इसमें कोमल रे और कोमल ध लगते हैं, और प वर्जित है। आरोह है मंद्र नि, कोमल रे, ग, म, तीव्र म, म, ग, फिर तीव्र म, कोमल ध, नि, तार सा। अवरोह है तार सा, तार कोमल रे, नि, कोमल ध, फिर तीव्र म, कोमल ध, तीव्र म, म, और फिर तीव्र म, म, ग, कोमल रे, सा। वादी स्वर म है और संवादी सा। दोनों म ध्यान से गाइए। ट्रैकर आपको उन्हें अलग अलग रखने में मदद करेगा। ललित भोर की मुलायम रोशनी जैसा लगता है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2530,13 +2596,14 @@
      },
      "raagaId": "lalit",
      "taal": null,
-     "passTarget": "Sing Lalit with shuddha and tivra Ma clearly separated, within 25 cents."
+     "passTarget": "Sing Lalit with shuddha and tivra Ma clearly separated, within 25 cents.",
+     "script_en": "Lalit is a delicate dawn raaga, sung just before sunrise. It is famous for using both forms of Ma side by side: shuddha Ma followed by tivra Ma. It uses komal Re and komal Dha, and Pa is varjit. The aroha is lower Ni, komal Re, Ga, Ma, tivra Ma, Ma, Ga, then tivra Ma, komal Dha, Ni, high Sa. The avaroha is high Sa, upper komal Re, Ni, komal Dha, then tivra Ma, komal Dha, tivra Ma, Ma, and tivra Ma, Ma, Ga, komal Re, Sa. The vadi is Ma and the samvadi is Sa. Sing the two Mas carefully; the tracker will help you keep them distinct. Lalit feels like the soft light of dawn."
     },
     {
      "id": "L8-8",
      "title": "Raag Multani",
      "type": "raaga",
-     "script": "Multani is a powerful afternoon raaga from Todi thaat. It uses komal Re, komal Ga, tivra Ma and komal Dha. In the aroha, komal Re and komal Dha are skipped: lower Ni, Sa, komal Ga, tivra Ma, Pa, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, komal Ga, komal Re, Sa, with komal Re and komal Dha touched only lightly. The vadi is Pa and the samvadi is Sa. Multani shares its notes with Todi, but its emphasis on Pa and its afternoon mood make it sound completely different.",
+     "script": "राग मुलतानी तोड़ी थाट का दोपहर का एक प्रभावशाली राग है। इसमें कोमल रे, कोमल ग, तीव्र म और कोमल ध लगते हैं। आरोह में कोमल रे और कोमल ध छोड़े जाते हैं। आरोह है मंद्र नि, सा, कोमल ग, तीव्र म, प, नि, तार सा। अवरोह है तार सा, नि, कोमल ध, प, तीव्र म, कोमल ग, कोमल रे, सा, और इसमें कोमल रे और कोमल ध को बस हल्का सा छुआ जाता है। वादी स्वर प है और संवादी सा। मुलतानी के स्वर तोड़ी जैसे ही हैं, पर प पर इसका ज़ोर और दोपहर का भाव इसे बिल्कुल अलग बना देते हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2564,7 +2631,8 @@
      },
      "raagaId": "multani",
      "taal": null,
-     "passTarget": "Sing Multani's aroha without komal Re and Dha and its avaroha, within 25 cents."
+     "passTarget": "Sing Multani's aroha without komal Re and Dha and its avaroha, within 25 cents.",
+     "script_en": "Multani is a powerful afternoon raaga from Todi thaat. It uses komal Re, komal Ga, tivra Ma and komal Dha. In the aroha, komal Re and komal Dha are skipped: lower Ni, Sa, komal Ga, tivra Ma, Pa, Ni, high Sa. The avaroha is high Sa, Ni, komal Dha, Pa, tivra Ma, komal Ga, komal Re, Sa, with komal Re and komal Dha touched only lightly. The vadi is Pa and the samvadi is Sa. Multani shares its notes with Todi, but its emphasis on Pa and its afternoon mood make it sound completely different."
     }
    ]
   },
@@ -2577,7 +2645,7 @@
      "id": "L9-1",
      "title": "Alaap: unfolding a raaga",
      "type": "sing",
-     "script": "An alaap is the slow, unmetered opening of a raaga performance, sung without taal. The singer explores the raaga note by note, usually in aakar, starting around Sa and the mandra saptak and gradually expanding upward. Each new note is introduced carefully, like a guest entering a room. Today you will sing a short alaap phrase in Yaman, staying in the lower and middle range. Hold the final Sa of each phrase, listen to the tanpura, and let the silence after it be part of the music. There is no hurry in alaap.",
+     "script": "आलाप राग की प्रस्तुति की धीमी शुरुआत है, जो बिना ताल के और बिना मात्राओं के बंधन के गाई जाती है। गायक स्वर दर स्वर राग को खोजता है, आमतौर पर आकार में। वह सा और मंद्र सप्तक के आसपास से शुरू करता है, और धीरे धीरे ऊपर की ओर फैलता है। हर नया स्वर बड़े ध्यान से लाया जाता है, जैसे कोई मेहमान कमरे में आ रहा हो। आज आप राग यमन में आलाप का एक छोटा सा वाक्य गाएँगे, मंद्र और मध्य सप्तक में ही रहते हुए। हर वाक्य के आख़िरी सा को थामे रहिए, तानपुरा सुनिए, और उसके बाद की चुप्पी को भी संगीत का हिस्सा बनने दीजिए। आलाप में कोई जल्दी नहीं होती।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2607,13 +2675,14 @@
      },
      "raagaId": "yaman",
      "taal": null,
-     "passTarget": "Sing the Yaman alaap phrases slowly, ending on a steady Sa within 20 cents."
+     "passTarget": "Sing the Yaman alaap phrases slowly, ending on a steady Sa within 20 cents.",
+     "script_en": "An alaap is the slow, unmetered opening of a raaga performance, sung without taal. The singer explores the raaga note by note, usually in aakar, starting around Sa and the mandra saptak and gradually expanding upward. Each new note is introduced carefully, like a guest entering a room. Today you will sing a short alaap phrase in Yaman, staying in the lower and middle range. Hold the final Sa of each phrase, listen to the tanpura, and let the silence after it be part of the music. There is no hurry in alaap."
     },
     {
      "id": "L9-2",
      "title": "Alaap: reaching taar Sa",
      "type": "sing",
-     "script": "In the next stage of alaap, the singer climbs toward the taar saptak, step by step. Once the middle notes are established, we approach high Sa with patience. Today's Yaman phrase rises through Ga, tivra Ma, Dha and Ni to high Sa, touches high Re and returns, then descends gracefully through Dha, Pa, tivra Ma, Ga and Re to Sa. Reaching high Sa in an alaap is a moment of release, so arrive there gently and hold it with a full, relaxed voice.",
+     "script": "आलाप के अगले चरण में गायक क़दम दर क़दम तार सप्तक की ओर चढ़ता है। जब मध्य सप्तक के स्वर जम जाते हैं, तब हम धीरज के साथ तार सा की ओर बढ़ते हैं। आज का यमन का वाक्य ग, तीव्र म, ध और नि से होते हुए तार सा तक चढ़ता है, तार रे को छूकर लौटता है, और फिर ध, प, तीव्र म, ग और रे से होते हुए सुंदरता से सा तक उतरता है। आलाप में तार सा तक पहुँचना एक मुक्ति का क्षण होता है। इसलिए वहाँ धीरे से पहुँचिए, और भरी हुई, सहज आवाज़ में उसे थामे रहिए।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2642,23 +2711,25 @@
      },
      "raagaId": "yaman",
      "taal": null,
-     "passTarget": "Reach and hold high Sa within 25 cents, then descend cleanly to Sa."
+     "passTarget": "Reach and hold high Sa within 25 cents, then descend cleanly to Sa.",
+     "script_en": "In the next stage of alaap, the singer climbs toward the taar saptak, step by step. Once the middle notes are established, we approach high Sa with patience. Today's Yaman phrase rises through Ga, tivra Ma, Dha and Ni to high Sa, touches high Re and returns, then descends gracefully through Dha, Pa, tivra Ma, Ga and Re to Sa. Reaching high Sa in an alaap is a moment of release, so arrive there gently and hold it with a full, relaxed voice."
     },
     {
      "id": "L9-3",
      "title": "Bandish: sthayi and antara",
      "type": "theory",
-     "script": "A bandish is a fixed composition with words, set to a raaga and a taal. It is the backbone of khayal singing. A bandish usually has two parts. The sthayi is the first part, moving mostly in the mandra and madhya saptaks around Sa. The antara is the second part, rising to the upper madhya and taar saptak. The opening phrase of the bandish, called the mukhda, leads the singer to sam. After singing the composition, the performer improvises and keeps returning to the mukhda, landing on sam each time.",
+     "script": "बंदिश शब्दों वाली एक तय रचना होती है, जो किसी राग और ताल में बँधी होती है। यह ख़याल गायकी की रीढ़ है। बंदिश के आमतौर पर दो भाग होते हैं। पहला भाग स्थायी है, जो ज़्यादातर मंद्र और मध्य सप्तक में, सा के आसपास चलता है। दूसरा भाग अंतरा है, जो ऊपरी मध्य सप्तक और तार सप्तक तक चढ़ता है। बंदिश का शुरुआती वाक्य, जिसे मुखड़ा कहते हैं, गायक को सम तक ले जाता है। रचना गाने के बाद कलाकार अपनी ओर से विस्तार करता है, और बार बार मुखड़े पर लौटकर हर बार सम पर आता है।",
      "exercise": null,
      "raagaId": null,
      "taal": null,
-     "passTarget": "Explain sthayi, antara, mukhda and sam in your own words."
+     "passTarget": "Explain sthayi, antara, mukhda and sam in your own words.",
+     "script_en": "A bandish is a fixed composition with words, set to a raaga and a taal. It is the backbone of khayal singing. A bandish usually has two parts. The sthayi is the first part, moving mostly in the mandra and madhya saptaks around Sa. The antara is the second part, rising to the upper madhya and taar saptak. The opening phrase of the bandish, called the mukhda, leads the singer to sam. After singing the composition, the performer improvises and keeps returning to the mukhda, landing on sam each time."
     },
     {
      "id": "L9-4",
      "title": "A practice sthayi in Bhupali",
      "type": "sing",
-     "script": "Let us sing a simple practice sthayi in Bhupali, set to Teentaal. It was written for this course to teach structure, so we sing it in sargam rather than words. The first avartan moves gently around Sa: Ga, Re, Sa, lower Dha, Sa, Re, Ga, then Pa, Ga, Dha, Pa, Ga, Re, Sa. The second avartan rises a little higher, touching high Sa, and returns home. Sing one note per matra, and make sure the first note lands on sam. Repeat until you can sing it without looking at the screen.",
+     "script": "आइए राग भूपाली में, तीनताल में बँधी एक सरल अभ्यास स्थायी गाएँ। यह इस पाठ्यक्रम के लिए ढाँचा सिखाने के उद्देश्य से लिखी गई है, इसलिए हम इसे शब्दों के बजाय सरगम में गाएँगे। पहला आवर्तन सा के आसपास धीरे से घूमता है। ग, रे, सा, मंद्र ध, सा, रे, ग, फिर प, ग, ध, प, ग, रे, सा। दूसरा आवर्तन थोड़ा और ऊपर उठता है, तार सा को छूता है, और घर लौट आता है। हर मात्रा पर एक स्वर गाइए, और ध्यान रखिए कि पहला स्वर सम पर पड़े। तब तक दोहराइए जब तक आप इसे स्क्रीन देखे बिना न गा सकें।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2730,13 +2801,14 @@
       ],
       "clap": "X 2 0 3: clap on matra 1 (sam, X), clap on 5 (2), wave on 9 (khali, 0), clap on 13 (3)"
      },
-     "passTarget": "Sing both avartans in time, starting on sam, with 90 percent of notes within 25 cents."
+     "passTarget": "Sing both avartans in time, starting on sam, with 90 percent of notes within 25 cents.",
+     "script_en": "Let us sing a simple practice sthayi in Bhupali, set to Teentaal. It was written for this course to teach structure, so we sing it in sargam rather than words. The first avartan moves gently around Sa: Ga, Re, Sa, lower Dha, Sa, Re, Ga, then Pa, Ga, Dha, Pa, Ga, Re, Sa. The second avartan rises a little higher, touching high Sa, and returns home. Sing one note per matra, and make sure the first note lands on sam. Repeat until you can sing it without looking at the screen."
     },
     {
      "id": "L9-5",
      "title": "A practice antara in Bhupali",
      "type": "sing",
-     "script": "Now the antara. It begins in the upper madhya saptak and climbs into the taar saptak, then comes down to meet the sthayi again. Our line climbs from Pa through Dha to high Sa, touches high Re and high Ga, and then descends step by step through Bhupali's notes, arriving on Sa at the end of the second avartan. Keep the high notes light and open, never forced. After the antara, go straight back to the sthayi, just as a real performance does.",
+     "script": "अब अंतरा। यह ऊपरी मध्य सप्तक से शुरू होता है, तार सप्तक में चढ़ता है, और फिर नीचे आकर दोबारा स्थायी से मिलता है। हमारी पंक्ति प से ध होते हुए तार सा तक चढ़ती है, तार रे और तार ग को छूती है, और फिर भूपाली के स्वरों से एक एक क़दम नीचे उतरती है। दूसरे आवर्तन के अंत में यह सा पर पहुँचती है। ऊँचे स्वरों को हल्का और खुला रखिए, कभी ज़ोर मत लगाइए। अंतरा के बाद सीधे स्थायी पर लौट आइए, ठीक वैसे ही जैसे असली प्रस्तुति में होता है।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2808,13 +2880,14 @@
       ],
       "clap": "X 2 0 3: clap on matra 1 (sam, X), clap on 5 (2), wave on 9 (khali, 0), clap on 13 (3)"
      },
-     "passTarget": "Sing the antara in time, reaching high Sa within 25 cents and finishing on sam."
+     "passTarget": "Sing the antara in time, reaching high Sa within 25 cents and finishing on sam.",
+     "script_en": "Now the antara. It begins in the upper madhya saptak and climbs into the taar saptak, then comes down to meet the sthayi again. Our line climbs from Pa through Dha to high Sa, touches high Re and high Ga, and then descends step by step through Bhupali's notes, arriving on Sa at the end of the second avartan. Keep the high notes light and open, never forced. After the antara, go straight back to the sthayi, just as a real performance does."
     },
     {
      "id": "L9-6",
      "title": "Taans: fast runs",
      "type": "alankar",
-     "script": "A taan is a fast melodic run, usually sung in aakar, that brings energy and brilliance to a performance. The simplest kind is the sapaat taan, a straight run up and down the raaga's notes. Today we sing a Yaman sapaat taan: lower Ni, Re, Ga, tivra Ma, Pa, Dha, Ni, high Sa, and straight back down to Sa. Begin slowly, then increase the speed gradually. Every note must stay distinct, even when fast. Use your belly to give each note a tiny pulse, as you practised with the doubled-note alankar.",
+     "script": "तान स्वरों की एक तेज़ दौड़ है, जो आमतौर पर आकार में गाई जाती है, और प्रस्तुति में ऊर्जा और चमक लाती है। सबसे सरल तान सपाट तान है, यानी राग के स्वरों पर सीधी चढ़ाई और सीधी उतराई। आज हम यमन की सपाट तान गाएँगे। मंद्र नि, रे, ग, तीव्र म, प, ध, नि, तार सा, और फिर सीधे नीचे सा तक। धीरे शुरू कीजिए, फिर धीरे धीरे गति बढ़ाइए। तेज़ी में भी हर स्वर अलग और साफ़ रहना चाहिए। हर स्वर को पेट से एक छोटा सा धक्का दीजिए, जैसा आपने दोहरे स्वरों वाले अलंकार में अभ्यास किया था।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2841,13 +2914,14 @@
      },
      "raagaId": "yaman",
      "taal": null,
-     "passTarget": "Sing the Yaman taan at 160 bpm with 80 percent of notes within 35 cents."
+     "passTarget": "Sing the Yaman taan at 160 bpm with 80 percent of notes within 35 cents.",
+     "script_en": "A taan is a fast melodic run, usually sung in aakar, that brings energy and brilliance to a performance. The simplest kind is the sapaat taan, a straight run up and down the raaga's notes. Today we sing a Yaman sapaat taan: lower Ni, Re, Ga, tivra Ma, Pa, Dha, Ni, high Sa, and straight back down to Sa. Begin slowly, then increase the speed gradually. Every note must stay distinct, even when fast. Use your belly to give each note a tiny pulse, as you practised with the doubled-note alankar."
     },
     {
      "id": "L9-7",
      "title": "Improvising within a raaga",
      "type": "sing",
-     "script": "Improvisation is the soul of Hindustani music, but it follows rules. Use only the raaga's notes, follow its aroha and avaroha, use its pakad often, and return to Sa or the vadi to rest. Start small. Listen to the short Bhupali phrase on the harmonium and repeat it. Then sing your own variation: change the order, hold a different note, or repeat a pair of notes. Keep each idea short and finish on Sa. This call and response is how students have learned from their gurus for centuries.",
+     "script": "उपज, यानी अपनी ओर से रचना, हिंदुस्तानी संगीत की आत्मा है, पर इसके भी नियम होते हैं। केवल राग के स्वर लगाइए, उसके आरोह और अवरोह का पालन कीजिए, उसकी पकड़ बार बार लगाइए, और ठहरने के लिए सा या वादी स्वर पर लौटिए। छोटे से शुरुआत कीजिए। हारमोनियम पर भूपाली का छोटा सा वाक्य सुनिए और उसे दोहराइए। फिर उसका अपना एक बदला हुआ रूप गाइए। स्वरों का क्रम बदलिए, किसी दूसरे स्वर को थामिए, या स्वरों की एक जोड़ी दोहराइए। हर विचार को छोटा रखिए और सा पर ख़त्म कीजिए। यही सवाल जवाब का तरीक़ा है, जिससे सदियों से शिष्य अपने गुरुओं से सीखते आए हैं।",
      "exercise": {
       "kind": "sing-sequence",
       "notes": [
@@ -2875,13 +2949,14 @@
      },
      "raagaId": "bhupali",
      "taal": null,
-     "passTarget": "Sing three original Bhupali phrases using only Sa, Re, Ga, Pa and Dha, each ending on Sa."
+     "passTarget": "Sing three original Bhupali phrases using only Sa, Re, Ga, Pa and Dha, each ending on Sa.",
+     "script_en": "Improvisation is the soul of Hindustani music, but it follows rules. Use only the raaga's notes, follow its aroha and avaroha, use its pakad often, and return to Sa or the vadi to rest. Start small. Listen to the short Bhupali phrase on the harmonium and repeat it. Then sing your own variation: change the order, hold a different note, or repeat a pair of notes. Keep each idea short and finish on Sa. This call and response is how students have learned from their gurus for centuries."
     },
     {
      "id": "L9-8",
      "title": "Your daily riyaz routine",
      "type": "theory",
-     "script": "Congratulations on reaching the end of this course. Now the real journey begins with daily riyaz. Here is a simple thirty minute routine. Begin with two minutes of belly breathing. Then spend five minutes holding Sa with the tanpura, adding lower Pa if you can. Next, ten minutes of alankars, slow then faster. Then ten minutes in one raaga: aroha, avaroha, pakad and a short alaap. Finish with a few minutes singing a composition in Teentaal. Practise at the same time every day, keep your Sa fixed, and listen more than you sing.",
+     "script": "इस पाठ्यक्रम के अंत तक पहुँचने पर आपको बहुत बहुत बधाई। अब असली यात्रा शुरू होती है, रोज़ के रियाज़ के साथ। यह रहा तीस मिनट का एक सरल क्रम। शुरुआत दो मिनट पेट से साँस लेने के अभ्यास से कीजिए। फिर पाँच मिनट तानपुरे के साथ सा को थामिए, और हो सके तो मंद्र प भी जोड़िए। इसके बाद दस मिनट अलंकार, पहले धीरे, फिर थोड़ा तेज़। फिर दस मिनट किसी एक राग में, आरोह, अवरोह, पकड़ और एक छोटा सा आलाप। अंत में कुछ मिनट तीनताल में कोई रचना गाइए। रोज़ एक ही समय पर अभ्यास कीजिए, अपना सा स्थिर रखिए, और गाने से ज़्यादा सुनिए।",
      "exercise": {
       "kind": "hold-note",
       "notes": [
@@ -2894,7 +2969,8 @@
      },
      "raagaId": null,
      "taal": null,
-     "passTarget": "Complete the 30 minute routine on five days this week, starting with a 10 second Sa within 20 cents."
+     "passTarget": "Complete the 30 minute routine on five days this week, starting with a 10 second Sa within 20 cents.",
+     "script_en": "Congratulations on reaching the end of this course. Now the real journey begins with daily riyaz. Here is a simple thirty minute routine. Begin with two minutes of belly breathing. Then spend five minutes holding Sa with the tanpura, adding lower Pa if you can. Next, ten minutes of alankars, slow then faster. Then ten minutes in one raaga: aroha, avaroha, pakad and a short alaap. Finish with a few minutes singing a composition in Teentaal. Practise at the same time every day, keep your Sa fixed, and listen more than you sing."
     }
    ]
   }

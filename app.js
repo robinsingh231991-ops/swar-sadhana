@@ -59,11 +59,18 @@ function notesSet(r) {
   ['aroha', 'avaroha', 'pakad', 'chalan'].forEach((k) => (r[k] || []).forEach((t) => { const p = parseToken(t); if (p) s.add(p.idx); }));
   return s;
 }
+// Hindi swara names for Sanjay's speech
+const FULL_HI = ['सा', 'कोमल रे', 'रे', 'कोमल ग', 'ग', 'म', 'तीव्र म', 'प', 'कोमल ध', 'ध', 'कोमल नि', 'नि'];
+const THAAT_HI = { bilawal: 'बिलावल', kalyan: 'कल्याण', khamaj: 'खमाज', bhairav: 'भैरव', purvi: 'पूर्वी', marwa: 'मारवा', kafi: 'काफ़ी', asavari: 'आसावरी', bhairavi: 'भैरवी', todi: 'तोड़ी' };
 function spoken(tokens) {
   return (tokens || []).filter((t) => t !== '-').map((t) => {
     const p = parseToken(t); if (!p) return t;
-    return (p.oct < 0 ? 'lower ' : p.oct > 0 ? 'upper ' : '') + FULL[p.idx];
+    return (p.oct < 0 ? 'मंद्र ' : p.oct > 0 ? 'तार ' : '') + FULL_HI[p.idx];
   }).join(', ');
+}
+function jatiHi(j) {
+  return String(j || '').replace(/Sampurna/gi, 'सम्पूर्ण').replace(/Shadav/gi, 'षाडव').replace(/Audav/gi, 'औडव')
+    .replace(/vakra/gi, 'वक्र').replace(/mishra/gi, 'मिश्र').replace(/[^ऀ-ॿ ]+/g, ' ').replace(/\s+/g, ' ').trim();
 }
 const raagaById = (id) => DATA.raagas.find((r) => r.id === id);
 const thaatName = (id) => (DATA.thaats.find((t) => t.id === id) || {}).name || id || '';
@@ -351,7 +358,7 @@ function teacherCard(text, title = 'Sanjay explains') {
   return `<div class="panel teacher"><div class="avatar" aria-hidden="true">स</div>
     <div><div class="row spread" style="margin-bottom:6px"><h3 style="margin:0">${esc(title)}</h3>
       <button class="btn ghost" data-speak>${ICON.speak}<span>Listen</span></button></div>
-      <p class="script">${esc(text)}</p></div></div>`;
+      <p class="script" lang="hi">${esc(text)}</p></div></div>`;
 }
 function wireTeacher(root, text) {
   const btn = $('[data-speak]', root); if (!btn) return () => {};
@@ -583,13 +590,16 @@ function viewRaagas(v) {
   draw();
 }
 
+// What Sanjay says about a raag (Hindi)
 function raagaSpeech(r) {
-  const parts = [`Raag ${r.name}.`, `It comes from ${thaatName(r.thaat)} thaat${r.time ? ', and is traditionally sung in the ' + r.time.replace(/\(.*?\)/g, '').trim() : ''}.`];
-  if (r.jati) parts.push(`Its jati is ${r.jati.replace('-', ' ', 'and')}.`);
-  if (r.vadi) parts.push(`The vadi, the most important note, is ${spoken([r.vadi])}, and the samvadi is ${spoken([r.samvadi])}.`);
-  if (r.varjit && r.varjit.length) parts.push(`It leaves out ${spoken(r.varjit)} in at least one direction.`);
-  parts.push(`Going up, the aroha is: ${spoken(r.aroha)}.`, `Coming down, the avaroha is: ${spoken(r.avaroha)}.`);
-  if (r.notes) parts.push(r.notes);
+  const name = r.devanagari || r.name;
+  const parts = [`राग ${name}।`, `यह ${THAAT_HI[r.thaat] || ''} थाट का राग है।`];
+  if (r.time_hi) parts.push(`इसके गाने का समय है, ${r.time_hi}।`);
+  if (r.jati) parts.push(`इसकी जाति ${jatiHi(r.jati)} है।`);
+  if (r.vadi) parts.push(`इसका वादी स्वर ${spoken([r.vadi])} है, और संवादी ${spoken([r.samvadi])}।`);
+  if (r.varjit && r.varjit.length) parts.push(`इसमें ${spoken(r.varjit)} वर्जित है, कम से कम एक दिशा में।`);
+  parts.push(`आरोह है, ${spoken(r.aroha)}।`, `अवरोह है, ${spoken(r.avaroha)}।`);
+  if (r.notes_hi) parts.push(r.notes_hi);
   return parts.join(' ');
 }
 
@@ -762,7 +772,7 @@ function viewSettings(v) {
   $('[data-model]', v).onchange = (e) => { S.model = e.target.value; save(); voice.resetSinging(); };
   $('[data-auto]', v).onchange = (e) => { S.autoplay = e.target.checked; save(); };
   $('[data-unlock]', v).onchange = (e) => { S.unlockAll = e.target.checked; save(); };
-  $('[data-test]', v).onclick = async () => { unlockAudio(); try { await voice.speak('Namaste. I am Sanjay. Let us begin our riyaz with Sa.'); } catch (e) { toast(e.message === 'no-key' ? 'Paste your ElevenLabs key first.' : e.message, 4500); } };
+  $('[data-test]', v).onclick = async () => { unlockAudio(); try { await voice.speak('नमस्ते। मैं संजय हूँ। आइए, सा से अपना रियाज़ शुरू करते हैं।'); } catch (e) { toast(e.message === 'no-key' ? 'Paste your ElevenLabs key first.' : e.message, 4500); } };
   $('[data-prep]', v).onclick = async () => {
     unlockAudio();
     const prev = S.demoMode; S.demoMode = 'voice';

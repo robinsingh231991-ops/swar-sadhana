@@ -140,6 +140,7 @@ p { margin: 0 0 12px; }
 .avatar.speaking { box-shadow: 0 0 0 0 rgba(240, 168, 48, .6); animation: ring 1.4s infinite; }
 @keyframes ring { to { box-shadow: 0 0 0 14px rgba(240, 168, 48, 0); } }
 .script { font-family: var(--serif); font-size: 18px; line-height: 1.6; }
+.script[lang="hi"] { font-family: var(--deva); font-size: 19px; line-height: 1.75; }
 
 /* ---------- Pitch graph ---------- */
 .graph-wrap { position: relative; border-radius: 12px; overflow: hidden; background: #151933; }

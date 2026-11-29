@@ -224,7 +224,10 @@
     "maru-bihag",
     "puriya-kalyan"
    ],
-   "notes": "Usually the first raaga taught. Phrases typically start from mandra Ni (.N R G), and Sa and Pa are lightly skipped in aroha. Tivra Ma throughout; if shuddha Ma appears in 'G m G R S' it becomes Yaman Kalyan."
+   "notes": "Usually the first raaga taught. Phrases typically start from mandra Ni (.N R G), and Sa and Pa are lightly skipped in aroha. Tivra Ma throughout; if shuddha Ma appears in 'G m G R S' it becomes Yaman Kalyan.",
+   "notes_hi": "आम तौर पर यह सबसे पहले सिखाया जाने वाला राग है। इसके वाक्यांश अक्सर मंद्र नि से शुरू होते हैं, जैसे मंद्र नि, रे, ग। आरोह में सा और प को हल्के से छोड़ दिया जाता है। पूरे राग में तीव्र म लगता है। अगर ग, शुद्ध म, ग, रे, सा में शुद्ध म आ जाए, तो यह यमन कल्याण बन जाता है।",
+   "mood_hi": "शांत, भक्तिमय, श्रृंगारिक",
+   "time_hi": "रात का पहला प्रहर, शाम छह से नौ बजे तक"
   },
   {
    "id": "shuddh-kalyan",
@@ -310,7 +313,10 @@
     "yaman",
     "deshkar"
    ],
-   "notes": "Aroha is pentatonic like Bhupali, but the avaroha touches N and tivra M lightly, often with meend (D-P, G-R). The 'P R' connection and the slow, mandra-oriented movement distinguish it from Bhupali."
+   "notes": "Aroha is pentatonic like Bhupali, but the avaroha touches N and tivra M lightly, often with meend (D-P, G-R). The 'P R' connection and the slow, mandra-oriented movement distinguish it from Bhupali.",
+   "notes_hi": "इसका आरोह भूपाली की तरह पाँच स्वरों का है, पर अवरोह में नि और तीव्र म को हल्के से छुआ जाता है, अक्सर मींड के साथ, जैसे ध से प और ग से रे। प से रे का जुड़ाव, और मंद्र सप्तक की ओर झुकी धीमी चाल, इसे भूपाली से अलग करते हैं।",
+   "mood_hi": "शांत, भव्य, भक्तिमय",
+   "time_hi": "रात का पहला प्रहर, शाम छह से नौ बजे तक"
   },
   {
    "id": "yaman-kalyan",
@@ -392,7 +398,10 @@
    "similar": [
     "yaman"
    ],
-   "notes": "Yaman plus a touch of shuddha Ma, used only in the descending phrase 'G m G R S' (approached from tivra M). Everything else is Yaman. Some gharanas treat Yaman and Yaman Kalyan as the same raaga."
+   "notes": "Yaman plus a touch of shuddha Ma, used only in the descending phrase 'G m G R S' (approached from tivra M). Everything else is Yaman. Some gharanas treat Yaman and Yaman Kalyan as the same raaga.",
+   "notes_hi": "यमन में शुद्ध म का हल्का सा स्पर्श। शुद्ध म केवल अवरोही वाक्यांश ग, शुद्ध म, ग, रे, सा में आता है, और उस तक तीव्र म से होकर पहुँचते हैं। बाकी सब कुछ यमन ही है। कुछ घराने यमन और यमन कल्याण को एक ही राग मानते हैं।",
+   "mood_hi": "शांत, श्रृंगारिक",
+   "time_hi": "रात का पहला प्रहर, शाम छह से नौ बजे तक"
   },
   {
    "id": "bhupali",
@@ -481,7 +490,10 @@
     "durga",
     "shivranjani"
    ],
-   "notes": "Pentatonic S R G P D, also called Bhoop. It is purvang-pradhan (centred on Sa-Re-Ga) with Ga as the resting note. Deshkar has the same notes but is uttarang-pradhan, centred on Dha."
+   "notes": "Pentatonic S R G P D, also called Bhoop. It is purvang-pradhan (centred on Sa-Re-Ga) with Ga as the resting note. Deshkar has the same notes but is uttarang-pradhan, centred on Dha.",
+   "notes_hi": "पाँच स्वर, सा, रे, ग, प, ध। इसे भूप भी कहते हैं। यह पूर्वांग प्रधान राग है, यानी इसका केंद्र सा, रे, ग पर है, और ग पर ठहराव होता है। देशकार में भी यही स्वर हैं, पर वह उत्तरांग प्रधान है और उसका केंद्र ध है।",
+   "mood_hi": "शांतिपूर्ण, भक्तिमय, आनंदमय",
+   "time_hi": "रात का पहला प्रहर, शाम छह से नौ बजे तक"
   },
   {
    "id": "hameer",
@@ -575,7 +587,10 @@
     "kamod",
     "chhayanat"
    ],
-   "notes": "Both Ma are used: shuddha m is the main one and tivra M appears only in 'P M P'. The signature phrase is 'G m N D', where Ni is touched before resting on Dha. Some musicians treat Pa as the vadi instead of Dha."
+   "notes": "Both Ma are used: shuddha m is the main one and tivra M appears only in 'P M P'. The signature phrase is 'G m N D', where Ni is touched before resting on Dha. Some musicians treat Pa as the vadi instead of Dha.",
+   "notes_hi": "इसमें दोनों म लगते हैं। शुद्ध म मुख्य है, और तीव्र म केवल प, तीव्र म, प में आता है। इसका पहचान वाला वाक्यांश ग, शुद्ध म, नि, ध है, जिसमें ध पर ठहरने से पहले नि को छुआ जाता है। कुछ संगीतकार ध की जगह प को वादी मानते हैं।",
+   "mood_hi": "भव्य, वीरतापूर्ण",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "kedar",
@@ -676,7 +691,10 @@
     "chhayanat",
     "gaud-sarang"
    ],
-   "notes": "The leap 'S m' and the meend from m to G are its signature, and both Ma are used (tivra M only in 'M P D P'). Re and Ga are skipped in aroha; Ga is used obliquely in 'G m R S'. Komal ni is sometimes added as a grace in 'D n D P'."
+   "notes": "The leap 'S m' and the meend from m to G are its signature, and both Ma are used (tivra M only in 'M P D P'). Re and Ga are skipped in aroha; Ga is used obliquely in 'G m R S'. Komal ni is sometimes added as a grace in 'D n D P'.",
+   "notes_hi": "सा से शुद्ध म तक की छलाँग, और शुद्ध म से ग तक की मींड, इसकी पहचान हैं। इसमें दोनों म लगते हैं, तीव्र म केवल तीव्र म, प, ध, प में। आरोह में रे और ग छोड़े जाते हैं। ग का प्रयोग वक्र ढंग से ग, शुद्ध म, रे, सा में होता है। कभी कभी ध, कोमल नि, ध, प में कोमल नि को कण स्वर की तरह जोड़ा जाता है।",
+   "mood_hi": "भक्तिमय, श्रृंगारिक, उल्लासमय",
+   "time_hi": "रात का पहला प्रहर, शाम छह से नौ बजे तक"
   },
   {
    "id": "kamod",
@@ -773,7 +791,10 @@
     "gaud-sarang",
     "hameer"
    ],
-   "notes": "Built on the 'R P' leap and the phrase 'G m P G m R S', with both Ma (tivra M only in 'P M P'). Compared with Chhayanat, Kamod stays more on Pa and Dha and has 'G m P G m R S'; Chhayanat has 'R G m P'. Vadi/samvadi are given as Pa/Re here; some books give Re/Pa."
+   "notes": "Built on the 'R P' leap and the phrase 'G m P G m R S', with both Ma (tivra M only in 'P M P'). Compared with Chhayanat, Kamod stays more on Pa and Dha and has 'G m P G m R S'; Chhayanat has 'R G m P'. Vadi/samvadi are given as Pa/Re here; some books give Re/Pa.",
+   "notes_hi": "यह रे से प की छलाँग और ग, शुद्ध म, प, ग, शुद्ध म, रे, सा वाक्यांश पर बना है। इसमें दोनों म लगते हैं, तीव्र म केवल प, तीव्र म, प में। छायानट की तुलना में कामोद प और ध पर अधिक ठहरता है और इसमें ग, शुद्ध म, प, ग, शुद्ध म, रे, सा आता है, जबकि छायानट में रे, ग, शुद्ध म, प आता है। यहाँ वादी प और संवादी रे माने गए हैं, कुछ पुस्तकें वादी रे और संवादी प देती हैं।",
+   "mood_hi": "श्रृंगारिक, चंचल",
+   "time_hi": "रात का पहला प्रहर, शाम छह से नौ बजे तक"
   },
   {
    "id": "chhayanat",
@@ -864,7 +885,10 @@
     "hameer",
     "kedar"
    ],
-   "notes": "Shaped by the 'P R' sangati (meend from Pa down to Re) and the phrase 'R G m P'. Tivra Ma appears only in 'P M P'. Some books reverse the vadi/samvadi (Pa/Re)."
+   "notes": "Shaped by the 'P R' sangati (meend from Pa down to Re) and the phrase 'R G m P'. Tivra Ma appears only in 'P M P'. Some books reverse the vadi/samvadi (Pa/Re).",
+   "notes_hi": "इसका रूप प से रे की संगति से बनता है, यानी प से नीचे रे तक की मींड, और रे, ग, शुद्ध म, प वाक्यांश से। तीव्र म केवल प, तीव्र म, प में आता है। कुछ पुस्तकें वादी और संवादी उलट देती हैं, यानी वादी प और संवादी रे।",
+   "mood_hi": "चंचल, श्रृंगारिक",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "hindol",
@@ -951,7 +975,10 @@
     "sohni",
     "bhinna-shadja"
    ],
-   "notes": "Re and Pa are omitted; Dha is held long and Ni is weak, used only obliquely. It is associated with spring (swing). Bhinna Shadja has the same shape but with shuddha Ma. Tanarang lists it for the third prahar of the night (12–3 am), but Bhatkhande's books place it in the early morning."
+   "notes": "Re and Pa are omitted; Dha is held long and Ni is weak, used only obliquely. It is associated with spring (swing). Bhinna Shadja has the same shape but with shuddha Ma. Tanarang lists it for the third prahar of the night (12–3 am), but Bhatkhande's books place it in the early morning.",
+   "notes_hi": "रे और प वर्जित हैं। ध को देर तक ठहराया जाता है, और नि कमज़ोर है, केवल वक्र ढंग से लगता है। यह वसंत ऋतु और झूले से जुड़ा है। भिन्न षड्ज का ढाँचा यही है, पर उसमें शुद्ध म लगता है। तानरंग इसे रात के तीसरे प्रहर, यानी रात बारह से तीन बजे, का राग बताता है, पर भातखंडे की पुस्तकों में यह सुबह सवेरे का राग है।",
+   "mood_hi": "आनंदमय, वसंती, झूलता हुआ",
+   "time_hi": "दिन का पहला प्रहर, भोर या सुबह सवेरे, छह से नौ बजे तक"
   },
   {
    "id": "gaud-sarang",
@@ -1037,7 +1064,10 @@
     "chhayanat",
     "kedar"
    ],
-   "notes": "A zigzag (vakra) raaga using both Ma. The hallmark is 'G R m G' followed by 'P R S'. Tivra M appears in 'P M D P' and 'P M P'. The exact avaroha varies between gharanas."
+   "notes": "A zigzag (vakra) raaga using both Ma. The hallmark is 'G R m G' followed by 'P R S'. Tivra M appears in 'P M D P' and 'P M P'. The exact avaroha varies between gharanas.",
+   "notes_hi": "दोनों म वाला एक वक्र राग। इसकी पहचान ग, रे, शुद्ध म, ग और उसके बाद प, रे, सा है। तीव्र म प, तीव्र म, ध, प और प, तीव्र म, प में आता है। ठीक ठीक अवरोह अलग अलग घरानों में अलग होता है।",
+   "mood_hi": "उज्ज्वल, श्रृंगारिक, दोपहर का",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "maru-bihag",
@@ -1119,7 +1149,10 @@
     "bihag",
     "yaman"
    ],
-   "notes": "Like Bihag but tivra M is the main Ma, used freely in aroha (G M P). Re and Dha are skipped in aroha. Some musicians add shuddha m in a Bihag-like 'P m G'. It differs from Yaman because aroha skips Re and phrases rest on Ga and Pa. Vadi/samvadi follow tanarang (Pa/Sa); many textbooks give Ga/Ni instead."
+   "notes": "Like Bihag but tivra M is the main Ma, used freely in aroha (G M P). Re and Dha are skipped in aroha. Some musicians add shuddha m in a Bihag-like 'P m G'. It differs from Yaman because aroha skips Re and phrases rest on Ga and Pa. Vadi/samvadi follow tanarang (Pa/Sa); many textbooks give Ga/Ni instead.",
+   "notes_hi": "बिहाग जैसा, पर इसमें तीव्र म ही मुख्य म है और आरोह में खुलकर लगता है, जैसे ग, तीव्र म, प। आरोह में रे और ध छोड़े जाते हैं। कुछ संगीतकार बिहाग जैसे प, शुद्ध म, ग में शुद्ध म भी जोड़ते हैं। यह यमन से इसलिए अलग है कि आरोह में रे छूटता है और वाक्यांश ग और प पर ठहरते हैं। यहाँ वादी और संवादी तानरंग के अनुसार प और सा हैं, बहुत सी पाठ्यपुस्तकें इसके बदले वादी ग और संवादी नि देती हैं।",
+   "mood_hi": "श्रृंगारिक, तड़प भरा",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "shuddh-sarang",
@@ -1204,7 +1237,10 @@
     "brindavani-sarang",
     "madhmad-sarang"
    ],
-   "notes": "A Sarang without Ga. It uses tivra M in aroha and shuddha m in 'm R', and Dha lightly in descent. It differs from Brindavani Sarang through both Ma, the light Dha and the absence of komal ni. Tanarang places it in the second prahar of the day (9 am–12 pm); most sources give midday."
+   "notes": "A Sarang without Ga. It uses tivra M in aroha and shuddha m in 'm R', and Dha lightly in descent. It differs from Brindavani Sarang through both Ma, the light Dha and the absence of komal ni. Tanarang places it in the second prahar of the day (9 am–12 pm); most sources give midday.",
+   "notes_hi": "बिना ग का एक सारंग। आरोह में तीव्र म लगता है, शुद्ध म, रे में शुद्ध म, और अवरोह में ध हल्का सा। दोनों म, हल्का ध, और कोमल नि का न होना, इसे बृंदावनी सारंग से अलग करते हैं। तानरंग इसे दिन के दूसरे प्रहर, यानी सुबह नौ से दोपहर बारह बजे, में रखता है, अधिकतर स्रोत दोपहर बताते हैं।",
+   "mood_hi": "उज्ज्वल, दोपहर की शांति",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "puriya-kalyan",
@@ -1289,7 +1325,10 @@
     "yaman",
     "marwa"
    ],
-   "notes": "Puriya's komal Re with Yaman's Pa-oriented movement. Pa is present (unlike Puriya and Marwa), and phrases such as 'M D N S'' and 'D P' recall Yaman."
+   "notes": "Puriya's komal Re with Yaman's Pa-oriented movement. Pa is present (unlike Puriya and Marwa), and phrases such as 'M D N S'' and 'D P' recall Yaman.",
+   "notes_hi": "पूरिया का कोमल रे, और यमन की तरह प की ओर झुकी चाल। इसमें प लगता है, जबकि पूरिया और मारवा में प नहीं है, और तीव्र म, ध, नि, तार सा तथा ध, प जैसे वाक्यांश यमन की याद दिलाते हैं।",
+   "mood_hi": "शांत फिर भी बेचैन, भक्तिमय",
+   "time_hi": "सूर्यास्त का संधिप्रकाश, लगभग शाम पाँच से सात बजे तक"
   },
   {
    "id": "alhaiya-bilawal",
@@ -1381,7 +1420,10 @@
     "bihag",
     "khamaj"
    ],
-   "notes": "The main raaga of Bilawal thaat (often just called Bilawal). Ma is weak or skipped in aroha, and komal ni appears only as a touch in 'D n D P' in descent. The phrase 'm G m R S' is characteristic."
+   "notes": "The main raaga of Bilawal thaat (often just called Bilawal). Ma is weak or skipped in aroha, and komal ni appears only as a touch in 'D n D P' in descent. The phrase 'm G m R S' is characteristic.",
+   "notes_hi": "बिलावल थाट का मुख्य राग, जिसे अक्सर केवल बिलावल कहते हैं। आरोह में म कमज़ोर रहता है या छोड़ दिया जाता है, और कोमल नि अवरोह में केवल ध, कोमल नि, ध, प में हल्के स्पर्श की तरह आता है। म, ग, म, रे, सा वाक्यांश इसकी विशेषता है।",
+   "mood_hi": "प्रसन्न, उज्ज्वल, मंगलमय",
+   "time_hi": "दिन का पहला प्रहर, सुबह छह से नौ बजे तक"
   },
   {
    "id": "bihag",
@@ -1470,7 +1512,10 @@
     "alhaiya-bilawal",
     "shankara"
    ],
-   "notes": "Re and Dha are skipped in aroha. Shuddha m is the main Ma; tivra M appears only in the phrase 'P M P G m G'. Bhatkhande put it in Bilawal thaat, while some modern authors place it in Kalyan. Maru Bihag uses tivra M much more."
+   "notes": "Re and Dha are skipped in aroha. Shuddha m is the main Ma; tivra M appears only in the phrase 'P M P G m G'. Bhatkhande put it in Bilawal thaat, while some modern authors place it in Kalyan. Maru Bihag uses tivra M much more.",
+   "notes_hi": "आरोह में रे और ध छोड़े जाते हैं। शुद्ध म मुख्य म है, और तीव्र म केवल प, तीव्र म, प, ग, शुद्ध म, ग वाक्यांश में आता है। भातखंडे ने इसे बिलावल थाट में रखा, जबकि कुछ आधुनिक लेखक इसे कल्याण थाट में रखते हैं। मारू बिहाग में तीव्र म कहीं अधिक लगता है।",
+   "mood_hi": "श्रृंगारिक, आनंदमय",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "durga",
@@ -1548,7 +1593,10 @@
    "similar": [
     "bhupali"
    ],
-   "notes": "Pentatonic S R m P D, with no Ga or Ni. Dha and Ma are prominent and phrases like 'R m P D' and 'D m R' recur. Some books give vadi Dha and samvadi Re. Do not confuse it with Durga of Khamaj ang, which uses Ga."
+   "notes": "Pentatonic S R m P D, with no Ga or Ni. Dha and Ma are prominent and phrases like 'R m P D' and 'D m R' recur. Some books give vadi Dha and samvadi Re. Do not confuse it with Durga of Khamaj ang, which uses Ga.",
+   "notes_hi": "पाँच स्वर, सा, रे, म, प, ध, ग और नि नहीं। ध और म प्रमुख हैं, और रे, म, प, ध तथा ध, म, रे जैसे वाक्यांश बार बार आते हैं। कुछ पुस्तकें वादी ध और संवादी रे देती हैं। इसे खमाज अंग की दुर्गा से न मिलाएँ, जिसमें ग लगता है।",
+   "mood_hi": "आनंदमय, भक्तिमय, हल्का",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "deshkar",
@@ -1633,7 +1681,10 @@
     "bhupali",
     "shuddh-kalyan"
    ],
-   "notes": "Same notes as Bhupali but uttarang-pradhan: the focus is Dha and Pa, and Re is passed quickly ('G R S' rather than resting on Re). It is sung in the morning, whereas Bhupali is sung at night."
+   "notes": "Same notes as Bhupali but uttarang-pradhan: the focus is Dha and Pa, and Re is passed quickly ('G R S' rather than resting on Re). It is sung in the morning, whereas Bhupali is sung at night.",
+   "notes_hi": "भूपाली जैसे ही स्वर, पर यह उत्तरांग प्रधान है। इसका केंद्र ध और प हैं, और रे से जल्दी गुज़रते हैं, यानी रे पर ठहरने के बजाय ग, रे, सा। इसे सुबह गाया जाता है, जबकि भूपाली रात में गाई जाती है।",
+   "mood_hi": "उज्ज्वल, प्रसन्न, सुबह का",
+   "time_hi": "दिन का पहला प्रहर, सुबह छह से नौ बजे तक"
   },
   {
    "id": "hamsadhwani",
@@ -1715,7 +1766,10 @@
    "similar": [
     "shankara"
    ],
-   "notes": "Brought from Carnatic music. It uses S R G P N, with no Ma or Dha. Phrases leap brightly, such as '.P .N S R G' and 'G P N S''. Some books give vadi Ga and samvadi Ni."
+   "notes": "Brought from Carnatic music. It uses S R G P N, with no Ma or Dha. Phrases leap brightly, such as '.P .N S R G' and 'G P N S''. Some books give vadi Ga and samvadi Ni.",
+   "notes_hi": "यह कर्नाटक संगीत से आया है। इसमें सा, रे, ग, प, नि लगते हैं, म और ध नहीं। वाक्यांश उजली छलाँगें लेते हैं, जैसे मंद्र प, मंद्र नि, सा, रे, ग और ग, प, नि, तार सा। कुछ पुस्तकें वादी ग और संवादी नि देती हैं।",
+   "mood_hi": "मंगलमय, उज्ज्वल, आनंदमय",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "shankara",
@@ -1799,7 +1853,10 @@
     "hamsadhwani",
     "bihag"
    ],
-   "notes": "Uttarang-oriented and forceful, with leaps such as 'G P N D S'' and 'S' N P'. Ma is omitted, and Re is very weak (only in some avaroha phrases). Traditions disagree on whether Re is used at all. Tanarang places it in the second prahar of the night (9 pm–12 am); many books give the late night (12–3 am)."
+   "notes": "Uttarang-oriented and forceful, with leaps such as 'G P N D S'' and 'S' N P'. Ma is omitted, and Re is very weak (only in some avaroha phrases). Traditions disagree on whether Re is used at all. Tanarang places it in the second prahar of the night (9 pm–12 am); many books give the late night (12–3 am).",
+   "notes_hi": "उत्तरांग की ओर झुका, ज़ोरदार राग, जिसमें ग, प, नि, ध, तार सा और तार सा, नि, प जैसी छलाँगें हैं। म वर्जित है, और रे बहुत कमज़ोर है, केवल कुछ अवरोही वाक्यांशों में। परंपराओं में मतभेद है कि रे लगता भी है या नहीं। तानरंग इसे रात के दूसरे प्रहर, यानी रात नौ से बारह बजे, में रखता है, बहुत सी पुस्तकें देर रात, यानी रात बारह से तीन बजे, बताती हैं।",
+   "mood_hi": "वीर, भव्य, शक्तिशाली",
+   "time_hi": "रात का तीसरा प्रहर, रात बारह से तीन बजे तक"
   },
   {
    "id": "bhinna-shadja",
@@ -1876,7 +1933,10 @@
    "similar": [
     "hindol"
    ],
-   "notes": "Pentatonic S G m D N, with no Re or Pa (sometimes called Kaushik Dhwani in Carnatic usage). Hindol has the same structure but uses tivra Ma."
+   "notes": "Pentatonic S G m D N, with no Re or Pa (sometimes called Kaushik Dhwani in Carnatic usage). Hindol has the same structure but uses tivra Ma.",
+   "notes_hi": "पाँच स्वर, सा, ग, म, ध, नि, रे और प नहीं। कर्नाटक परंपरा में इसे कभी कभी कौशिक ध्वनि कहा जाता है। हिंडोल का ढाँचा यही है, पर उसमें तीव्र म लगता है।",
+   "mood_hi": "शांत, ध्यानमग्न",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "khamaj",
@@ -1959,7 +2019,10 @@
     "tilang",
     "alhaiya-bilawal"
    ],
-   "notes": "Re is skipped in aroha. Shuddha N is used ascending and komal n descending. It is the basis of much thumri and light music, and 'm P D m G' is characteristic."
+   "notes": "Re is skipped in aroha. Shuddha N is used ascending and komal n descending. It is the basis of much thumri and light music, and 'm P D m G' is characteristic.",
+   "notes_hi": "आरोह में रे छोड़ा जाता है। आरोह में शुद्ध नि और अवरोह में कोमल नि लगता है। यह बहुत सी ठुमरी और हल्के संगीत का आधार है, और म, प, ध, म, ग इसकी विशेषता है।",
+   "mood_hi": "श्रृंगारिक, हल्का, चंचल",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "desh",
@@ -2047,7 +2110,10 @@
     "jaijaivanti",
     "khamaj"
    ],
-   "notes": "Ga and Dha are skipped in aroha. N is used ascending and n descending. Key phrases are 'R m P N S'' and 'P D m G R, G .N S'. Also spelled Des; it is associated with the monsoon. Tilak Kamod shares the notes but has the 'S R G S .N' and 'P N S' P' phrases."
+   "notes": "Ga and Dha are skipped in aroha. N is used ascending and n descending. Key phrases are 'R m P N S'' and 'P D m G R, G .N S'. Also spelled Des; it is associated with the monsoon. Tilak Kamod shares the notes but has the 'S R G S .N' and 'P N S' P' phrases.",
+   "notes_hi": "आरोह में ग और ध छोड़े जाते हैं। आरोह में शुद्ध नि और अवरोह में कोमल नि लगता है। मुख्य वाक्यांश हैं रे, म, प, नि, तार सा, और प, ध, म, ग, रे, ग, मंद्र नि, सा। इसे देश भी लिखा जाता है, और यह वर्षा ऋतु से जुड़ा है। तिलक कामोद में भी यही स्वर हैं, पर उसमें सा, रे, ग, सा, मंद्र नि और प, नि, तार सा, प वाक्यांश हैं।",
+   "mood_hi": "श्रृंगारिक, वर्षा ऋतु की तड़प",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "tilak-kamod",
@@ -2147,7 +2213,10 @@
    "similar": [
     "desh"
    ],
-   "notes": "A zigzag raaga with 'S R G S .N' and 'P N S' P' as signatures. Komal ni is used very sparingly, if at all. It is close to Desh but avoids Desh's 'R m P N S'' run and dwells on mandra Pa and Ni. Tanarang gives Sa/Pa as vadi/samvadi; most books give Re/Pa."
+   "notes": "A zigzag raaga with 'S R G S .N' and 'P N S' P' as signatures. Komal ni is used very sparingly, if at all. It is close to Desh but avoids Desh's 'R m P N S'' run and dwells on mandra Pa and Ni. Tanarang gives Sa/Pa as vadi/samvadi; most books give Re/Pa.",
+   "notes_hi": "एक वक्र राग, जिसकी पहचान सा, रे, ग, सा, मंद्र नि और प, नि, तार सा, प हैं। कोमल नि बहुत कम लगता है, या बिल्कुल नहीं। यह देस के करीब है, पर देस की रे, म, प, नि, तार सा वाली दौड़ से बचता है और मंद्र प और मंद्र नि पर ठहरता है। तानरंग वादी सा और संवादी प देता है, अधिकतर पुस्तकें वादी रे और संवादी प देती हैं।",
+   "mood_hi": "श्रृंगारिक, हल्का, मधुर",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "jhinjhoti",
@@ -2230,7 +2299,10 @@
    "similar": [
     "khamaj"
    ],
-   "notes": "Moves a lot in the mandra region ('.D S R m G', 'S R .n .D', '.P .D S') and uses only komal ni. Vadi/samvadi differ by source (some give Re/Pa or Ga/Ni)."
+   "notes": "Moves a lot in the mandra region ('.D S R m G', 'S R .n .D', '.P .D S') and uses only komal ni. Vadi/samvadi differ by source (some give Re/Pa or Ga/Ni).",
+   "notes_hi": "यह मंद्र सप्तक में बहुत घूमता है, जैसे मंद्र ध, सा, रे, म, ग में, सा, रे, मंद्र कोमल नि, मंद्र ध में, और मंद्र प, मंद्र ध, सा में। इसमें केवल कोमल नि लगता है। वादी और संवादी स्रोत के अनुसार बदलते हैं, कुछ वादी रे और संवादी प देते हैं, तो कुछ वादी ग और संवादी नि।",
+   "mood_hi": "हल्का, श्रृंगारिक, लोक रंग का",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "tilang",
@@ -2308,7 +2380,10 @@
     "khamaj",
     "jog"
    ],
-   "notes": "Pentatonic without Re and Dha. N is used ascending and n descending, and 'n P' and 'P m G' are key. Jog has the same frame but adds komal ga ('m g S')."
+   "notes": "Pentatonic without Re and Dha. N is used ascending and n descending, and 'n P' and 'P m G' are key. Jog has the same frame but adds komal ga ('m g S').",
+   "notes_hi": "पाँच स्वर, रे और ध नहीं। आरोह में शुद्ध नि और अवरोह में कोमल नि लगता है, और कोमल नि, प तथा प, म, ग मुख्य हैं। जोग का ढाँचा यही है, पर उसमें कोमल ग भी जुड़ता है, जैसे म, कोमल ग, सा।",
+   "mood_hi": "श्रृंगारिक, हल्का",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "kalavati",
@@ -2386,7 +2461,10 @@
    "similar": [
     "rageshree"
    ],
-   "notes": "Pentatonic S G P D n (no Re or Ma), with Dha and komal ni prominent in the uttarang. Sources disagree on vadi/samvadi (Pa/Sa, Ga/Ni or Dha/Ga are all seen)."
+   "notes": "Pentatonic S G P D n (no Re or Ma), with Dha and komal ni prominent in the uttarang. Sources disagree on vadi/samvadi (Pa/Sa, Ga/Ni or Dha/Ga are all seen).",
+   "notes_hi": "पाँच स्वर, सा, ग, प, ध, कोमल नि, रे और म नहीं। उत्तरांग में ध और कोमल नि प्रमुख हैं। वादी और संवादी पर स्रोतों में मतभेद है, कहीं प और सा, कहीं ग और नि, और कहीं ध और ग मिलते हैं।",
+   "mood_hi": "श्रृंगारिक, हल्का",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "rageshree",
@@ -2469,7 +2547,10 @@
     "bageshree",
     "kalavati"
    ],
-   "notes": "Pa is omitted. Re appears only in descent ('G R S'). It is often confused with Bageshree, which has komal ga; Rageshree has shuddha Ga."
+   "notes": "Pa is omitted. Re appears only in descent ('G R S'). It is often confused with Bageshree, which has komal ga; Rageshree has shuddha Ga.",
+   "notes_hi": "प वर्जित है। रे केवल अवरोह में आता है, जैसे ग, रे, सा। इसे अक्सर बागेश्री से मिला दिया जाता है, जिसमें कोमल ग है, जबकि रागेश्री में शुद्ध ग है।",
+   "mood_hi": "श्रृंगारिक, कोमल",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "jog",
@@ -2554,7 +2635,10 @@
     "tilang",
     "jogkauns"
    ],
-   "notes": "Uses both Ga: shuddha G in ascent and komal g in the closing 'G m g S'. Re and Dha are omitted. Some place it in Kafi thaat, and vadi/samvadi differ by source."
+   "notes": "Uses both Ga: shuddha G in ascent and komal g in the closing 'G m g S'. Re and Dha are omitted. Some place it in Kafi thaat, and vadi/samvadi differ by source.",
+   "notes_hi": "इसमें दोनों ग लगते हैं, आरोह में शुद्ध ग, और अंत के ग, म, कोमल ग, सा में कोमल ग। रे और ध वर्जित हैं। कुछ लोग इसे काफ़ी थाट में रखते हैं, और वादी संवादी स्रोत के अनुसार बदलते हैं।",
+   "mood_hi": "करुण, भक्तिमय, मिट्टी से जुड़ा",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "jaijaivanti",
@@ -2639,7 +2723,10 @@
     "desh",
     "bageshree"
    ],
-   "notes": "Uses both Ga and both Ni. Komal g appears only in 'R g R S', and komal n in '.D .n R' and in descent. The Desh-like 'R G m P' combined with the Kanada-like 'R g R S' identifies it. Tanarang places it in Kafi thaat; Bhatkhande and most books place it in Khamaj."
+   "notes": "Uses both Ga and both Ni. Komal g appears only in 'R g R S', and komal n in '.D .n R' and in descent. The Desh-like 'R G m P' combined with the Kanada-like 'R g R S' identifies it. Tanarang places it in Kafi thaat; Bhatkhande and most books place it in Khamaj.",
+   "notes_hi": "इसमें दोनों ग और दोनों नि लगते हैं। कोमल ग केवल रे, कोमल ग, रे, सा में आता है, और कोमल नि मंद्र ध, मंद्र कोमल नि, रे में तथा अवरोह में। देस जैसा रे, ग, म, प और कान्हड़ा जैसा रे, कोमल ग, रे, सा, दोनों मिलकर इसकी पहचान बनाते हैं। तानरंग इसे काफ़ी थाट में रखता है, भातखंडे और अधिकतर पुस्तकें खमाज थाट में।",
+   "mood_hi": "श्रृंगारिक, भव्य",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "kafi",
@@ -2725,7 +2812,10 @@
     "bhimpalasi",
     "bageshree"
    ],
-   "notes": "The parent raaga of Kafi thaat, used widely in hori and folk-based songs. Light renditions add shuddha Ga and Ni. Some books give samvadi Re instead of Sa, and others give vadi Ga and samvadi Ni."
+   "notes": "The parent raaga of Kafi thaat, used widely in hori and folk-based songs. Light renditions add shuddha Ga and Ni. Some books give samvadi Re instead of Sa, and others give vadi Ga and samvadi Ni.",
+   "notes_hi": "काफ़ी थाट का मूल राग, जो होरी और लोक आधारित गीतों में खूब गाया जाता है। हल्की प्रस्तुतियों में शुद्ध ग और शुद्ध नि भी जोड़े जाते हैं। कुछ पुस्तकें संवादी सा की जगह रे देती हैं, और कुछ वादी ग और संवादी नि देती हैं।",
+   "mood_hi": "श्रृंगारिक, लोक रंग, वसंत की होली",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "bhimpalasi",
@@ -2810,7 +2900,10 @@
     "kafi",
     "pilu"
    ],
-   "notes": "Re and Dha are skipped in aroha. The leap '.n S m' and the phrase 'g m P m g' are signatures, and Ma is the resting note. Patdeep has the same shape but shuddha Ni."
+   "notes": "Re and Dha are skipped in aroha. The leap '.n S m' and the phrase 'g m P m g' are signatures, and Ma is the resting note. Patdeep has the same shape but shuddha Ni.",
+   "notes_hi": "आरोह में रे और ध छोड़े जाते हैं। मंद्र कोमल नि, सा, म की छलाँग और कोमल ग, म, प, म, कोमल ग वाक्यांश इसकी पहचान हैं, और म पर ठहराव होता है। पटदीप का ढाँचा यही है, पर उसमें शुद्ध नि है।",
+   "mood_hi": "विरह भरा, कोमल, श्रृंगारिक",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "bageshree",
@@ -2901,7 +2994,10 @@
     "jaijaivanti",
     "kafi"
    ],
-   "notes": "Re and Pa are skipped in aroha, and Pa appears only lightly in 'D m P D m g'. 'm D n D' and 'm g R S' are key. Rageshree has shuddha Ga and no Pa. Some books (e.g. Tanarang) allow Re in the ascent (S R g m D n S'), making it Shadav-Sampurna."
+   "notes": "Re and Pa are skipped in aroha, and Pa appears only lightly in 'D m P D m g'. 'm D n D' and 'm g R S' are key. Rageshree has shuddha Ga and no Pa. Some books (e.g. Tanarang) allow Re in the ascent (S R g m D n S'), making it Shadav-Sampurna.",
+   "notes_hi": "आरोह में रे और प छोड़े जाते हैं, और प केवल ध, म, प, ध, म, कोमल ग में हल्के से आता है। म, ध, कोमल नि, ध और म, कोमल ग, रे, सा मुख्य हैं। रागेश्री में शुद्ध ग है और प नहीं। तानरंग जैसी कुछ पुस्तकें आरोह में रे की अनुमति देती हैं, यानी सा, रे, कोमल ग, म, ध, कोमल नि, तार सा, जिससे यह षाडव संपूर्ण बन जाता है।",
+   "mood_hi": "विरह, श्रृंगार, प्रियतम की प्रतीक्षा",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "brindavani-sarang",
@@ -2984,7 +3080,10 @@
     "megh",
     "shuddh-sarang"
    ],
-   "notes": "Pentatonic S R m P plus Ni, with no Ga or Dha. Shuddha N is used ascending and komal n descending, and 'R m R' and 'P m R' are characteristic. Madhmad Sarang uses only komal ni."
+   "notes": "Pentatonic S R m P plus Ni, with no Ga or Dha. Shuddha N is used ascending and komal n descending, and 'R m R' and 'P m R' are characteristic. Madhmad Sarang uses only komal ni.",
+   "notes_hi": "पाँच स्वर, सा, रे, म, प और नि, ग और ध नहीं। आरोह में शुद्ध नि और अवरोह में कोमल नि लगता है, और रे, म, रे तथा प, म, रे इसकी विशेषता हैं। मधमाद सारंग में केवल कोमल नि लगता है।",
+   "mood_hi": "उज्ज्वल, प्रसन्न, दोपहर का",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "madhmad-sarang",
@@ -3063,7 +3162,10 @@
     "megh",
     "shuddh-sarang"
    ],
-   "notes": "Like Brindavani Sarang but uses only komal ni. Megh has the same notes but slow, heavy movement with Re andolan and mandra emphasis."
+   "notes": "Like Brindavani Sarang but uses only komal ni. Megh has the same notes but slow, heavy movement with Re andolan and mandra emphasis.",
+   "notes_hi": "बृंदावनी सारंग जैसा, पर इसमें केवल कोमल नि लगता है। मेघ में भी यही स्वर हैं, पर उसकी चाल धीमी और भारी है, रे पर आंदोलन और मंद्र सप्तक पर ज़ोर के साथ।",
+   "mood_hi": "उज्ज्वल, दोपहर का",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "megh",
@@ -3148,7 +3250,10 @@
     "brindavani-sarang",
     "miyan-malhar"
    ],
-   "notes": "Same notes as Madhmad Sarang, but slow and weighty, with andolan on Re, meend 'm R' and 'R P', and much mandra work. Many singers touch komal ga as a grace on Re, which is not notated here. Vadi/samvadi are given as Sa/Pa (as on Wikipedia and in tanarang's text); tanarang's summary table lists Ma/Sa, and some books give Re/Pa."
+   "notes": "Same notes as Madhmad Sarang, but slow and weighty, with andolan on Re, meend 'm R' and 'R P', and much mandra work. Many singers touch komal ga as a grace on Re, which is not notated here. Vadi/samvadi are given as Sa/Pa (as on Wikipedia and in tanarang's text); tanarang's summary table lists Ma/Sa, and some books give Re/Pa.",
+   "notes_hi": "मधमाद सारंग जैसे ही स्वर, पर चाल धीमी और वज़नदार, रे पर आंदोलन, म, रे और रे, प की मींड, और मंद्र सप्तक में बहुत काम। बहुत से गायक रे पर कण स्वर की तरह कोमल ग छूते हैं, जो यहाँ लिखा नहीं गया है। यहाँ वादी सा और संवादी प दिए गए हैं, जैसे विकिपीडिया और तानरंग के पाठ में। तानरंग की सारांश तालिका में वादी म और संवादी सा है, और कुछ पुस्तकें वादी रे और संवादी प देती हैं।",
+   "mood_hi": "गंभीर, वर्षा ऋतु, भव्य",
+   "time_hi": "वर्षा ऋतु में किसी भी समय, परंपरा से रात में"
   },
   {
    "id": "miyan-malhar",
@@ -3239,7 +3344,10 @@
    "similar": [
     "megh"
    ],
-   "notes": "Uses both Ni together in 'n D N S'', and an andolit komal ga in 'g m R S' (Kanada ang). 'm R P' is the Malhar ang. Ma/Sa is the commonly cited vadi/samvadi; Tanarang and Wikipedia give Pa/Sa instead."
+   "notes": "Uses both Ni together in 'n D N S'', and an andolit komal ga in 'g m R S' (Kanada ang). 'm R P' is the Malhar ang. Ma/Sa is the commonly cited vadi/samvadi; Tanarang and Wikipedia give Pa/Sa instead.",
+   "notes_hi": "इसमें दोनों नि एक साथ लगते हैं, कोमल नि, ध, नि, तार सा में, और आंदोलित कोमल ग कोमल ग, म, रे, सा में, जो कान्हड़ा अंग है। म, रे, प मल्हार अंग है। आम तौर पर वादी म और संवादी सा बताए जाते हैं, तानरंग और विकिपीडिया इसके बदले वादी प और संवादी सा देते हैं।",
+   "mood_hi": "भव्य, वर्षा ऋतु, गंभीर",
+   "time_hi": "वर्षा ऋतु में किसी भी समय, अन्यथा रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "patdeep",
@@ -3324,7 +3432,10 @@
     "bhimpalasi",
     "madhuvanti"
    ],
-   "notes": "Bhimpalasi's shape with shuddha Ni instead of komal ni. Re and Dha are skipped in aroha. Madhuvanti has a similar contour but uses tivra Ma."
+   "notes": "Bhimpalasi's shape with shuddha Ni instead of komal ni. Re and Dha are skipped in aroha. Madhuvanti has a similar contour but uses tivra Ma.",
+   "notes_hi": "भीमपलासी का ढाँचा, पर कोमल नि की जगह शुद्ध नि। आरोह में रे और ध छोड़े जाते हैं। मधुवंती की रूपरेखा मिलती जुलती है, पर उसमें तीव्र म लगता है।",
+   "mood_hi": "कोमल, तड़प भरा",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "shivranjani",
@@ -3408,7 +3519,10 @@
    "similar": [
     "bhupali"
    ],
-   "notes": "Bhupali with komal ga, which changes the mood to pathos. It is very common in film and light music. Tanarang-based sources give vadi Pa and samvadi Sa; some books give Ga/Dha instead."
+   "notes": "Bhupali with komal ga, which changes the mood to pathos. It is very common in film and light music. Tanarang-based sources give vadi Pa and samvadi Sa; some books give Ga/Dha instead.",
+   "notes_hi": "कोमल ग वाली भूपाली, जिससे भाव करुण हो जाता है। यह फ़िल्मी और हल्के संगीत में बहुत आम है। तानरंग पर आधारित स्रोत वादी प और संवादी सा देते हैं, कुछ पुस्तकें इसके बदले वादी ग और संवादी ध देती हैं।",
+   "mood_hi": "करुण, विरह भरा",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "abhogi",
@@ -3489,7 +3603,10 @@
    "similar": [
     "bageshree"
    ],
-   "notes": "Pentatonic S R g m D, with no Pa or Ni. Also called Abhogi Kanada; it has a Kanada touch in 'g m R S'. Bageshree has Ni and differs in mood."
+   "notes": "Pentatonic S R g m D, with no Pa or Ni. Also called Abhogi Kanada; it has a Kanada touch in 'g m R S'. Bageshree has Ni and differs in mood.",
+   "notes_hi": "पाँच स्वर, सा, रे, कोमल ग, म, ध, प और नि नहीं। इसे आभोगी कान्हड़ा भी कहते हैं, और कोमल ग, म, रे, सा में इसका कान्हड़ा अंग झलकता है। बागेश्री में नि है, और उसका भाव अलग है।",
+   "mood_hi": "भक्तिमय, शांत",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "pilu",
@@ -3572,7 +3689,10 @@
     "kafi",
     "bhimpalasi"
    ],
-   "notes": "A light (kshudra) raaga that freely mixes swaras. Both Ga, both Ni and sometimes both Dha are used, often with mandra-centred phrases such as '.N S g R S .N'. It is mainly used for thumri and light classical music. Tanarang writes the aroha with shuddha Ga (S G m P N S'), while Wikipedia and others use komal ga as here."
+   "notes": "A light (kshudra) raaga that freely mixes swaras. Both Ga, both Ni and sometimes both Dha are used, often with mandra-centred phrases such as '.N S g R S .N'. It is mainly used for thumri and light classical music. Tanarang writes the aroha with shuddha Ga (S G m P N S'), while Wikipedia and others use komal ga as here.",
+   "notes_hi": "एक हल्का, यानी क्षुद्र, राग, जिसमें स्वर खुलकर मिलाए जाते हैं। दोनों ग, दोनों नि, और कभी कभी दोनों ध लगते हैं, अक्सर मंद्र सप्तक पर केंद्रित वाक्यांशों के साथ, जैसे मंद्र नि, सा, कोमल ग, रे, सा, मंद्र नि। यह मुख्य रूप से ठुमरी और उपशास्त्रीय संगीत में गाया जाता है। तानरंग आरोह शुद्ध ग के साथ लिखता है, सा, ग, म, प, नि, तार सा, जबकि विकिपीडिया और दूसरे स्रोत, यहाँ की तरह, कोमल ग लेते हैं।",
+   "mood_hi": "श्रृंगारिक, हल्का, उदास सा",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "dhani",
@@ -3650,7 +3770,10 @@
     "bhimpalasi",
     "malkauns"
    ],
-   "notes": "Pentatonic S g m P n, with no Re or Dha (like Bhimpalasi without Re and Dha). Light and lively. Some place it in Kafi thaat and others in Bhairavi or Asavari."
+   "notes": "Pentatonic S g m P n, with no Re or Dha (like Bhimpalasi without Re and Dha). Light and lively. Some place it in Kafi thaat and others in Bhairavi or Asavari.",
+   "notes_hi": "पाँच स्वर, सा, कोमल ग, म, प, कोमल नि, रे और ध नहीं, यानी रे और ध के बिना भीमपलासी जैसा। हल्का और चंचल। कुछ लोग इसे काफ़ी थाट में रखते हैं, और कुछ भैरवी या आसावरी में।",
+   "mood_hi": "हल्का, प्रसन्न",
+   "time_hi": "दिन का तीसरा प्रहर, दोपहर बारह से तीन बजे तक"
   },
   {
    "id": "asavari",
@@ -3733,7 +3856,10 @@
     "jaunpuri",
     "darbari-kanada"
    ],
-   "notes": "Ga and Ni are skipped in aroha. This is the Bhatkhande form with shuddha Re; another form (Komal Rishabh Asavari) uses komal re. Jaunpuri is similar but uses komal ni in aroha."
+   "notes": "Ga and Ni are skipped in aroha. This is the Bhatkhande form with shuddha Re; another form (Komal Rishabh Asavari) uses komal re. Jaunpuri is similar but uses komal ni in aroha.",
+   "notes_hi": "आरोह में ग और नि छोड़े जाते हैं। यह भातखंडे वाला रूप है, जिसमें शुद्ध रे है। एक दूसरा रूप, कोमल ऋषभ आसावरी, कोमल रे लेता है। जौनपुरी इससे मिलता जुलता है, पर उसके आरोह में कोमल नि लगता है।",
+   "mood_hi": "करुण, वैराग्य, गंभीर",
+   "time_hi": "दिन का दूसरा प्रहर, सुबह नौ से दोपहर बारह बजे तक"
   },
   {
    "id": "jaunpuri",
@@ -3819,7 +3945,10 @@
     "darbari-kanada",
     "kirwani"
    ],
-   "notes": "Like Asavari, but komal ni is used in aroha ('d n S''). Ga is skipped in aroha, and 'm P n d P' is characteristic."
+   "notes": "Like Asavari, but komal ni is used in aroha ('d n S''). Ga is skipped in aroha, and 'm P n d P' is characteristic.",
+   "notes_hi": "आसावरी जैसा, पर आरोह में कोमल नि लगता है, जैसे कोमल ध, कोमल नि, तार सा। आरोह में ग छोड़ा जाता है, और म, प, कोमल नि, कोमल ध, प इसकी विशेषता है।",
+   "mood_hi": "गंभीर, भक्तिमय, विरह भरा",
+   "time_hi": "दिन का दूसरा प्रहर, सुबह नौ से दोपहर बारह बजे तक"
   },
   {
    "id": "darbari-kanada",
@@ -3912,7 +4041,10 @@
     "jaunpuri",
     "asavari"
    ],
-   "notes": "Komal ga and komal dha are sung with a slow, wide andolan (oscillation), which cannot be shown in tokens but is essential. It dwells in the mandra saptak ('.d .n .P'), uses 'g m R S' (Kanada ang), and avoids a straight ga in descent. Adana uses the same notes but is brisk and uttarang-pradhan."
+   "notes": "Komal ga and komal dha are sung with a slow, wide andolan (oscillation), which cannot be shown in tokens but is essential. It dwells in the mandra saptak ('.d .n .P'), uses 'g m R S' (Kanada ang), and avoids a straight ga in descent. Adana uses the same notes but is brisk and uttarang-pradhan.",
+   "notes_hi": "कोमल ग और कोमल ध को धीमे, चौड़े आंदोलन के साथ गाया जाता है। यह लिखे हुए स्वरों में दिखाया नहीं जा सकता, पर बहुत ज़रूरी है। यह मंद्र सप्तक में ठहरता है, जैसे मंद्र कोमल ध, मंद्र कोमल नि, मंद्र प, कान्हड़ा अंग का कोमल ग, म, रे, सा लेता है, और अवरोह में सीधे कोमल ग से बचता है। अडाना में यही स्वर हैं, पर वह तेज़ और उत्तरांग प्रधान है।",
+   "mood_hi": "गंभीर, भव्य, गहरा",
+   "time_hi": "रात का तीसरा प्रहर, रात बारह से तीन बजे तक"
   },
   {
    "id": "adana",
@@ -4000,7 +4132,10 @@
    "similar": [
     "darbari-kanada"
    ],
-   "notes": "Uttarang-pradhan and brisk. It centres on taar Sa without Darbari's slow andolan, and Ga is weak and used only in 'g m R S'. It is a Kanada-family raaga. Tanarang places it in the second prahar of night (9 pm–12 am) rather than 12–3 am."
+   "notes": "Uttarang-pradhan and brisk. It centres on taar Sa without Darbari's slow andolan, and Ga is weak and used only in 'g m R S'. It is a Kanada-family raaga. Tanarang places it in the second prahar of night (9 pm–12 am) rather than 12–3 am.",
+   "notes_hi": "उत्तरांग प्रधान और तेज़। इसका केंद्र तार सा है, दरबारी जैसा धीमा आंदोलन इसमें नहीं है, और कोमल ग कमज़ोर है, केवल कोमल ग, म, रे, सा में लगता है। यह कान्हड़ा परिवार का राग है। तानरंग इसे रात बारह से तीन बजे के बजाय रात के दूसरे प्रहर, यानी रात नौ से बारह बजे, में रखता है।",
+   "mood_hi": "वीर, ओजस्वी",
+   "time_hi": "रात का तीसरा प्रहर, रात बारह से तीन बजे तक"
   },
   {
    "id": "kirwani",
@@ -4084,7 +4219,10 @@
     "charukeshi",
     "jaunpuri"
    ],
-   "notes": "A Carnatic import (the harmonic-minor scale) that does not fit any of the ten thaats exactly. It is placed under Asavari here because it differs only by shuddha Ni; some place it under Kafi or treat it as a thaat of its own. Vadi/samvadi vary by source."
+   "notes": "A Carnatic import (the harmonic-minor scale) that does not fit any of the ten thaats exactly. It is placed under Asavari here because it differs only by shuddha Ni; some place it under Kafi or treat it as a thaat of its own. Vadi/samvadi vary by source.",
+   "notes_hi": "कर्नाटक संगीत से आया राग, जिसका स्वर क्रम पश्चिमी हार्मोनिक माइनर स्केल जैसा है, और जो दस थाटों में से किसी में ठीक से नहीं बैठता। यहाँ इसे आसावरी थाट में रखा गया है, क्योंकि यह उससे केवल शुद्ध नि में अलग है। कुछ लोग इसे काफ़ी में रखते हैं, या इसे अपना अलग थाट मानते हैं। वादी संवादी स्रोत के अनुसार बदलते हैं।",
+   "mood_hi": "करुण, विरह भरा",
+   "time_hi": "रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "charukeshi",
@@ -4165,7 +4303,10 @@
    "similar": [
     "kirwani"
    ],
-   "notes": "A Carnatic import with shuddha Re, Ga and Ma and komal dha and ni, which fits none of the ten thaats. It is grouped under Asavari here because it differs only by shuddha Ga; other books place it elsewhere. Tanarang gives vadi Ma and a late-morning time; some musicians treat Pa as vadi and sing it in the evening."
+   "notes": "A Carnatic import with shuddha Re, Ga and Ma and komal dha and ni, which fits none of the ten thaats. It is grouped under Asavari here because it differs only by shuddha Ga; other books place it elsewhere. Tanarang gives vadi Ma and a late-morning time; some musicians treat Pa as vadi and sing it in the evening.",
+   "notes_hi": "कर्नाटक संगीत से आया राग, जिसमें शुद्ध रे, शुद्ध ग और शुद्ध म, और कोमल ध और कोमल नि हैं। यह दस थाटों में से किसी में नहीं बैठता। यहाँ इसे आसावरी के साथ रखा गया है, क्योंकि यह उससे केवल शुद्ध ग में अलग है, दूसरी पुस्तकें इसे कहीं और रखती हैं। तानरंग वादी म और देर सुबह का समय देता है, कुछ संगीतकार प को वादी मानते हैं और इसे शाम को गाते हैं।",
+   "mood_hi": "करुण, कोमल",
+   "time_hi": "दिन का दूसरा प्रहर, सुबह नौ से दोपहर बारह बजे तक"
   },
   {
    "id": "bhairav",
@@ -4249,7 +4390,10 @@
     "kalingda",
     "ahir-bhairav"
    ],
-   "notes": "Komal re and komal dha are sung with a slow andolan, the key to Bhairav's gravity. Kalingda has the same notes but no andolan and a lighter mood."
+   "notes": "Komal re and komal dha are sung with a slow andolan, the key to Bhairav's gravity. Kalingda has the same notes but no andolan and a lighter mood.",
+   "notes_hi": "कोमल रे और कोमल ध धीमे आंदोलन के साथ गाए जाते हैं, यही भैरव की गंभीरता की कुंजी है। कालिंगड़ा में यही स्वर हैं, पर आंदोलन नहीं है, और भाव हल्का है।",
+   "mood_hi": "गंभीर, भक्तिमय, श्रद्धा भरा",
+   "time_hi": "भोर का संधिप्रकाश, लगभग सुबह पाँच से सात बजे तक"
   },
   {
    "id": "ahir-bhairav",
@@ -4330,7 +4474,10 @@
    "similar": [
     "bhairav"
    ],
-   "notes": "The purvang is Bhairav (S r G m) and the uttarang is Kafi (P D n). It fits no thaat exactly; it is listed under Bhairav thaat by convention. The mandra phrase '.D .n r S' is a signature."
+   "notes": "The purvang is Bhairav (S r G m) and the uttarang is Kafi (P D n). It fits no thaat exactly; it is listed under Bhairav thaat by convention. The mandra phrase '.D .n r S' is a signature.",
+   "notes_hi": "इसका पूर्वांग भैरव का है, सा, कोमल रे, ग, म, और उत्तरांग काफ़ी का, प, ध, कोमल नि। यह किसी थाट में ठीक नहीं बैठता, परंपरा से इसे भैरव थाट में रखा जाता है। मंद्र वाक्यांश मंद्र ध, मंद्र कोमल नि, कोमल रे, सा इसकी पहचान है।",
+   "mood_hi": "भक्तिमय, कोमल, शांतिपूर्ण",
+   "time_hi": "दिन का पहला प्रहर, भोर या सुबह सवेरे, छह से नौ बजे तक"
   },
   {
    "id": "kalingda",
@@ -4416,7 +4563,10 @@
    "similar": [
     "bhairav"
    ],
-   "notes": "Same notes as Bhairav but sung lightly, without andolan on re and dha, and with an uttarang emphasis. Vadi/samvadi vary (Pa/Sa or Dha/Ga)."
+   "notes": "Same notes as Bhairav but sung lightly, without andolan on re and dha, and with an uttarang emphasis. Vadi/samvadi vary (Pa/Sa or Dha/Ga).",
+   "notes_hi": "भैरव जैसे ही स्वर, पर हल्के ढंग से गाया जाता है, कोमल रे और कोमल ध पर आंदोलन के बिना, और उत्तरांग पर ज़ोर के साथ। वादी संवादी बदलते हैं, कहीं प और सा, कहीं ध और ग।",
+   "mood_hi": "हल्का, भक्तिमय",
+   "time_hi": "रात का चौथा प्रहर, भोर से पहले, तड़के तीन से छह बजे तक"
   },
   {
    "id": "gunkali",
@@ -4495,7 +4645,10 @@
    "similar": [
     "bairagi"
    ],
-   "notes": "Pentatonic S r m P d, which is Bhairav without Ga and Ni. Some books name Ma or Pa as vadi."
+   "notes": "Pentatonic S r m P d, which is Bhairav without Ga and Ni. Some books name Ma or Pa as vadi.",
+   "notes_hi": "पाँच स्वर, सा, कोमल रे, म, प, कोमल ध, यानी ग और नि के बिना भैरव। कुछ पुस्तकें म या प को वादी बताती हैं।",
+   "mood_hi": "भक्तिमय, शांत",
+   "time_hi": "दिन का पहला प्रहर, भोर या सुबह सवेरे, छह से नौ बजे तक"
   },
   {
    "id": "bairagi",
@@ -4570,7 +4723,10 @@
    "similar": [
     "gunkali"
    ],
-   "notes": "Pentatonic S r m P n (no Ga or Dha), also called Bairagi Bhairav. It is a modern raaga attributed to Pt. Ravi Shankar. Komal re is not oscillated as in Bhairav. Vadi/samvadi vary by source."
+   "notes": "Pentatonic S r m P n (no Ga or Dha), also called Bairagi Bhairav. It is a modern raaga attributed to Pt. Ravi Shankar. Komal re is not oscillated as in Bhairav. Vadi/samvadi vary by source.",
+   "notes_hi": "पाँच स्वर, सा, कोमल रे, म, प, कोमल नि, ग और ध नहीं। इसे बैरागी भैरव भी कहते हैं। यह एक आधुनिक राग है, जिसका श्रेय पंडित रवि शंकर को दिया जाता है। इसमें कोमल रे पर भैरव की तरह आंदोलन नहीं होता। वादी संवादी स्रोत के अनुसार बदलते हैं।",
+   "mood_hi": "निर्लिप्त, भक्तिमय",
+   "time_hi": "दिन का पहला प्रहर, भोर या सुबह सवेरे, छह से नौ बजे तक"
   },
   {
    "id": "bhairavi",
@@ -4652,7 +4808,10 @@
    "similar": [
     "bilaskhani-todi"
    ],
-   "notes": "All four komal swaras. In lighter renditions all twelve swaras may appear, while strict raag Bhairavi keeps the thaat notes. It is traditionally the concert-closing raaga."
+   "notes": "All four komal swaras. In lighter renditions all twelve swaras may appear, while strict raag Bhairavi keeps the thaat notes. It is traditionally the concert-closing raaga.",
+   "notes_hi": "चारों कोमल स्वर लगते हैं। हल्की प्रस्तुतियों में सभी बारह स्वर आ सकते हैं, जबकि नियम से गाई जाने वाली राग भैरवी थाट के स्वरों पर ही रहती है। परंपरा से यह महफ़िल का समापन करने वाला राग है।",
+   "mood_hi": "भक्तिमय, कोमल, करुणामय",
+   "time_hi": "सुबह, और परंपरा से किसी भी समय महफ़िल के अंत में गाया जाता है"
   },
   {
    "id": "malkauns",
@@ -4737,7 +4896,10 @@
     "jogkauns",
     "dhani"
    ],
-   "notes": "Pentatonic S g m d n, with no Re or Pa. Slow meends between the notes and Ma as the centre give it depth. Chandrakauns replaces komal ni with shuddha Ni."
+   "notes": "Pentatonic S g m d n, with no Re or Pa. Slow meends between the notes and Ma as the centre give it depth. Chandrakauns replaces komal ni with shuddha Ni.",
+   "notes_hi": "पाँच स्वर, सा, कोमल ग, म, कोमल ध, कोमल नि, रे और प नहीं। स्वरों के बीच धीमी मींड, और केंद्र में म, इसे गहराई देते हैं। चंद्रकौंस में कोमल नि की जगह शुद्ध नि है।",
+   "mood_hi": "गंभीर, ध्यानमग्न, अंतर्मुखी",
+   "time_hi": "रात का तीसरा प्रहर, रात बारह से तीन बजे तक"
   },
   {
    "id": "chandrakauns",
@@ -4816,7 +4978,10 @@
     "malkauns",
     "jogkauns"
    ],
-   "notes": "Malkauns with shuddha Ni. It fits no standard thaat; it is grouped here with Malkauns (Bhairavi), though some books place it in Kafi or call it 'thaat-less'. The leading-note pull 'd N S'' is characteristic. Tanarang gives the second prahar of night (9 pm–12 am) instead of 12–3 am."
+   "notes": "Malkauns with shuddha Ni. It fits no standard thaat; it is grouped here with Malkauns (Bhairavi), though some books place it in Kafi or call it 'thaat-less'. The leading-note pull 'd N S'' is characteristic. Tanarang gives the second prahar of night (9 pm–12 am) instead of 12–3 am.",
+   "notes_hi": "शुद्ध नि वाला मालकौंस। यह किसी मानक थाट में नहीं बैठता। यहाँ इसे मालकौंस के साथ भैरवी थाट में रखा गया है, हालाँकि कुछ पुस्तकें इसे काफ़ी में रखती हैं या थाट रहित कहती हैं। कोमल ध, नि, तार सा में नि का सा की ओर खिंचाव इसकी विशेषता है। तानरंग इसे रात बारह से तीन बजे के बजाय रात के दूसरे प्रहर, यानी रात नौ से बारह बजे, का बताता है।",
+   "mood_hi": "रहस्यमय, गंभीर",
+   "time_hi": "रात का तीसरा प्रहर, रात बारह से तीन बजे तक"
   },
   {
    "id": "jogkauns",
@@ -4907,7 +5072,10 @@
     "jog",
     "chandrakauns"
    ],
-   "notes": "A modern raaga by Pt. Jagannathbuwa Purohit 'Gunidas'. The aroha is Chandrakauns-like with shuddha Ni (S G m d N S'), while the descent adds Pa and Jog's 'G m g S' with both Ga. Komal ni is only an occasional touch in descent (e.g. 'P d n d P m') and is left out of the practice phrases here. Treatment varies between musicians."
+   "notes": "A modern raaga by Pt. Jagannathbuwa Purohit 'Gunidas'. The aroha is Chandrakauns-like with shuddha Ni (S G m d N S'), while the descent adds Pa and Jog's 'G m g S' with both Ga. Komal ni is only an occasional touch in descent (e.g. 'P d n d P m') and is left out of the practice phrases here. Treatment varies between musicians.",
+   "notes_hi": "पंडित जगन्नाथबुवा पुरोहित गुणीदास का रचा एक आधुनिक राग। आरोह चंद्रकौंस जैसा है, शुद्ध नि के साथ, सा, ग, म, कोमल ध, नि, तार सा, जबकि अवरोह में प जुड़ता है और जोग का ग, म, कोमल ग, सा आता है, जिसमें दोनों ग हैं। कोमल नि अवरोह में केवल कभी कभार हल्का सा आता है, जैसे प, कोमल ध, कोमल नि, कोमल ध, प, म, और यहाँ अभ्यास के वाक्यांशों में उसे नहीं रखा गया है। संगीतकारों के बीच इसका बर्ताव अलग अलग होता है।",
+   "mood_hi": "करुण, ध्यानमग्न",
+   "time_hi": "रात का तीसरा प्रहर, रात बारह से तीन बजे तक"
   },
   {
    "id": "bilaskhani-todi",
@@ -4994,7 +5162,10 @@
     "bhairavi",
     "bhupal-todi"
    ],
-   "notes": "In Bhairavi thaat (shuddha Ma) despite its name. Ma and Ni are avoided in aroha, giving a Todi-like ascent (S r g P d), while the descent is vakra and Bhairavi-like. Attributed to Bilas Khan, son of Tansen."
+   "notes": "In Bhairavi thaat (shuddha Ma) despite its name. Ma and Ni are avoided in aroha, giving a Todi-like ascent (S r g P d), while the descent is vakra and Bhairavi-like. Attributed to Bilas Khan, son of Tansen.",
+   "notes_hi": "नाम के बावजूद यह भैरवी थाट में है, यानी शुद्ध म के साथ। आरोह में म और नि से बचा जाता है, जिससे तोड़ी जैसा आरोह बनता है, सा, कोमल रे, कोमल ग, प, कोमल ध, जबकि अवरोह वक्र और भैरवी जैसा है। इसका श्रेय तानसेन के पुत्र बिलास ख़ाँ को दिया जाता है।",
+   "mood_hi": "करुण, गहरा शोक",
+   "time_hi": "दिन का दूसरा प्रहर, सुबह नौ से दोपहर बारह बजे तक"
   },
   {
    "id": "bhupal-todi",
@@ -5078,7 +5249,10 @@
     "bhupali",
     "bilaskhani-todi"
    ],
-   "notes": "Bhupali's shape with komal re, ga and dha (also called Bhupal or Bhupali Todi). Some give vadi Ga and samvadi Dha."
+   "notes": "Bhupali's shape with komal re, ga and dha (also called Bhupal or Bhupali Todi). Some give vadi Ga and samvadi Dha.",
+   "notes_hi": "भूपाली का ढाँचा, कोमल रे, कोमल ग और कोमल ध के साथ। इसे भूपाल या भूपाली तोड़ी भी कहते हैं। कुछ लोग वादी ग और संवादी ध बताते हैं।",
+   "mood_hi": "भक्तिमय, कोमल",
+   "time_hi": "दिन का पहला प्रहर, भोर या सुबह सवेरे, छह से नौ बजे तक"
   },
   {
    "id": "todi",
@@ -5165,7 +5339,10 @@
     "gurjari-todi",
     "bilaskhani-todi"
    ],
-   "notes": "Also called Miyan ki Todi. Pa is very weak and mostly skipped in aroha, used only in descent; tanarang still counts the jati as Sampurna-Sampurna because Pa is weak (alp) rather than forbidden. Komal re and ga are sung very low (ati-komal), and dha is prominent. Multani has the same notes but stresses Pa and avoids re and dha in aroha."
+   "notes": "Also called Miyan ki Todi. Pa is very weak and mostly skipped in aroha, used only in descent; tanarang still counts the jati as Sampurna-Sampurna because Pa is weak (alp) rather than forbidden. Komal re and ga are sung very low (ati-komal), and dha is prominent. Multani has the same notes but stresses Pa and avoids re and dha in aroha.",
+   "notes_hi": "इसे मियाँ की तोड़ी भी कहते हैं। प बहुत कमज़ोर है, आरोह में अधिकतर छोड़ा जाता है और केवल अवरोह में लगता है। फिर भी तानरंग इसकी जाति संपूर्ण संपूर्ण मानता है, क्योंकि प वर्जित नहीं, केवल अल्प है। कोमल रे और कोमल ग बहुत नीचे, यानी अति कोमल, गाए जाते हैं, और कोमल ध प्रमुख है। मुलतानी में यही स्वर हैं, पर उसमें प पर ज़ोर है, और आरोह में कोमल रे और कोमल ध से बचा जाता है।",
+   "mood_hi": "करुण, गहरी भक्ति",
+   "time_hi": "दिन का दूसरा प्रहर, सुबह नौ से दोपहर बारह बजे तक"
   },
   {
    "id": "multani",
@@ -5246,7 +5423,10 @@
     "todi",
     "madhuvanti"
    ],
-   "notes": "Same notes as Todi, but re and dha are skipped in aroha and Pa is strong. Komal re is weak and used only in descent. It is an afternoon raaga, while Todi is sung in the morning."
+   "notes": "Same notes as Todi, but re and dha are skipped in aroha and Pa is strong. Komal re is weak and used only in descent. It is an afternoon raaga, while Todi is sung in the morning.",
+   "notes_hi": "तोड़ी जैसे ही स्वर, पर आरोह में कोमल रे और कोमल ध छोड़े जाते हैं, और प प्रबल है। कोमल रे कमज़ोर है और केवल अवरोह में लगता है। यह दोपहर बाद का राग है, जबकि तोड़ी सुबह गाई जाती है।",
+   "mood_hi": "गहन, तड़प भरा",
+   "time_hi": "दिन का चौथा प्रहर, दोपहर तीन से शाम छह बजे तक"
   },
   {
    "id": "gurjari-todi",
@@ -5328,7 +5508,10 @@
    "similar": [
     "todi"
    ],
-   "notes": "Todi without Pa. Phrases such as 'd M g r' recur, and komal re is strong and sustained. Some books give Ga instead of Re as samvadi."
+   "notes": "Todi without Pa. Phrases such as 'd M g r' recur, and komal re is strong and sustained. Some books give Ga instead of Re as samvadi.",
+   "notes_hi": "बिना प की तोड़ी। कोमल ध, तीव्र म, कोमल ग, कोमल रे जैसे वाक्यांश बार बार आते हैं, और कोमल रे प्रबल है और देर तक ठहराया जाता है। कुछ पुस्तकें संवादी रे की जगह ग देती हैं।",
+   "mood_hi": "करुण, भक्तिमय",
+   "time_hi": "दिन का दूसरा प्रहर, सुबह नौ से दोपहर बारह बजे तक"
   },
   {
    "id": "madhuvanti",
@@ -5409,7 +5592,10 @@
     "multani",
     "patdeep"
    ],
-   "notes": "Komal ga and tivra Ma with shuddha Re and Dha. It fits no thaat exactly and is listed under Todi by convention. Re and Dha are skipped in aroha. Multani has komal re and dha; Patdeep has shuddha Ma."
+   "notes": "Komal ga and tivra Ma with shuddha Re and Dha. It fits no thaat exactly and is listed under Todi by convention. Re and Dha are skipped in aroha. Multani has komal re and dha; Patdeep has shuddha Ma.",
+   "notes_hi": "कोमल ग और तीव्र म, शुद्ध रे और शुद्ध ध के साथ। यह किसी थाट में ठीक नहीं बैठता, और परंपरा से तोड़ी थाट में रखा जाता है। आरोह में रे और ध छोड़े जाते हैं। मुलतानी में कोमल रे और कोमल ध हैं, और पटदीप में शुद्ध म है।",
+   "mood_hi": "मधुर, श्रृंगारिक",
+   "time_hi": "दिन का चौथा प्रहर, दोपहर तीन से शाम छह बजे तक"
   },
   {
    "id": "purvi",
@@ -5503,7 +5689,10 @@
     "basant",
     "shree"
    ],
-   "notes": "Shuddha Ma is used in addition to tivra Ma, only in 'M G m G' in descent. Puriya Dhanashree has the same thaat but no shuddha Ma and centres on Pa."
+   "notes": "Shuddha Ma is used in addition to tivra Ma, only in 'M G m G' in descent. Puriya Dhanashree has the same thaat but no shuddha Ma and centres on Pa.",
+   "notes_hi": "तीव्र म के अलावा शुद्ध म भी लगता है, पर केवल अवरोह में, तीव्र म, ग, शुद्ध म, ग में। पूरिया धनाश्री का थाट यही है, पर उसमें शुद्ध म नहीं है और उसका केंद्र प है।",
+   "mood_hi": "चिंतनशील, गंभीर",
+   "time_hi": "सूर्यास्त का संधिप्रकाश, लगभग शाम पाँच से सात बजे तक"
   },
   {
    "id": "puriya-dhanashree",
@@ -5595,7 +5784,10 @@
     "purvi",
     "shree"
    ],
-   "notes": "Pa is the centre, and 'M r G' and 'd P' are key phrases. It uses only tivra Ma, unlike Purvi, which adds shuddha Ma. Sa is avoided in aroha after .N ('.N r G'). Tanarang gives the samvadi as Sa instead of komal re."
+   "notes": "Pa is the centre, and 'M r G' and 'd P' are key phrases. It uses only tivra Ma, unlike Purvi, which adds shuddha Ma. Sa is avoided in aroha after .N ('.N r G'). Tanarang gives the samvadi as Sa instead of komal re.",
+   "notes_hi": "प केंद्र है, और तीव्र म, कोमल रे, ग तथा कोमल ध, प मुख्य वाक्यांश हैं। इसमें केवल तीव्र म लगता है, जबकि पूर्वी में शुद्ध म भी जुड़ता है। आरोह में मंद्र नि के बाद सा से बचा जाता है, जैसे मंद्र नि, कोमल रे, ग। तानरंग कोमल रे के बदले सा को संवादी बताता है।",
+   "mood_hi": "भक्तिमय, विरह भरा",
+   "time_hi": "सूर्यास्त का संधिप्रकाश, लगभग शाम पाँच से सात बजे तक"
   },
   {
    "id": "shree",
@@ -5682,7 +5874,10 @@
     "puriya-dhanashree",
     "purvi"
    ],
-   "notes": "The 'r P' leap with meend is its soul, and komal re is held long. Ga and Dha are skipped in aroha. One of the oldest and gravest raagas."
+   "notes": "The 'r P' leap with meend is its soul, and komal re is held long. Ga and Dha are skipped in aroha. One of the oldest and gravest raagas.",
+   "notes_hi": "कोमल रे से प तक मींड के साथ छलाँग इसकी आत्मा है, और कोमल रे को देर तक ठहराया जाता है। आरोह में ग और ध छोड़े जाते हैं। यह सबसे पुराने और सबसे गंभीर रागों में से एक है।",
+   "mood_hi": "गंभीर, भक्तिमय, भव्य",
+   "time_hi": "सूर्यास्त का संधिप्रकाश, लगभग शाम पाँच से सात बजे तक"
   },
   {
    "id": "basant",
@@ -5769,7 +5964,10 @@
    "similar": [
     "purvi"
    ],
-   "notes": "Upper-octave focused, with 'M d r' S'' as the hallmark phrase. Re and Pa are skipped in aroha (S G M d N S'). Shuddha Ma is used occasionally, as in 'm G r S'. Some books place it in the last prahar of night, and its treatment of both Ma is close to Paraj and varies by gharana."
+   "notes": "Upper-octave focused, with 'M d r' S'' as the hallmark phrase. Re and Pa are skipped in aroha (S G M d N S'). Shuddha Ma is used occasionally, as in 'm G r S'. Some books place it in the last prahar of night, and its treatment of both Ma is close to Paraj and varies by gharana.",
+   "notes_hi": "तार सप्तक पर केंद्रित, और तीव्र म, कोमल ध, तार कोमल रे, तार सा इसका पहचान वाला वाक्यांश है। आरोह में रे और प छोड़े जाते हैं, सा, ग, तीव्र म, कोमल ध, नि, तार सा। शुद्ध म कभी कभी लगता है, जैसे शुद्ध म, ग, कोमल रे, सा में। कुछ पुस्तकें इसे रात के अंतिम प्रहर में रखती हैं, और दोनों म का इसका बर्ताव परज के करीब है और घराने के अनुसार बदलता है।",
+   "mood_hi": "आनंदमय, वसंती",
+   "time_hi": "वसंत ऋतु में किसी भी समय, अन्यथा रात का दूसरा प्रहर, रात नौ से बारह बजे तक"
   },
   {
    "id": "marwa",
@@ -5861,7 +6059,10 @@
     "puriya-kalyan",
     "lalit"
    ],
-   "notes": "No Pa. Komal re and Dha are dominant and Sa is understated, creating restlessness. Puriya has the same notes but stresses Ga and Ni; Sohni stresses the uttarang."
+   "notes": "No Pa. Komal re and Dha are dominant and Sa is understated, creating restlessness. Puriya has the same notes but stresses Ga and Ni; Sohni stresses the uttarang.",
+   "notes_hi": "प नहीं है। कोमल रे और शुद्ध ध प्रबल हैं, और सा दबा हुआ रहता है, जिससे बेचैनी बनती है। पूरिया में यही स्वर हैं, पर उसमें ग और नि पर ज़ोर है, और सोहनी में उत्तरांग पर।",
+   "mood_hi": "बेचैन, तड़प भरा, अशांत",
+   "time_hi": "सूर्यास्त का संधिप्रकाश, लगभग शाम पाँच से सात बजे तक"
   },
   {
    "id": "puriya",
@@ -5953,7 +6154,10 @@
     "puriya-kalyan",
     "lalit"
    ],
-   "notes": "Same notes as Marwa but centred on Ga and Ni, with mandra phrases ('.M .D .N r S') and a calmer mood. Re is passed lightly. Most sources call it a sunset raaga, but Tanarang gives the second prahar of night (9 pm–12 am)."
+   "notes": "Same notes as Marwa but centred on Ga and Ni, with mandra phrases ('.M .D .N r S') and a calmer mood. Re is passed lightly. Most sources call it a sunset raaga, but Tanarang gives the second prahar of night (9 pm–12 am).",
+   "notes_hi": "मारवा जैसे ही स्वर, पर केंद्र ग और नि पर, मंद्र वाक्यांशों के साथ, जैसे मंद्र तीव्र म, मंद्र ध, मंद्र नि, कोमल रे, सा, और भाव अधिक शांत। रे से हल्के से गुज़रते हैं। अधिकतर स्रोत इसे सूर्यास्त का राग कहते हैं, पर तानरंग रात का दूसरा प्रहर, यानी रात नौ से बारह बजे, बताता है।",
+   "mood_hi": "प्रशांत, भक्तिमय, शांत",
+   "time_hi": "रात का पहला प्रहर, शाम छह से नौ बजे तक"
   },
   {
    "id": "sohni",
@@ -6043,7 +6247,10 @@
     "puriya",
     "hindol"
    ],
-   "notes": "Uttarang-pradhan, moving around Dha, Ni and taar Sa. Re and Pa are skipped in aroha. Also spelled Sohini. Its upper-octave emphasis separates it from Marwa and Puriya."
+   "notes": "Uttarang-pradhan, moving around Dha, Ni and taar Sa. Re and Pa are skipped in aroha. Also spelled Sohini. Its upper-octave emphasis separates it from Marwa and Puriya.",
+   "notes_hi": "उत्तरांग प्रधान, जो ध, नि और तार सा के आसपास घूमता है। आरोह में रे और प छोड़े जाते हैं। इसे सोहिनी भी लिखा जाता है। तार सप्तक पर इसका ज़ोर इसे मारवा और पूरिया से अलग करता है।",
+   "mood_hi": "श्रृंगारिक, बेचैन, उज्ज्वल",
+   "time_hi": "रात का चौथा प्रहर, भोर से पहले, तड़के तीन से छह बजे तक"
   },
   {
    "id": "lalit",
@@ -6145,7 +6352,10 @@
     "marwa",
     "puriya"
    ],
-   "notes": "Both Ma are used, often back to back ('M m G'), and Pa is omitted. Komal dha is sung slightly high and comes back through tivra Ma ('d M m'). Tanarang and most modern sources put it in Purvi thaat; Bhatkhande placed it in Marwa thaat, and the Gwalior/dhrupad tradition sings it with shuddha Dha."
+   "notes": "Both Ma are used, often back to back ('M m G'), and Pa is omitted. Komal dha is sung slightly high and comes back through tivra Ma ('d M m'). Tanarang and most modern sources put it in Purvi thaat; Bhatkhande placed it in Marwa thaat, and the Gwalior/dhrupad tradition sings it with shuddha Dha.",
+   "notes_hi": "दोनों म लगते हैं, अक्सर एक के बाद एक, तीव्र म, शुद्ध म, ग, और प वर्जित है। कोमल ध थोड़ा ऊँचा गाया जाता है और तीव्र म से होकर लौटता है, कोमल ध, तीव्र म, शुद्ध म। तानरंग और अधिकतर आधुनिक स्रोत इसे पूर्वी थाट में रखते हैं, भातखंडे ने इसे मारवा थाट में रखा था, और ग्वालियर तथा ध्रुपद परंपरा इसे शुद्ध ध के साथ गाती है।",
+   "mood_hi": "भक्तिमय, तड़प भरा, भोर का",
+   "time_hi": "रात का चौथा प्रहर, भोर से पहले, तड़के तीन से छह बजे तक"
   }
  ]
 }
