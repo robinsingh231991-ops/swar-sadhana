@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Swar Sadhana</title>
+<meta name="description" content="Learn Hindustani classical singing step by step, with tanpura, harmonium, live pitch feedback and Sanjay as your teacher.">
+<meta name="theme-color" content="#1B1F3B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Swar Sadhana">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="brand-deva" lang="hi">स्वर साधना</span>
+    <span class="brand-roman">Swar Sadhana</span>
+  </div>
+  <div class="top-controls">
+    <button class="sa-chip" id="saChip" aria-label="Change Sa">Sa <b id="saLabel">C#3</b></button>
+    <button class="tan-btn" id="tanBtn" aria-pressed="false" aria-label="Tanpura on or off">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13.5a3.5 3.5 0 1 1-2-3.16V2h2Zm4 3v10.5a3.5 3.5 0 1 1-2-3.16V5h2Z" fill="currentColor"/></svg>
+      <span>Tanpura</span>
+    </button>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#/learn" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4V5Zm16 0h-4a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h5V5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Learn</a>
+  <a href="#/riyaz" data-tab="riyaz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l2-6 4 12 3-9 2 3h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Riyaz</a>
+  <a href="#/raagas" data-tab="raagas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5v4M12 16.5v4M3.5 12h4M16.5 12h4" stroke="currentColor" stroke-width="1.8"/></svg>Raagas</a>
+  <a href="#/settings" data-tab="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 17h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="2.3" fill="var(--night)" stroke="currentColor" stroke-width="1.8"/><circle cx="15" cy="17" r="2.3" fill="var(--night)" stroke="currentColor" stroke-width="1.8"/></svg>Settings</a>
+</nav>
+
+<dialog id="sheet" class="sheet"><div id="sheetBody"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
