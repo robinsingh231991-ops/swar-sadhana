@@ -33,10 +33,25 @@ function applyAudio() {
   document.getElementById('saLabel').textContent = S.saKey + S.saOct + (S.fine ? (S.fine > 0 ? ' +' : ' ') + S.fine + '¢' : '');
 }
 function unlockAudio() {
-  const fresh = !engine.ctx;
-  engine.ensure();
-  if (fresh) engine.setVolumes({ harmonium: S.volHarm, tanpura: S.volTan, tabla: S.volTabla });
+  try {
+    const fresh = !engine.ctx;
+    engine.ensure();
+    if (fresh) engine.setVolumes({ harmonium: S.volHarm, tanpura: S.volTan, tabla: S.volTabla });
+  } catch (e) { showError('Audio could not start: ' + (e && e.message)); }
 }
+// Show any unexpected error on screen so it can be reported
+function showError(msg) {
+  let b = document.getElementById('errbar');
+  if (!b) {
+    b = document.createElement('div'); b.id = 'errbar';
+    b.style.cssText = 'position:fixed;left:8px;right:8px;top:calc(env(safe-area-inset-top,0px) + 70px);z-index:60;background:#D9553F;color:#fff;padding:10px 12px;border-radius:10px;font-size:14px;';
+    b.onclick = () => b.remove();
+    document.body.appendChild(b);
+  }
+  b.textContent = msg + ' (tap to close)';
+}
+window.addEventListener('error', (e) => showError('Error: ' + (e.message || e.error)));
+window.addEventListener('unhandledrejection', (e) => showError('Error: ' + ((e.reason && e.reason.message) || e.reason)));
 
 // ---------------------------------------------------------------- helpers
 const $ = (s, el = document) => el.querySelector(s);
@@ -741,6 +756,11 @@ function viewSettings(v) {
       <div class="field"><label>Tabla volume</label><input type="range" min="0" max="1" step=".05" value="${S.volTabla}" data-vol="volTabla"></div>
       <div class="field"><span class="label">Swara names</span><div class="seg" data-script><button data-k="roman" aria-pressed="${S.script !== 'deva'}">Sa Re Ga</button><button data-k="deva" aria-pressed="${S.script === 'deva'}">सा रे ग</button></div></div>
     </div>
+    <h2>Sound check</h2><div class="panel">
+      <p class="muted small">Tap this if you hear nothing. It plays three short beeps in different ways and shows what your phone reports.</p>
+      <button class="btn primary" data-diag>${ICON.play}<span>Run sound check</span></button>
+      <pre data-diagout style="white-space:pre-wrap;font-size:13px;margin:10px 0 0;color:var(--ivory-dim)"></pre>
+    </div>
     <h2>Sanjay’s voice</h2><div class="panel">
       <div class="field"><label for="key">ElevenLabs API key</label><input id="key" type="password" autocomplete="off" placeholder="Paste your key" value="${esc(apiKey())}" data-key>
         <p class="muted small" style="margin-top:6px">Stored only on this phone and sent only to ElevenLabs. Find it at elevenlabs.io under Developers › API keys.</p></div>
@@ -772,6 +792,36 @@ function viewSettings(v) {
   $('[data-model]', v).onchange = (e) => { S.model = e.target.value; save(); voice.resetSinging(); };
   $('[data-auto]', v).onchange = (e) => { S.autoplay = e.target.checked; save(); };
   $('[data-unlock]', v).onchange = (e) => { S.unlockAll = e.target.checked; save(); };
+  $('[data-diag]', v).onclick = async () => {
+    const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
+    out.textContent = '';
+    log('Version: swar-v5 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
+    try {
+      unlockAudio();
+      const c = engine.ctx;
+      log('Audio engine: ' + (c ? c.state + ', ' + c.sampleRate + ' Hz' : 'not created'));
+      if (c && c.state !== 'running') { await c.resume().catch((e) => log('resume failed: ' + e.message)); log('After resume: ' + c.state); }
+      // 1) plain beep straight to the speaker
+      const o = c.createOscillator(), g = c.createGain(); g.gain.value = 0.3; o.frequency.value = 660;
+      o.connect(g); g.connect(c.destination); o.start(); o.stop(c.currentTime + 0.4);
+      log('Beep 1 (web audio) played.');
+      await new Promise((r) => setTimeout(r, 700));
+      // 2) harmonium Sa
+      engine.playNote(0, 0.6); log('Beep 2 (harmonium Sa) played.');
+      await new Promise((r) => setTimeout(r, 900));
+      // 3) a normal audio element (not affected by web-audio rules)
+      const sr = 22050, n = sr * 0.4, buf = new ArrayBuffer(44 + n * 2), dv = new DataView(buf);
+      const w = (o2, s) => [...s].forEach((ch, i) => dv.setUint8(o2 + i, ch.charCodeAt(0)));
+      w(0, 'RIFF'); dv.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+      dv.setUint32(24, sr, true); dv.setUint32(28, sr * 2, true); dv.setUint16(32, 2, true); dv.setUint16(34, 16, true); w(36, 'data'); dv.setUint32(40, n * 2, true);
+      for (let i = 0; i < n; i++) dv.setInt16(44 + i * 2, Math.sin(2 * Math.PI * 880 * i / sr) * 8000, true);
+      const a = new Audio(URL.createObjectURL(new Blob([buf], { type: 'audio/wav' })));
+      await a.play().then(() => log('Beep 3 (audio element) played.')).catch((e) => log('Beep 3 failed: ' + e.message));
+      log('ElevenLabs key saved: ' + (apiKey() ? 'yes (' + apiKey().length + ' characters)' : 'no'));
+      log('Which beeps did you hear? 1, 2, 3 or none?');
+    } catch (e) { log('Failed: ' + (e && e.message)); }
+  };
   $('[data-test]', v).onclick = async () => {
     unlockAudio();
     const k = $('[data-key]', v).value.trim();
