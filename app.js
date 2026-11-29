@@ -1,10 +1,10 @@
-import { Engine } from './audio.js?v=13';
-import { MicTracker } from './pitch.js?v=13';
-import { Voice, VOICES } from './voice.js?v=13';
+import { Engine } from './audio.js?v=14';
+import { MicTracker } from './pitch.js?v=14';
+import { Voice, VOICES } from './voice.js?v=14';
 import {
   parseToken, phraseHTML, tokenHTML, nearestSwara, swaraCents, saMidi, midiToFreq, WESTERN,
   FULL, SHORT, KOMAL, TIVRA, TAALS, westernName, swaraName, splitBol,
-} from './notation.js?v=13';
+} from './notation.js?v=14';
 
 // ---------------------------------------------------------------- state
 const DEFAULTS = {
@@ -731,7 +731,7 @@ function viewCoach(v) {
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const say = async (hi, en) => {
     sayEl.textContent = hi; enEl.textContent = en || '';
-    try { await voice.speak(hi, { onStart: () => av.classList.add('speaking') }); } catch (e) { /* no key: text is still shown */ }
+    try { await Promise.race([voice.speak(hi, { onStart: () => av.classList.add('speaking') }), wait(22000)]); } catch (e) { toast('Voice problem: ' + (e && e.message || e), 5000); }
     av.classList.remove('speaking');
   };
   const stop = () => { token++; running = false; voice.stop(); mic.stop(); engine.duck(false); if (startedTan && engine.tanpuraOn) engine.stopTanpura(); startedTan = false; go.querySelector('span').textContent = 'Start'; go.classList.remove('live'); };
@@ -752,6 +752,7 @@ function viewCoach(v) {
         if (toSa) { cents.push(n.cents); if (Math.abs(n.cents) < S.tolerance) { inTune += dt; st.className = 'status good'; st.textContent = 'Sa. Hold it steady…'; } else { inTune = Math.max(0, inTune - dt); st.className = 'status bad'; st.textContent = n.cents > 0 ? 'A little high' : 'A little low'; } }
         else { st.className = 'status'; st.textContent = 'You are on ' + swaraName(n.semi) + '. Come to Sa.'; }
       } else { silent += dt; inTune = Math.max(0, inTune - dt * 0.5); }
+      if (!started && !n) { st.textContent = 'Sing now. I am listening…'; }
       hb.style.width = Math.min(100, inTune / 40) + '%';
       const end = (started && silent > 900) || (!started && now - t0 > 12000) || (voiced > 9000);
       if (end) { mic.stop(); engine.duck(false); resolve({ voiced, cents, names, inTune, started }); }
@@ -760,7 +761,8 @@ function viewCoach(v) {
   const med = (a) => { const s = [...a].sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
   const sd = (a) => { const m = a.reduce((x, y) => x + y, 0) / a.length; return Math.sqrt(a.reduce((x, y) => x + (y - m) ** 2, 0) / a.length); };
 
-  go.onclick = async () => {
+  go.onclick = async () => { try { await runCoach(); } catch (e) { st.className = 'status bad'; st.textContent = 'Problem: ' + (e && e.message || e); stop(); } };
+  const runCoach = async () => {
     if (running) return stop();
     unlockAudio(); running = true; const my = ++token; go.querySelector('span').textContent = 'Stop'; go.classList.add('live');
     if (!engine.tanpuraOn) { engine.startTanpura(); startedTan = true; }
@@ -768,13 +770,13 @@ function viewCoach(v) {
     let good = 0, tries = 0;
     while (my === token && good < 3 && tries < 12) {
       tries++; hb.style.width = '0%'; st.className = 'status'; st.textContent = 'Listen…';
-      await say(good === 0 && tries === 1 ? 'पहले सुनिए। यह सा है।' : 'सुनिए, यह सा है।', 'Listen. This is Sa.');
+      await say(good === 0 && tries === 1 ? 'अब ध्यान से सुनिए। हारमोनियम पर जो पहला सुर बज रहा है, उसका नाम है सा।' : 'एक बार फिर ध्यान से सुनिए। यह सुर है सा, इसे याद कर लीजिए।', 'Listen. This is Sa.');
       if (my !== token) return;
-      unlockAudio(); engine.playNote(0, 2.2); await wait(2600);
+      st.textContent = 'Playing Sa…'; unlockAudio(); engine.playNote(0, 2.2); await wait(2600);
       if (my !== token) return;
-      await say(good === 0 && tries === 1 ? 'अब आप गाइए। गहरी सांस लीजिए और “साऽऽऽ” चार सेकंड तक गाइए।' : 'अब आप गाइए: “साऽऽऽ”।', 'Now you sing “saaa” for about four seconds.');
+      await say(good === 0 && tries === 1 ? 'अब आपकी बारी है। गहरी सांस लीजिए, और इसी सुर में लंबा सा गाइए, चार सेकंड तक।' : 'अब आपकी बारी है। इसी सुर में लंबा सा गाइए, चार सेकंड तक।', 'Now you sing “saaa” for about four seconds.');
       if (my !== token) return;
-      st.textContent = 'Sing now…';
+      st.className = 'status'; st.textContent = 'Starting the microphone…';
       const r = await listen(my);
       if (my !== token) return;
       if (r.failed) { await say('माइक चालू नहीं हुआ। सेटिंग में माइक की अनुमति दीजिए।', 'The mic did not start. Allow the microphone in Safari settings.'); break; }

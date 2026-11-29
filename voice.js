@@ -1,7 +1,7 @@
 // Sanjay's voice: ElevenLabs text-to-speech with on-device caching, a device-voice fallback,
 // and the pitch-corrected "singer" built from Sanjay's syllables.
-import { analyseSyllable, psola } from './pitch.js?v=13';
-import { SUNG, SUNG_KEYS } from './notation.js?v=13';
+import { analyseSyllable, psola } from './pitch.js?v=14';
+import { SUNG, SUNG_KEYS } from './notation.js?v=14';
 
 export const VOICES = [
   { id: 'PboFIQ6kckfADmG3UQYF', name: 'Sanjay – Mature Hindi Storyteller' },
@@ -50,7 +50,7 @@ export class Voice {
     const res = await fetch(API + voiceId + '?output_format=mp3_44100_128', {
       method: 'POST',
       headers: { 'xi-api-key': apiKey, 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
-      body: JSON.stringify({ text, model_id: model, voice_settings: { stability: 0.55, similarity_boost: 0.8, style: 0.15, use_speaker_boost: true } }),
+      body: JSON.stringify({ text, model_id: model, voice_settings: { stability: 0.75, similarity_boost: 0.8, style: 0.15, use_speaker_boost: true } }),
     });
     if (!res.ok) {
       let msg = `ElevenLabs returned ${res.status}.`;
