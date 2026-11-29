@@ -772,7 +772,17 @@ function viewSettings(v) {
   $('[data-model]', v).onchange = (e) => { S.model = e.target.value; save(); voice.resetSinging(); };
   $('[data-auto]', v).onchange = (e) => { S.autoplay = e.target.checked; save(); };
   $('[data-unlock]', v).onchange = (e) => { S.unlockAll = e.target.checked; save(); };
-  $('[data-test]', v).onclick = async () => { unlockAudio(); try { await voice.speak('नमस्ते। मैं संजय हूँ। आइए, सा से अपना रियाज़ शुरू करते हैं।'); } catch (e) { toast(e.message === 'no-key' ? 'Paste your ElevenLabs key first.' : e.message, 4500); } };
+  $('[data-test]', v).onclick = async () => {
+    unlockAudio();
+    const k = $('[data-key]', v).value.trim();
+    if (k && k !== apiKey()) { localStorage.setItem('swar-el-key', k); voice.resetSinging(); }
+    toast(voice.hasKey() ? 'Asking ElevenLabs for Sanjay’s voice…' : 'No key saved, using the phone’s voice.', 6000);
+    try {
+      await voice.speak('नमस्ते। मैं संजय हूँ। आइए, सा से अपना रियाज़ शुरू करते हैं।', { onStart: () => toast('Playing Sanjay. If you hear nothing, turn up the volume.', 5000) });
+    } catch (e) {
+      toast(e.message === 'no-key' ? 'Paste your ElevenLabs key first.' : (e.message || 'Could not reach ElevenLabs. Check your internet connection.'), 6000);
+    }
+  };
   $('[data-prep]', v).onclick = async () => {
     unlockAudio();
     const prev = S.demoMode; S.demoMode = 'voice';

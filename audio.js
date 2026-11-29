@@ -17,6 +17,8 @@ export class Engine {
 
   ensure() {
     if (!this.ctx) {
+      // iPhone: play through the silent/ring switch like a music app (iOS 17+)
+      try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
       const AC = window.AudioContext || window.webkitAudioContext;
       this.ctx = new AC({ latencyHint: 'interactive' });
       const c = this.ctx;
