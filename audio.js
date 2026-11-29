@@ -1,5 +1,5 @@
 // Audio engine: harmonium, tanpura, tabla theka, and buffer playback.
-import { swaraFreq, splitBol } from './notation.js';
+import { swaraFreq, splitBol } from './notation.js?v=8';
 
 export class Engine {
   constructor() {

@@ -1,5 +1,5 @@
 // Offline support: cache the app shell; voice audio is cached separately by the app.
-const VERSION = 'swar-v7';
+const VERSION = 'swar-v8';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'audio.js', 'pitch.js', 'voice.js', 'notation.js',
   'raagas.json', 'curriculum.json', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png',
@@ -20,7 +20,7 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request).then((res) => {
+    fetch(e.request.url, { cache: 'no-cache' }).then((res) => { // always check GitHub for a newer copy
       const copy = res.clone();
       caches.open(VERSION).then((c) => c.put(e.request, copy));
       return res;

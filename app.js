@@ -1,10 +1,10 @@
-import { Engine } from './audio.js';
-import { MicTracker } from './pitch.js';
-import { Voice, VOICES } from './voice.js';
+import { Engine } from './audio.js?v=8';
+import { MicTracker } from './pitch.js?v=8';
+import { Voice, VOICES } from './voice.js?v=8';
 import {
   parseToken, phraseHTML, tokenHTML, nearestSwara, swaraCents, saMidi, midiToFreq, WESTERN,
   FULL, SHORT, KOMAL, TIVRA, TAALS, westernName, swaraName, splitBol,
-} from './notation.js';
+} from './notation.js?v=8';
 
 // ---------------------------------------------------------------- state
 const DEFAULTS = {
@@ -800,7 +800,7 @@ function viewSettings(v) {
   $('[data-diag]', v).onclick = async () => {
     const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
     out.textContent = '';
-    log('Version: swar-v7 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('Version: swar-v8 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
     log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
     try {
       unlockAudio();
