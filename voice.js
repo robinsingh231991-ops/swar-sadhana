@@ -103,6 +103,9 @@ export class Voice {
       }
       onProgress && onProgress(++done / SUNG_KEYS.length);
     }
+    // Sanjay's natural speaking pitch, averaged over all syllables
+    const meds = [...this.syll.values()].map((a) => a.median).sort((a, b) => a - b);
+    this.homeHz = meds[Math.floor(meds.length / 2)];
     this.ready = true;
   }
 
@@ -115,7 +118,11 @@ export class Voice {
     const syl = SUNG[idx];
     const an = this.syll.get(syl);
     if (!an) return null;
-    const hz = this.engine.freq(semi);
+    // Sing in the octave closest to Sanjay's natural voice: a big shift is what makes PSOLA sound robotic.
+    // One octave shift for the whole phrase (based on Sa), so the melody keeps its shape.
+    const sa = this.engine.saHz;
+    const shift = Math.round(Math.log2((this.homeHz || an.median) * 0.9 / sa));
+    const hz = this.engine.freq(semi) * Math.pow(2, shift);
     const key = `${syl}|${hz.toFixed(2)}|${Math.round(durSec * 20)}`;
     if (this.sung.has(key)) return this.sung.get(key);
     const buf = psola(an, hz, Math.max(0.25, durSec), this.engine.ctx);

@@ -795,7 +795,7 @@ function viewSettings(v) {
   $('[data-diag]', v).onclick = async () => {
     const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
     out.textContent = '';
-    log('Version: swar-v5 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('Version: swar-v6 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
     log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
     try {
       unlockAudio();

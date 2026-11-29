@@ -140,35 +140,45 @@ export function psola(an, targetHz, durSec, ctx) {
   const onset = Math.max(0, marks[0] - Math.floor(sr * 0.06));
   const head = Math.min(marks[0] - onset, Math.floor(outLen * 0.25));
   for (let i = 0; i < head; i++) out[i] = x[onset + i] * Math.min(1, i / 64);
-  // 2) overlap-add grains at the target period
-  const P = sr / targetHz;
+  // 2) overlap-add grains at the target period, with the small irregularities a human voice has
+  const P0 = sr / targetHz;
   const n = marks.length;
-  const loopFrom = Math.floor(n * 0.35), loopTo = Math.max(loopFrom + 2, Math.floor(n * 0.85));
+  const loopFrom = Math.floor(n * 0.3), loopTo = Math.max(loopFrom + 3, Math.floor(n * 0.85));
   let tOut = head;
-  let k = 0, dir = 1, idxF = 0;
-  // read through the natural vowel at its own speed for the first part, then ping-pong in the steady zone
+  let k = 0, looping = false, kf = 0;
   const natural = marks[Math.min(n - 1, loopFrom)] - marks[0];
+  let rnd = 12345; const rand = () => ((rnd = (rnd * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff) * 2 - 1;
+  let drift = 0, ampDrift = 0;
   while (tOut < outLen) {
+    const tSec = (tOut - head) / sr;
     const elapsed = tOut - head;
     if (elapsed < natural) {
-      // map output time to input time
       const target = marks[0] + elapsed;
       while (k < n - 1 && marks[k + 1] <= target) k++;
     } else {
-      if (idxF === 0) { idxF = 1; k = loopFrom; }
-      k += dir;
-      if (k >= loopTo) { k = loopTo; dir = -1; }
-      if (k <= loopFrom) { k = loopFrom; dir = 1; }
+      // wander slowly and irregularly through the steady part of the vowel (no fixed back-and-forth loop)
+      if (!looping) { looping = true; kf = k; }
+      kf += 0.55 + 0.45 * rand();
+      if (kf > loopTo) kf = loopTo - (kf - loopTo) - 2;
+      if (kf < loopFrom) kf = loopFrom + (loopFrom - kf);
+      k = Math.max(0, Math.min(n - 1, Math.round(kf)));
     }
+    // pitch: slight scoop into the note, slow random drift, faint natural waver after the attack
+    const scoop = tSec < 0.08 ? -25 * (1 - tSec / 0.08) : 0;              // cents
+    drift = drift * 0.985 + rand() * 0.6;                                  // random walk, about ±5 cents
+    const waver = tSec > 0.35 ? 4 * Math.sin(2 * Math.PI * 5.2 * tSec) : 0;
+    const P = P0 / Math.pow(2, (scoop + drift + waver) / 1200);
+    ampDrift = ampDrift * 0.97 + rand() * 0.012;
+    const gainG = 1 + ampDrift;
     const mk = marks[k];
     const pa = k + 1 < n ? marks[k + 1] - mk : mk - marks[k - 1];
-    const L = Math.round(Math.min(pa, P * 1.4)); // grain half-length
+    const L = Math.round(Math.max(pa, P) * 1.0); // grain half-length covers both periods so grains always overlap
     const c = Math.round(tOut);
     for (let j = -L; j <= L; j++) {
       const si = mk + j, di = c + j;
       if (si < 0 || si >= x.length || di < 0 || di >= out.length) continue;
       const w = 0.5 + 0.5 * Math.cos((Math.PI * j) / L);
-      out[di] += x[si] * w;
+      out[di] += x[si] * w * gainG;
     }
     tOut += P;
   }
