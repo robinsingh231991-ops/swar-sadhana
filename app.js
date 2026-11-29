@@ -239,19 +239,24 @@ function wireDemoSeg(root) {
     $$('[data-m]', root).forEach((x) => x.setAttribute('aria-pressed', x === b));
   });
 }
-async function ensureSinging() {
-  if (S.demoMode === 'harmonium') return true;
-  if (voice.ready) return true;
+// Make sure Sanjay has sung every swara in this phrase (Voice Changer, cached after the first time).
+async function ensureSinging(semis, mode = S.demoMode) {
+  if (mode === 'harmonium') return true;
   if (!voice.hasKey()) { toast('Add your ElevenLabs key in Settings to hear Sanjay sing. Playing harmonium for now.', 4200); return false; }
-  toast('Tuning Sanjay’s voice to your Sa…', 8000);
-  try { await voice.prepareSinging(); toast('Sanjay is ready to sing.'); return true; }
-  catch (e) { toast(e.message, 5000); return false; }
+  let shown = false;
+  try {
+    await voice.prepareNotes(semis, (done, total) => {
+      if (done < total) { shown = true; toast(`Sanjay is learning the notes… ${done} of ${total}`, 20000); }
+    });
+    if (shown) toast('Sanjay is ready to sing.');
+    return true;
+  } catch (e) { toast(e.message, 7000); return false; }
 }
 async function playPhrase(tokens, { bpm = 70, notationEl = null, harm = null, onEnd = null } = {}) {
   unlockAudio();
-  const ok = await ensureSinging();
-  const mode = ok ? S.demoMode : 'harmonium';
   const semis = semisOf(tokens);
+  const ok = await ensureSinging(semis);
+  const mode = ok ? S.demoMode : 'harmonium';
   const marks = notationEl ? $$('.sw', notationEl) : [];
   return engine.playSequence(semis, {
     bpm, mode, singer: (semi, dur) => voice.sing(semi, dur),
@@ -795,7 +800,7 @@ function viewSettings(v) {
   $('[data-diag]', v).onclick = async () => {
     const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
     out.textContent = '';
-    log('Version: swar-v6 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('Version: swar-v7 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
     log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
     try {
       unlockAudio();
@@ -835,9 +840,9 @@ function viewSettings(v) {
   };
   $('[data-prep]', v).onclick = async () => {
     unlockAudio();
-    const prev = S.demoMode; S.demoMode = 'voice';
-    const ok = await ensureSinging(); S.demoMode = prev;
-    if (ok) engine.playSequence(semisOf(['S', 'R', 'G', 'm', 'P', 'D', 'N', "S'", "S'", 'N', 'D', 'P', 'm', 'G', 'R', 'S']), { bpm: 76, mode: 'both', singer: (s, d) => voice.sing(s, d) });
+    const semis = semisOf(['S', 'R', 'G', 'm', 'P', 'D', 'N', "S'", "S'", 'N', 'D', 'P', 'm', 'G', 'R', 'S']);
+    const ok = await ensureSinging(semis, 'voice');
+    if (ok) engine.playSequence(semis, { bpm: 60, mode: 'voice', singer: (s, d) => voice.sing(s, d) });
   };
   $('[data-clear]', v).onclick = async () => { await voice.clearCache(); toast('Saved voice audio deleted.'); };
   $('[data-reset]', v).onclick = () => {

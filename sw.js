@@ -1,5 +1,5 @@
 // Offline support: cache the app shell; voice audio is cached separately by the app.
-const VERSION = 'swar-v6';
+const VERSION = 'swar-v7';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'audio.js', 'pitch.js', 'voice.js', 'notation.js',
   'raagas.json', 'curriculum.json', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png',

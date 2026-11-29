@@ -137,7 +137,7 @@ export function psola(an, targetHz, durSec, ctx) {
   const outLen = Math.floor(durSec * sr);
   const out = new Float32Array(outLen + sr);
   // 1) copy the consonant onset (before the first mark) as-is
-  const onset = Math.max(0, marks[0] - Math.floor(sr * 0.06));
+  const onset = Math.max(0, marks[0] - Math.floor(sr * 0.045)); // keep only a short consonant (long "s" hiss sounds like static)
   const head = Math.min(marks[0] - onset, Math.floor(outLen * 0.25));
   for (let i = 0; i < head; i++) out[i] = x[onset + i] * Math.min(1, i / 64);
   // 2) overlap-add grains at the target period, with the small irregularities a human voice has
@@ -156,12 +156,11 @@ export function psola(an, targetHz, durSec, ctx) {
       const target = marks[0] + elapsed;
       while (k < n - 1 && marks[k + 1] <= target) k++;
     } else {
-      // wander slowly and irregularly through the steady part of the vowel (no fixed back-and-forth loop)
-      if (!looping) { looping = true; kf = k; }
-      kf += 0.55 + 0.45 * rand();
-      if (kf > loopTo) kf = loopTo - (kf - loopTo) - 2;
-      if (kf < loopFrom) kf = loopFrom + (loopFrom - kf);
-      k = Math.max(0, Math.min(n - 1, Math.round(kf)));
+      // move back and forth through the steady part of the vowel, one period at a time (smooth, no jumps)
+      if (!looping) { looping = true; kf = 1; }
+      k += kf;
+      if (k >= loopTo) { k = loopTo; kf = -1; }
+      if (k <= loopFrom) { k = loopFrom; kf = 1; }
     }
     // pitch: slight scoop into the note, slow random drift, faint natural waver after the attack
     const scoop = tSec < 0.08 ? -25 * (1 - tSec / 0.08) : 0;              // cents
@@ -172,7 +171,7 @@ export function psola(an, targetHz, durSec, ctx) {
     const gainG = 1 + ampDrift;
     const mk = marks[k];
     const pa = k + 1 < n ? marks[k + 1] - mk : mk - marks[k - 1];
-    const L = Math.round(Math.max(pa, P) * 1.0); // grain half-length covers both periods so grains always overlap
+    const L = Math.round(Math.min(pa, P * 1.5)); // classic PSOLA: two analysis periods per grain
     const c = Math.round(tOut);
     for (let j = -L; j <= L; j++) {
       const si = mk + j, di = c + j;

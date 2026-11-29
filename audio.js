@@ -249,12 +249,22 @@ export class Engine {
   }
 
   // ---------- Buffers (Sanjay's voice) ----------
-  playBuffer(buffer, when = 0, gain = 1) {
+  // Play a buffer. Optional: detune (cents, via playback rate) and dur (seconds, trimmed with a soft fade).
+  playBuffer(buffer, when = 0, gain = 1, { detune = 0, dur = null } = {}) {
     const c = this.ensure();
+    const t = Math.max(c.currentTime, when || c.currentTime);
     const s = c.createBufferSource(); s.buffer = buffer;
-    const g = c.createGain(); g.gain.value = gain;
+    if (detune) s.playbackRate.value = Math.pow(2, detune / 1200);
+    const g = c.createGain();
     s.connect(g); g.connect(this.voiceBus);
-    s.start(Math.max(c.currentTime, when || c.currentTime));
+    if (dur) {
+      const fade = Math.min(0.12, dur * 0.25);
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(gain, t + 0.015);
+      g.gain.setValueAtTime(gain, t + Math.max(0.02, dur - fade));
+      g.gain.linearRampToValueAtTime(0, t + dur);
+      s.start(t); s.stop(t + dur + 0.02);
+    } else { g.gain.value = gain; s.start(t); }
     return s;
   }
 
@@ -276,8 +286,8 @@ export class Engine {
           handles.push({ id });
         }
         if (mode !== 'harmonium' && singer) {
-          const buf = singer(semi, beat * 0.95);
-          if (buf) handles.push({ src: this.playBuffer(buf, start) });
+          const sung = singer(semi, beat * 0.95);
+          if (sung) handles.push({ src: this.playBuffer(sung.buffer, start, 1, { detune: sung.detune || 0, dur: beat * 0.95 }) });
         }
       }
       t += beat;
