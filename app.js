@@ -1,10 +1,10 @@
-import { Engine } from './audio.js?v=8';
-import { MicTracker } from './pitch.js?v=8';
-import { Voice, VOICES } from './voice.js?v=8';
+import { Engine } from './audio.js?v=9';
+import { MicTracker } from './pitch.js?v=9';
+import { Voice, VOICES } from './voice.js?v=9';
 import {
   parseToken, phraseHTML, tokenHTML, nearestSwara, swaraCents, saMidi, midiToFreq, WESTERN,
   FULL, SHORT, KOMAL, TIVRA, TAALS, westernName, swaraName, splitBol,
-} from './notation.js?v=8';
+} from './notation.js?v=9';
 
 // ---------------------------------------------------------------- state
 const DEFAULTS = {
@@ -15,6 +15,7 @@ const DEFAULTS = {
   progress: {}, riyazTaal: 'teentaal', riyazBpm: 80,
 };
 const S = Object.assign({}, DEFAULTS, safeJSON(localStorage.getItem('swar-state')) || {});
+S.demoMode = 'harmonium';
 function save() { try { localStorage.setItem('swar-state', JSON.stringify(S)); } catch (e) {} }
 function safeJSON(s) { try { return JSON.parse(s); } catch (e) { return null; } }
 const apiKey = () => localStorage.getItem('swar-el-key') || '';
@@ -228,6 +229,8 @@ function harmonium(container, { lo = -5, hi = 17, allowed = null } = {}) {
 
 // ---------------------------------------------------------------- demo modes & singing
 function demoSeg() {
+  return ''; // singing demo removed: harmonium demonstrates every note
+  // eslint-disable-next-line no-unreachable
   return `<div class="seg" role="group" aria-label="Who demonstrates">
     <button data-m="harmonium" aria-pressed="${S.demoMode === 'harmonium'}">Harmonium</button>
     <button data-m="voice" aria-pressed="${S.demoMode === 'voice'}">Sanjay sings</button>
@@ -774,7 +777,7 @@ function viewSettings(v) {
         <option value="eleven_multilingual_v2" ${S.model === 'eleven_multilingual_v2' ? 'selected' : ''}>Multilingual v2 (best for Hindi words)</option>
         <option value="eleven_flash_v2_5" ${S.model === 'eleven_flash_v2_5' ? 'selected' : ''}>Flash v2.5 (faster, cheaper)</option></select></div>
       <label class="toggle"><span>Read each lesson aloud when it opens</span><input type="checkbox" data-auto ${S.autoplay ? 'checked' : ''}></label>
-      <div class="row" style="margin-top:8px"><button class="btn ghost" data-test>${ICON.speak}<span>Test voice</span></button><button class="btn ghost" data-prep>${ICON.play}<span>Hear Sanjay sing</span></button></div>
+      <div class="row" style="margin-top:8px"><button class="btn ghost" data-test>${ICON.speak}<span>Test voice</span></button></div>
       <p class="muted small" style="margin-top:10px">Every sentence Sanjay speaks is saved on your phone after the first time, so replaying costs no credits.</p>
       <button class="btn danger" data-clear style="margin-top:6px">Delete saved voice audio</button>
     </div>
@@ -800,7 +803,7 @@ function viewSettings(v) {
   $('[data-diag]', v).onclick = async () => {
     const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
     out.textContent = '';
-    log('Version: swar-v8 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('Version: swar-v9 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
     log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
     try {
       unlockAudio();
@@ -838,7 +841,7 @@ function viewSettings(v) {
       toast(e.message === 'no-key' ? 'Paste your ElevenLabs key first.' : (e.message || 'Could not reach ElevenLabs. Check your internet connection.'), 6000);
     }
   };
-  $('[data-prep]', v).onclick = async () => {
+  const prepBtn = $('[data-prep]', v); if (prepBtn) prepBtn.onclick = async () => {
     unlockAudio();
     const semis = semisOf(['S', 'R', 'G', 'm', 'P', 'D', 'N', "S'", "S'", 'N', 'D', 'P', 'm', 'G', 'R', 'S']);
     const ok = await ensureSinging(semis, 'voice');

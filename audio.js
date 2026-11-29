@@ -1,5 +1,5 @@
 // Audio engine: harmonium, tanpura, tabla theka, and buffer playback.
-import { swaraFreq, splitBol } from './notation.js?v=8';
+import { swaraFreq, splitBol } from './notation.js?v=9';
 
 export class Engine {
   constructor() {
@@ -27,6 +27,7 @@ export class Engine {
       this.out.connect(c.destination);
       this.harmBus = c.createGain(); this.harmBus.gain.value = 0.5; this.harmBus.connect(this.out);
       this.tanBus = c.createGain(); this.tanBus.gain.value = 0.35; this.tanBus.connect(this.out);
+      this._tanChain();
       this.tablaBus = c.createGain(); this.tablaBus.gain.value = 0.6; this.tablaBus.connect(this.out);
       this.voiceBus = c.createGain(); this.voiceBus.gain.value = 1.0; this.voiceBus.connect(this.out);
       this.reedWave = this._makeReedWave();
@@ -59,13 +60,44 @@ export class Engine {
   }
 
   _makeTanpuraWave() {
-    // Bright, buzzy spectrum (jawari): many harmonics with a formant bump
+    // A real tanpura's jawari bridge moves energy away from the fundamental into a bright band of
+    // upper harmonics (roughly the 4th to the 16th). Keep the fundamental present but not dominant.
     const n = 64, real = new Float32Array(n), imag = new Float32Array(n);
     for (let h = 1; h < n; h++) {
-      const bump = Math.exp(-Math.pow((h - 9) / 6, 2)) * 0.9;
-      imag[h] = (1 / h + bump / h * 3) * (h % 2 ? 1 : 0.8);
+      const band = Math.exp(-Math.pow((h - 9) / 5.5, 2));          // jawari band
+      const tail = 0.35 / Math.pow(h, 0.7);                          // gentle overall slope
+      let a = tail + 0.55 * band;
+      if (h === 1) a = 0.32;
+      if (h === 2) a = 0.42;
+      imag[h] = a * (h % 2 ? 1 : 0.85);
     }
-    return this.ctx.createPeriodicWave(real, imag);
+    return this.ctx.createPeriodicWave(real, imag, { disableNormalization: false });
+  }
+
+  // Tanpura signal path: a high-pass removes sub-bass rumble before the tanpura bus.
+  _tanChain() {
+    const c = this.ctx;
+    const hp1 = c.createBiquadFilter(); hp1.type = 'highpass'; hp1.frequency.value = 62; hp1.Q.value = 0.7;
+    const hp2 = c.createBiquadFilter(); hp2.type = 'highpass'; hp2.frequency.value = 62; hp2.Q.value = 0.7;
+    // a gentle presence lift where the jawari buzz lives
+    const pk = c.createBiquadFilter(); pk.type = 'peaking'; pk.frequency.value = 1800; pk.Q.value = 0.8; pk.gain.value = 4;
+    hp1.connect(hp2); hp2.connect(pk); pk.connect(this.tanBus);
+    this.tanIn = hp1;
+  }
+
+  // The four strings relative to Sa: first string (Pa/Ma/Ni below), Sa, Sa, and kharaj (low Sa).
+  // If Sa is very low, the whole tanpura moves up an octave so the kharaj string stays above ~65 Hz.
+  tanpuraStrings() {
+    const firstSemi = { P: -5, m: -7, N: -1 }[this.tanpuraFirst] ?? -5;
+    let shift = 0;
+    while (this.saHz * Math.pow(2, shift - 1) < 65) shift++;
+    const o = 12 * shift;
+    return [
+      { semi: firstSemi + o, amp: 0.42 },
+      { semi: 0 + o, amp: 0.40 },
+      { semi: 0 + o, amp: 0.40 },
+      { semi: -12 + o, amp: 0.38 },
+    ];
   }
 
   // ---------- Harmonium ----------
@@ -134,30 +166,29 @@ export class Engine {
     const lp = c.createBiquadFilter();
     lp.type = 'lowpass'; lp.Q.value = 3;
     // Jawari bloom: filter opens after the pluck, then slowly closes
-    lp.frequency.setValueAtTime(f * 3, t);
-    lp.frequency.linearRampToValueAtTime(f * 22, t + 0.5);
-    lp.frequency.exponentialRampToValueAtTime(f * 6, t + 4);
+    lp.frequency.setValueAtTime(Math.min(16000, f * 5), t);
+    lp.frequency.linearRampToValueAtTime(Math.min(16000, f * 26), t + 0.45);
+    lp.frequency.exponentialRampToValueAtTime(Math.min(16000, f * 10), t + 4);
     [0, 2.5, -1.8].forEach((cents, i) => {
       const o = c.createOscillator(); o.setPeriodicWave(this.tanWave);
       o.frequency.value = f * Math.pow(2, cents / 1200);
       const og = c.createGain(); og.gain.value = i === 0 ? 0.5 : 0.25;
       o.connect(og); og.connect(lp); o.start(t); o.stop(t + 4.7);
     });
-    lp.connect(g); g.connect(this.tanBus);
+    lp.connect(g); g.connect(this.tanIn || this.tanBus);
   }
 
   startTanpura() {
     this.ensure();
     if (this._tanTimer) return;
     this.tanpuraOn = true;
-    const firstSemi = { P: -5, m: -7, N: -1 }[this.tanpuraFirst] ?? -5;
-    const strings = [firstSemi, 0, 0, -12];
+    const strings = this.tanpuraStrings();
     let next = this.ctx.currentTime + 0.05, i = 0;
     const tick = () => {
       const step = this.tanpuraCycle / 4;
       while (next < this.ctx.currentTime + 0.3) {
         const s = strings[i % 4];
-        this._pluck(s, next, s === -12 ? 0.6 : 0.42);
+        this._pluck(s.semi, next, s.amp);
         next += step * (i % 4 === 3 ? 1.35 : 1); i++;
       }
     };
