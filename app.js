@@ -1,10 +1,10 @@
-import { Engine } from './audio.js?v=10';
-import { MicTracker } from './pitch.js?v=10';
-import { Voice, VOICES } from './voice.js?v=10';
+import { Engine } from './audio.js?v=11';
+import { MicTracker } from './pitch.js?v=11';
+import { Voice, VOICES } from './voice.js?v=11';
 import {
   parseToken, phraseHTML, tokenHTML, nearestSwara, swaraCents, saMidi, midiToFreq, WESTERN,
   FULL, SHORT, KOMAL, TIVRA, TAALS, westernName, swaraName, splitBol,
-} from './notation.js?v=10';
+} from './notation.js?v=11';
 
 // ---------------------------------------------------------------- state
 const DEFAULTS = {
@@ -23,6 +23,7 @@ const apiKey = () => localStorage.getItem('swar-el-key') || '';
 const engine = new Engine();
 const voice = new Voice(engine, () => ({ apiKey: apiKey(), voiceId: S.voiceId, model: S.model }));
 const mic = new MicTracker();
+{ const stop = mic.stop.bind(mic); mic.stop = () => { stop(); engine.duck(false); }; }
 let DATA = { raagas: [], thaats: [], levels: [] };
 
 function saHz() { return midiToFreq(saMidi(S.saKey, S.saOct)) * Math.pow(2, S.fine / 1200); }
@@ -177,7 +178,7 @@ function tokenFromSemiLocal(semi) {
 
 async function startMic(cb) {
   unlockAudio();
-  try { await mic.start(engine.ctx, cb); return true; }
+  try { await mic.start(engine.ctx, cb); engine.duck(true); return true; }
   catch (e) {
     const n = (e && e.name) || '';
     let msg = 'The microphone could not start (' + (n || 'error') + ': ' + ((e && e.message) || '') + ').';
@@ -450,15 +451,25 @@ function wireExercise(root, ex, { lessonId, onPass, allowed = null }) {
       if (run) return stopAll();
       stopAll(); sing.classList.add('live'); sing.querySelector('span').textContent = 'Stop';
       const target = parseToken(notes[0]).semi; graph.target = target;
-      const need = (ex.holdSeconds || 4) * 1000; let held = 0, best = 0, last = performance.now();
+      const need = (ex.holdSeconds || 4) * 1000; let held = 0, best = 0, last = performance.now(), gap = 0, wrong = 0;
       st.textContent = 'Sing ' + swaraName(target) + ' and hold it steady.';
       run = { stop: () => mic.stop() };
       startMic((p) => {
         const now = performance.now(), dt = now - last; last = now;
         const n = graph.push(p);
         const ok = n && ((n.semi - target) % 12 === 0) && Math.abs(n.cents) < S.tolerance;
-        if (ok) { held += dt; st.className = 'status good'; st.textContent = 'Steady… ' + (held / 1000).toFixed(1) + ' s'; }
-        else { if (held > best) best = held; held = 0; if (n) { st.className = 'status bad'; st.textContent = (n.semi - target) % 12 === 0 ? (n.cents > 0 ? 'Slightly sharp. Relax down.' : 'Slightly flat. Lift a little.') : 'That’s ' + swaraName(n.semi) + '. Find ' + swaraName(target) + '.'; } }
+        if (ok) { held += dt; gap = 0; wrong = 0; st.className = 'status good'; st.textContent = 'Steady… ' + (held / 1000).toFixed(1) + ' s'; }
+        else if (!n) {
+          // a short silence (breath, mic dropout) pauses the timer; only a long one resets it
+          gap += dt;
+          if (gap > 700) { if (held > best) best = held; held = 0; }
+        } else {
+          // off the note: forgive a brief wobble, reset only if it lasts
+          wrong += dt;
+          if (wrong > 350) { if (held > best) best = held; held = 0; }
+          st.className = 'status bad';
+          st.textContent = (n.semi - target) % 12 === 0 ? (n.cents > 0 ? 'Slightly sharp. Relax down.' : 'Slightly flat. Lift a little.') : 'That’s ' + swaraName(n.semi) + '. Find ' + swaraName(target) + '.';
+        }
         hb.style.width = Math.min(100, (held / need) * 100) + '%';
         if (held >= need) { stopAll(); st.className = 'status good'; st.textContent = `Shabash! You held ${swaraName(target)} for ${(need / 1000)} seconds.`; onPass && onPass(); }
       });
@@ -810,7 +821,7 @@ function viewSettings(v) {
   $('[data-diag]', v).onclick = async () => {
     const out = $('[data-diagout]', v); const log = (s) => { out.textContent += s + '\n'; };
     out.textContent = '';
-    log('Version: swar-v10 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
+    log('Version: swar-v11 · ' + navigator.userAgent.replace(/^.*?\(/, '(').slice(0, 60));
     log('audioSession API: ' + (navigator.audioSession ? 'yes (' + navigator.audioSession.type + ')' : 'no'));
     try {
       unlockAudio();

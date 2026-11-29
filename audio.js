@@ -1,5 +1,5 @@
 // Audio engine: harmonium, tanpura, tabla theka, and buffer playback.
-import { swaraFreq, splitBol } from './notation.js?v=10';
+import { swaraFreq, splitBol } from './notation.js?v=11';
 
 export class Engine {
   constructor() {
@@ -40,12 +40,20 @@ export class Engine {
   setVolumes({ harmonium, tanpura, tabla, voice }) {
     this.ensure();
     if (harmonium != null) this.harmBus.gain.value = harmonium;
-    if (tanpura != null) this.tanBus.gain.value = tanpura;
+    if (tanpura != null) { this.tanVol = tanpura; this.tanBus.gain.value = this._ducked ? tanpura * 0.3 : tanpura; }
     if (tabla != null) this.tablaBus.gain.value = tabla;
     if (voice != null) this.voiceBus.gain.value = voice;
   }
 
   freq(semi) { return swaraFreq(semi, this.saHz, this.tuning); }
+
+  // Turn the tanpura down while the microphone listens, so the app hears the singer, not the drone.
+  duck(on) {
+    this._ducked = on;
+    if (!this.ctx) return;
+    const v = this.tanVol ?? this.tanBus.gain.value;
+    this.tanBus.gain.setTargetAtTime(on ? v * 0.3 : v, this.ctx.currentTime, 0.15);
+  }
 
   _makeReedWave() {
     // Free-reed spectrum: strong low harmonics, slow roll-off, a little odd-harmonic bite
